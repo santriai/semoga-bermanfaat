@@ -1,0 +1,50 @@
+{
+  "profile": {
+    "name": "Al-Najat (Qism al-Mantiq)",
+    "originalTitle": "النَّجَاة فِي الْحِكْمَةِ الْمَنْطِقِيَّةِ وَالطَّبِيعِيَّةِ وَالْإِلَهِيَّةِ",
+    "author": "Abu Ali al-Husayn bin Abdullah bin Sina (Ibnu Sina / Avicenna)",
+    "field": "Mantiq (Logika)",
+    "about": "Kitab Al-Najat merupakan karya magnum opus Ibnu Sina yang dirancang sebagai ringkasan dari kitab Asy-Syifa yang sangat monumental. Bagian pertama dari kitab ini secara khusus membahas ilmu Mantiq yang menjadi instrumen dasar bagi setiap pencari ilmu untuk membedakan kebenaran dari kesalahan dalam berpikir. Penulis menyusunnya dengan sistematika yang sangat rapi, dimulai dari konsep dasar (tasawwur) hingga pada pembuktian silogisme (tasdiq). Kitab ini menjadi rujukan utama di berbagai madrasah dan pesantren besar karena metodologinya yang tajam dan filosofis. Hingga hari ini, ia dipandang sebagai standar emas dalam pengajaran logika Islam klasik.",
+    "authorBorn": "980 M",
+    "authorDied": "1037 M",
+    "authorCentury": "Abad ke-4 dan ke-5 Hijriah"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah: Definisi Logika",
+      "titleArabic": "مُقَدِّمَةٌ فِي حَدِّ الْمَنْطِقِ",
+      "arabic": "الْمَنْطِقُ هُوَ صِنَاعَةٌ نَظَرِيَّةٌ تُعَرِّفُنَا مِنْ حَيْثُ نُؤَدِّي إِلَى تَعَلُّمِ مَا هُوَ مَجْهُولٌ، وَمِنْ حَيْثُ نُؤَدِّي إِلَى مَا هُوَ مَعْلُومٌ. وَالْغَرَضُ مِنْهُ هُوَ التَّمْيِيزُ بَيْنَ الصَّوَابِ وَالْخَطَأِ فِي الْفِكْرِ.",
+      "translation": "Logika adalah disiplin ilmu teoretis yang memperkenalkan kita pada cara mencapai ilmu yang belum diketahui dari ilmu yang sudah diketahui. Tujuannya adalah untuk membedakan antara kebenaran dan kesalahan dalam proses berpikir."
+    },
+    {
+      "title": "Bab tentang Lafadz",
+      "titleArabic": "فَصْلٌ فِي الْأَلْفَاظِ",
+      "arabic": "كُلُّ لَفْظٍ إِمَّا أَنْ يَدُلَّ عَلَى جُزْءِ مَعْنَاهُ أَوْ لَا يَدُلُّ. وَالَّذِي يَدُلُّ هُوَ الْمُرَكَّبُ، وَالَّذِي لَا يَدُلُّ هُوَ الْمُفْرَدُ. وَالْمُفْرَدُ قَدْ يَكُونُ كُلِّيًّا وَقَدْ يَكُونُ جُزْئِيًّا.",
+      "translation": "Setiap kata (lafadz) adakalanya menunjukkan pada bagian dari maknanya atau tidak. Yang menunjukkan bagian makna adalah (lafadz) murakkab (majemuk), dan yang tidak menunjukkan adalah (lafadz) mufrad (tunggal). Lafadz mufrad bisa bersifat kulli (universal) dan bisa bersifat juz'i (partikular)."
+    },
+    {
+      "title": "Bab tentang Lima Universal (Al-Kulliyat al-Khams)",
+      "titleArabic": "فَصْلٌ فِي الْكُلِّيَّاتِ الْخَمْسِ",
+      "arabic": "الْكُلِّيَّاتُ خَمْسَةٌ: الْجِنْسُ، وَالنَّوْعُ، وَالْفَصْلُ، وَالْخَاصَّةُ، وَالْعَرَضُ الْعَامُّ.",
+      "translation": "Universal (al-kulliyat) itu ada lima: Jenis (Jins), Spesies (Nau'), Pembeda (Fashl), Sifat Khusus (Khassah), dan Sifat Umum (Aradh 'Am)."
+    },
+    {
+      "title": "Bab tentang Definisi (Had)",
+      "titleArabic": "فَصْلٌ فِي الْحَدِّ",
+      "arabic": "الْحَدُّ التَّامُّ هُوَ مَا تَرَكَّبَ مِنَ الْجِنْسِ الْقَرِيبِ وَالْفَصْلِ الْقَرِيبِ. وَهُوَ يُفِيدُ تَصَوُّرَ الْمَاهِيَّةِ حَقِيقَةً.",
+      "translation": "Definisi sempurna (Al-Hadd al-Tamm) adalah sesuatu yang tersusun dari jenis terdekat dan pembeda terdekat. Ia memberikan pemahaman tentang esensi (mahiah) secara hakiki."
+    },
+    {
+      "title": "Bab tentang Proposisi (Qadhiyah)",
+      "titleArabic": "فَصْلٌ فِي الْقَضِيَّةِ",
+      "arabic": "الْقَضِيَّةُ هِيَ قَوْلٌ يَدْخُلُهُ الصِّدْقُ وَالْكَذِبُ. وَهِيَ تَنْقَسِمُ إِلَى حَمْلِيَّةٍ وَشَرْطِيَّةٍ.",
+      "translation": "Proposisi (Qadhiyah) adalah ucapan yang mengandung kemungkinan benar atau salah. Ia terbagi menjadi proposisi kategoris (hamliyyah) dan proposisi kondisional (syarthiyyah)."
+    },
+    {
+      "title": "Bab tentang Silogisme (Qiyas)",
+      "titleArabic": "فَصْلٌ فِي الْقِيَاسِ",
+      "arabic": "الْقِيَاسُ هُوَ قَوْلٌ مُؤَلَّفٌ مِنْ أَقَاوِيلَ إِذَا وُضِعَتْ لَزِمَ عَنْهَا بِالذَّاتِ قَوْلٌ آخَرُ غَيْرُهَا.",
+      "translation": "Silogisme adalah susunan dari proposisi-proposisi yang jika ditetapkan, maka niscaya akan menghasilkan kesimpulan lain secara esensial."
+    }
+  ]
+}
