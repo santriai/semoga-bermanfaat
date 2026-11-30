@@ -1,0 +1,132 @@
+{
+  "arabic": "اِعْلَمْ",
+  "arabicHarokat": "عَلِمَ - يَعْلَمُ - عِلْمًا (اِعْلَمْ)",
+  "latin": "i'lam ('alima - ya'lamu - 'ilman)",
+  "wordType": "fiil",
+  "wordTypeIndo": "Fi'il Amr (Kata Kerja Perintah) dari Fi'il Tsulatsi Mujarrad Bab IV (فَعِلَ - يَفْعَلُ)",
+  "root": "ع - ل - م",
+  "wazan": "اِفْعَلْ (dari wazan dasar فَعِلَ - يَفْعَلُ)",
+  "page": "965-966",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "عَلِمَ",
+    "mudhari": "يَعْلَمُ",
+    "mashdar": "عِلْمًا",
+    "fail": "عَالِمٌ",
+    "maful": "مَعْلُوْمٌ",
+    "amr": "اِعْلَمْ",
+    "nahyi": "لَا تَعْلَمْ"
+  },
+  "singular": "اِعْلَمْ (Mufrad Mudzakkar Mukhathab) / اِعْلَمِيْ (Mufrad Muannats Mukhathabah)",
+  "plural": "اِعْلَمُوْا (Jamak Mudzakkar Mukhathabin) / اِعْلَمْنَ (Jamak Muannats Mukhathabat)",
+  "gender": "mudzakkar",
+  "transitivity": "mutaaddi",
+  "meanings": [
+    "Ketahuilah! / Mengertilah! / Pahamilah! (perintah untuk mengetahui atau memahami secara yakin)",
+    "Sadarilah! / Yakinilah! (dalam konteks af'alul qulub atau kata kerja hati yang menuntut keyakinan)",
+    "Jika dibaca أَعْلَمُ (Hamzah Qath' - Isim Tafdhil): Yang lebih mengetahui atau Yang Maha Mengetahui",
+    "Jika dibaca أَعْلَمُ (Hamzah Qath' - Fi'il Mudhari' Mutakallim): Saya mengetahui / Saya mengerti",
+    "Jika dibaca أَعْلَمَ (Hamzah Qath' - Fi'il Madhi Bab Af'ala): Memberitahukan, mengabarkan, atau mengumumkan"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "أَنَّ (Huruf Taukid wa Nashab)",
+      "arabicPhrase": "اِعْلَمْ أَنَّ ...",
+      "meaning": "Ketahuilah sesungguhnya / bahwasanya ... (ungkapan klasik pembuka bab atau nasihat penting dalam kitab-kitab pesantren)"
+    },
+    {
+      "preposition": "بِـ (Huruf Jar Ba')",
+      "arabicPhrase": "اِعْلَمْ بِالأَمْرِ",
+      "meaning": "Ketahuilah / pelajarilah secara mendalam tentang perkara tersebut (bermakna menguasai informasi atau mendapat kabar tentangnya)"
+    },
+    {
+      "preposition": "مِنْ (Huruf Jar Min)",
+      "arabicPhrase": "عَلِمْتُ مِنْهُ الخَبَرَ",
+      "meaning": "Mengetahui atau memperoleh berita dari seseorang"
+    },
+    {
+      "preposition": "عَنْ (Huruf Jar 'An)",
+      "arabicPhrase": "أَعْلَمَهُ عَنِ الحَادِثَةِ",
+      "meaning": "Memberitahukan atau menginformasikan kepadanya mengenai suatu peristiwa (pada bentuk Tsulatsi Mazid أَعْلَمَ)"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "فَاعْلَمْ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ وَاسْتَغْفِرْ لِذَنْبِكَ",
+      "latin": "Fa'lam annahu laa ilaaha illallaahu wastaghfir lidzanbika",
+      "translation": "Maka ketahuilah, bahwa sesungguhnya tidak ada Ilah (sesembahan yang berhak disembah) selain Allah dan mohonlah ampunan bagi dosamu.",
+      "context": "QS. Muhammad: 19"
+    },
+    {
+      "arabic": "اِعْلَمْ يَا بُنَيَّ أَنَّ طَلَبَ الْعِلْمِ فَرِيْضَةٌ عَلَى كُلِّ مُسْلِمٍ",
+      "latin": "I'lam yaa bunayya anna thalabal 'ilmi fariidhatun 'alaa kulli muslimin",
+      "translation": "Ketahuilah wahai anakku, sesungguhnya menuntut ilmu itu wajib atas setiap muslim.",
+      "context": "Qaul Ulama / Nasihat pendidikan pesantren merujuk hadis riwayat Ibnu Majah"
+    },
+    {
+      "arabic": "وَاللَّهُ أَعْلَمُ بِمَا كَانُوا يَكْتُمُونَ",
+      "latin": "Wallaahu a'lamu bimaa kaanuu yaktumuun",
+      "translation": "Dan Allah lebih mengetahui apa yang mereka sembunyikan.",
+      "context": "QS. Al-Ma'idah: 61 (Contoh pembacaan أَعْلَمُ sebagai Isim Tafdhil)"
+    }
+  ],
+  "synonyms": [
+    "اِدْرِ (Ketahuilah - dari دَرَى)",
+    "اِعْرِفْ (Kenalilah / Ketahuilah - dari عَرَفَ)",
+    "تَيَقَّنْ (Yakinilah - dari تَيَقَّنَ)",
+    "تَفَهَّمْ (Pahamilah - dari تَفَهَّمَ)"
+  ],
+  "antonyms": [
+    "اِجْهَلْ (Jangan ketahui / Abaikanlah - dari جَهِلَ)",
+    "اِغْفَلْ (Lalaikanlah - dari غَفَلَ)"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "عِلْمٌ (ج. عُلُوْمٌ)",
+      "meaning": "Ilmu, pengetahuan, kepandaian",
+      "type": "Isim Mashdar"
+    },
+    {
+      "arabic": "عَالِمٌ (ج. عُلَمَاءُ / عَالِمُوْنَ)",
+      "meaning": "Orang yang berilmu, ulama, cendekiawan",
+      "type": "Isim Fa'il"
+    },
+    {
+      "arabic": "مَعْلُوْمٌ (ج. مَعْلُوْمَاتٌ)",
+      "meaning": "Sesuatu yang diketahui, maklum, informasi",
+      "type": "Isim Maf'ul"
+    },
+    {
+      "arabic": "أَعْلَمُ (مؤ. عُلْمَى)",
+      "meaning": "Lebih mengetahui, paling mengetahui",
+      "type": "Isim Tafdhil"
+    },
+    {
+      "arabic": "أَعْلَمَ - يُعْلِمُ - إِعْلَامًا",
+      "meaning": "Memberitahukan, mengumumkan, menginformasikan",
+      "type": "Fi'il Tsulatsi Mazid Ruba'i (Bab Af'ala)"
+    },
+    {
+      "arabic": "عَلَّمَ - يُعَلِّمُ - تَعْلِيْمًا",
+      "meaning": "Mengajarkan, mendidik, melatih",
+      "type": "Fi'il Tsulatsi Mazid Ruba'i (Bab Fa''ala)"
+    },
+    {
+      "arabic": "تَعَلَّمَ - يَتَعَلَّمُ - تَعَلُّمًا",
+      "meaning": "Belajar, menuntut ilmu",
+      "type": "Fi'il Tsulatsi Mazid Khumasi (Bab Tafa''ala)"
+    },
+    {
+      "arabic": "عَلَامَةٌ (ج. عَلَامَاتٌ)",
+      "meaning": "Tanda, ciri, alamat, lambang",
+      "type": "Isim"
+    },
+    {
+      "arabic": "مَعْلَمٌ (ج. مَعَالِمُ)",
+      "meaning": "Tengara, penunjuk jalan, rambu, monumen",
+      "type": "Isim Makan"
+    }
+  ],
+  "notes": "Dalam tradisi kitab kuning dan tata bahasa Arab (Nahwu-Shorof), penulisan kata 'اعلم' tanpa harakat memiliki tiga kemungkinan bacaan utama yang harus dibedakan berdasarkan konteks kalimat (siyaqul kalam) dan kaidah Hamzah: (1) اِعْلَمْ (menggunakan Hamzah Washal, tanpa kepala 'ain kecil di atas/bawah alif), merupakan Fi'il Amr dari عَلِمَ - يَعْلَمُ (Bab IV: فَعِلَ - يَفْعَلُ). Hamzah washalnya dibaca kasrah saat di awal kalimat (اِعْلَمْ) dan gugur saat dirangkai dengan huruf sebelumnya seperti فَاعْلَمْ. Dalam ilmu Nahwu, kata kerja عَلِمَ termasuk kelompok Af'alul Qulub (أَفْعَالُ الْقُلُوْبِ) dari bab Zhanna wa Akhawatuha yang menashabkan dua maf'ul bih (asalnya mubtada' dan khabar), atau sering diikuti oleh أَنَّ beserta isim dan khabarnya yang menempati kedudukan dua maf'ul (sadda masadda maf'ulaihi). (2) أَعْلَمُ (menggunakan Hamzah Qath'), bisa bermakna Isim Tafdhil (lebih/paling mengetahui, bentuk muannatsnya عُلْمَى) seperti pada kalimat وَاللَّهُ أَعْلَمُ, atau bermakna Fi'il Mudhari' untuk dhamir Ana (saya mengetahui). (3) أَعْلَمَ (menggunakan Hamzah Qath'), merupakan Fi'il Madhi Tsulatsi Mazid Ruba'i wazan أَفْعَلَ - يُفْعِلُ - إِفْعَالًا yang mengubah makna dasar 'mengetahui' menjadi 'memberitahukan' dan dapat menashabkan tiga maf'ul bih."
+}
