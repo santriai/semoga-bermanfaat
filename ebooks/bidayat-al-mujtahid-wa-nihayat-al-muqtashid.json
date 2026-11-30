@@ -1,20 +1,362 @@
 {
   "profile": {
     "name": "Bidayat Al-Mujtahid wa Nihayat Al-Muqtashid",
-    "originalTitle": "بداية المجتهد ونهاية المقتصد",
-    "author": "Abu al-Walid Muhammad ibn Ahmad ibn Muhammad ibn Rushd al-Hafid (Ibnu Rusyd al-Hafid)",
-    "field": "Fiqih (Ushul Fiqih & Perbandingan Mazhab)",
-    "about": "Kitab ini merupakan salah satu karya monumental dalam sejarah hukum Islam yang ditulis oleh Ibnu Rusyd al-Hafid, seorang ahli fiqih dan filsuf terkemuka dari Andalusia. Karya ini berfungsi sebagai jembatan antara pemula (muqtashid) yang membutuhkan ringkasan hukum dan mujtahid yang membutuhkan analisis mendalam. Kitab ini tidak hanya menyajikan pendapat empat mazhab utama (Hanafi, Maliki, Syafi'i, Hanbali), tetapi juga menguraikan argumen (hujjah) dan dalil-dalil yang mendasari setiap pendapat. Pendekatan komparatif yang digunakan dalam kitab ini menjadikannya sumber utama untuk memahami metodologi istinbath (penggalian hukum) dalam Islam. Struktur kitab ini sangat sistematis, dimulai dari bab-bab ibadah hingga muamalah, dengan penjelasan yang rinci tentang perbedaan ijtihad para imam mazhab. Meskipun tebal dan kompleks, kitab ini dianggap sebagai standar emas untuk memahami kerangka berpikir hukum Islam yang objektif dan berbasis dalil.",
-    "authorBorn": "1126 M (520 H) di Cordoba, Andalusia",
-    "authorDied": "1198 M (595 H) di Marrakesh, Maroko",
-    "authorCentury": "Abad ke-6 H / 12 M"
+    "originalTitle": "بِدَايَةُ الْمُجْتَهِدِ وَنِهَايَةُ الْمُقْتَصِدِ",
+    "author": "أَبُو الْوَلِيدِ مُحَمَّدُ بْنُ أَحْمَدَ بْنِ مُحَمَّدِ بْنِ رُشْدٍ الْقُرْطُبِيُّ الْحَفِيدُ (Ibnu Rusyd al-Hafid)",
+    "field": "Fiqih Perbandingan Mazhab (Fiqh Muqaran) dan Asbab al-Khilaf",
+    "about": "Bidayat Al-Mujtahid wa Nihayat Al-Muqtashid merupakan kitab induk fiqih perbandingan mazhab paling otoritatif yang disusun oleh filosof dan hakim agung Andalusia, Ibnu Rusyd al-Hafid. Kitab ini dirancang sebagai pedoman bagi calon mujtahid dengan memaparkan masalah-masalah hukum yang disepakati (muttafaq 'alaih) maupun yang diperselisihkan (mukhtalaf fih) di kalangan ulama salaf dan imam mazhab. Keistimewaan utamanya terletak pada penelusuran akar sebab perbedaan pendapat (asbab al-khilaf), baik yang bersumber dari kaidah kebahasaan, keshahihan dalil, maupun metode tarjih dan qiyas. Struktur kitab mengikuti sistematika bab fiqih klasik mulai dari thaharah, ibadah mahdhah, munakahat, muamalat, jinayat, hingga peradilan. Mengingat naskah asli kitab ini terdiri atas beberapa jilid tebal yang melampaui batas sajian satu keluaran tunggal, daftar di bawah ini menyajikan struktur bab yang lengkap dan sistematis beserta intisari matan Arab ber-harakat dan terjemahan nuansa turath.",
+    "authorBorn": "520 H / 1126 M di Kordoba, Andalusia",
+    "authorDied": "595 H / 1198 M di Marrakesh, Maroko",
+    "authorCentury": "Abad ke-6 H / Abad ke-12 M"
   },
   "chapters": [
     {
-      "title": "Muqaddimah (Pendahuluan)",
-      "titleArabic": "المقدمة",
-      "arabic": "بسم الله الرحمن الرحيم\n\nالحمد لله الذي شرع لنا من أحكامه ما فيه صلاح ديننا ودنيانا، وأشهد أن لا إله إلا الله وحده لا شريك له، وأشهد أن محمداً عبده ورسوله، أرسله بالهدى ودين الحق ليظهره على الدين كله ولو كره المشركون. اللهم صلِّ وسلِّم وبارك على عبدك ورسولك محمد، وعلى آله وصحبه أجمعين، ومن سار على نهجه واتبع سنته إلى يوم الدين.\n\nأما بعد، فإن هذا الكتاب الذي جمعته في فقه أهل الحجاز والعراق والشام، وهو كتاب جامع لأقوال الأئمة الأربعة: أبي حنيفة وأصحابه، ومالك بن أنس وأصحابه، وإمامنا الشافعي وأصحابه، وإمامنا أحمد بن حنبل وأصحابه. وقد قصدت فيه أن أذكر في كل مسألة ما اختلفوا فيه، وأبين وجه الخلاف، وأذكر الدليل الذي استدل به كل واحد منهم على قوله، حتى يتبين للمجتهد وجه استدلاله، وللمقتصد ما هو أرجح الأقوال عند أهل العلم. وقد سميته: «بداية المجتهد ونهاية المقتصد»، لأن المجتهد يحتاج إلى معرفة أدلة الأقوال، والمقتصد يحتاج إلى معرفة القول الراجح. وقد اجتهدت فيه أن أكون منصفاً، لا أميل إلى قول على قول، إلا بدليل أقوى. فإن كان في كلامي خطأ، فالتوبة إلى الله، والعلم عند الله، وهو أرحم الراحمين.",
-      "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.\n\nSegala puji bagi Allah yang telah menetapkan bagi kami hukum-hukum-Nya yang mengandung kebaikan bagi agama dan dunia kami. Aku bersaksi bahwa tidak ada tuhan selain Allah semata, tiada sekutu bagi-Nya, dan aku bersaksi bahwa Muhammad adalah hamba dan utusan-Nya. Allah mengutusnya dengan petunjuk dan agama yang benar agar Islam menang atas segala agama, meskipun orang-orang musyrik membencinya. Ya Allah, limpahkanlah shalawat, salam, dan berkah kepada hamba dan utusan-Mu Muhammad, beserta keluarga, sahabat, dan siapa pun yang mengikuti jejaknya serta meneladani sunnahnya hingga hari kiamat.\n\nAdapun setelah itu, maka kitab yang telah aku susun ini membahas fiqih penduduk Hijaz, Irak, dan Syam. Kitab ini merupakan kumpulan pendapat dari empat imam besar: Abu Hanifah dan pengikutnya, Malik bin Anas dan pengikutnya, Imam kami Asy-Syafi'i dan pengikutnya, serta Imam kami Ahmad bin Hanbal dan pengikutnya. Dalam kitab ini, aku bermaksud menyebutkan setiap masalah di mana mereka berbeda pendapat, menjelaskan inti perselisihan, dan menyebutkan dalil yang digunakan masing-masing imam sebagai argumen untuk pendapatnya. Hal ini agar seorang mujtahid dapat memahami logika penggalian hukumnya, dan seorang muqtashid (pemula) dapat mengetahui pendapat mana yang lebih kuat (rajih) menurut ulama. Aku menamakannya 'Bidayat Al-Mujtahid wa Nihayat Al-Muqtashid' karena seorang mujtahid membutuhkan pengetahuan tentang dalil-dalil pendapat, sedangkan seorang muqtashid membutuhkan pengetahuan tentang pendapat yang paling kuat. Aku telah berusaha keras untuk bersikap adil, tidak condong kepada satu pendapat atas yang lain kecuali dengan dalil yang lebih kuat. Jika ada kesalahan dalam perkataanku, maka aku bertaubat kepada Allah, dan ilmu itu hanya milik Allah, dan Dialah Yang Maha Pengasih di antara para pengasih."
+      "title": "Muqaddimah: Metodologi Penyusunan Kitab dan Sebab Khilaf",
+      "titleArabic": "مُقَدِّمَةُ الْكِتَابِ وَمَنْهَجُ الْمُؤَلِّفِ",
+      "arabic": "أَمَّا بَعْدَ حَمْدِ اللَّهِ، فَإِنَّ الْغَرَضَ فِي هَذَا الْكِتَابِ أَنْ نُثْبِتَ فِيهِ مَسَائِلَ الْأَحْكَامِ الْمُتَّفَقَ عَلَيْهَا وَالْمُخْتَلَفَ فِيهَا بِأَدِلَّتِهَا، وَالتَّنْبِيهَ عَلَى نُكَتِ الْخِلَافِ فِيهَا، مَا يَجْرِي مَجْرَى الْأُصُولِ وَالْقَوَاعِدِ لِلْمُجْتَهِدِ فِي الْمَسَائِلِ الْمَسْكُوتِ عَنْهَا، وَذَلِكَ مِنْ خِلَالِ اسْتِقْرَاءِ الْأَدِلَّةِ الشَّرْعِيَّةِ مِنَ الْكِتَابِ وَالسُّنَّةِ وَالْإِجْمَاعِ وَالْقِيَاسِ.",
+      "translation": "Amma ba'du, setelah memuji Allah, sesungguhnya tujuan penyusunan kitab ini adalah menetapkan masalah-masalah hukum syariat yang disepakati maupun yang diperselisihkan beserta dalil-dalilnya, serta menyingkap inti sebab perbedaan pendapat di dalamnya. Hal ini berfungsi sebagai kaidah pokok dan prinsip dasar bagi seorang mujtahid dalam menghadapi persoalan yang tidak disebutkan secara eksplisit dalam nash, melalui penelaahan dalil Al-Qur'an, Sunnah, Ijma', dan Qiyas."
+    },
+    {
+      "title": "Kitab Thaharah: Hukum Air dan Pembagiannya",
+      "titleArabic": "كِتَابُ الطَّهَارَةِ: أَحْكَامُ الْمِيَاهِ",
+      "arabic": "اِتَّفَقَ الْعُلَمَاءُ عَلَى أَنَّ الطَّهَارَةَ مِنَ الْحَدَثِ وَالْخَبَثِ تَجُوزُ بِالْمَاءِ الْمُطْلَقِ، وَاخْتَلَفُوا فِي الْمَاءِ الْمُتَغَيِّرِ بِمَا لَا يَنْفَكُّ عَنْهُ غَالِبًا وَفِي الْمَاءِ الْمُسْتَعْمَلِ، وَسَبَبُ خِلَافِهِمُ اخْتِلَافُهُمْ فِي مَفْهُومِ الطَّهُورِيَّةِ وَحَمْلِ الْأَحَادِيثِ الْوَارِدَةِ فِي الْقُلَّتَيْنِ وَغَيْرِهَا.",
+      "translation": "Para ulama sepakat bahwa bersuci dari hadas dan najis sah menggunakan air mutlak. Mereka berselisih pendapat mengenai air yang berubah karena benda yang lazim menyertainya serta mengenai hukum air musta'mal (bekas bersuci). Sebab perbedaan mereka berakar pada perbedaan pemaknaan sifat menyucikan (thahuriyyah) serta metode kompromi terhadap hadis dua qullah dan hadis-hadis terkait lainnya."
+    },
+    {
+      "title": "Kitab Thaharah: Wudhu dan Rukun-Rukunnya",
+      "titleArabic": "كِتَابُ الطَّهَارَةِ: الْوُضُوءُ وَأَرْكَانُهُ",
+      "arabic": "فُرُوضُ الْوُضُوءِ الْمُتَّفَقُ عَلَيْهَا أَرْبَعَةٌ بِدَلَالَةِ الْكِتَابِ: غَسْلُ الْوَجْهِ وَالْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ وَمَسْحُ الرَّأْسِ وَغَسْلُ الرِّجْلَيْنِ. وَاخْتَلَفُوا فِي النِّيَّةِ وَالتَّسْمِيَةِ وَالتَّرْتِيبِ وَالْمُوَالَاةِ وَالدَّلْكِ وَمَسْحِ جَمِيعِ الرَّأْسِ أَوْ بَعْضِهِ، وَمَرْجِعُ الْخِلَافِ اشْتِرَاكُ حَرْفِ الْبَاءِ وَتَعَارُضُ الْأَفْعَالِ النَّبَوِيَّةِ مَعَ ظَاهِرِ الْآيَةِ.",
+      "translation": "Fardhu wudhu yang disepakati berjumlah empat berdasarkan Al-Qur'an: membasuh wajah, membasuh kedua tangan hingga siku, mengusap kepala, dan membasuh kedua kaki. Ulama berbeda pendapat mengenai kewajiban niat, tasmiyah, tertib, berkesinambungan (muwalah), menggosok (dalk), serta mengusap seluruh atau sebagian kepala. Pangkal khilafnya adalah makna musytarak huruf ba' serta pertentangan zahir ayat dengan riwayat praktik Nabi."
+    },
+    {
+      "title": "Kitab Thaharah: Mengusap Dua Khuf (Sepatu Kulit)",
+      "titleArabic": "كِتَابُ الطَّهَارَةِ: الْمَسْحُ عَلَى الْخُفَّيْنِ",
+      "arabic": "أَجَازَ جُمْهُورُ الْفُقَهَاءِ الْمَسْحَ عَلَى الْخُفَّيْنِ فِي السَّفَرِ وَالْحَضَرِ لِثُبُوتِ السُّنَّةِ الْمُتَوَاتِرَةِ، وَاخْتَلَفُوا فِي التَّوْقِيتِ بِيَوْمٍ وَلَيْلَةٍ لِلْمُقِيمِ وَثَلَاثَةٍ لِلْمُسَافِرِ، وَفِي الْمَسْحِ عَلَى الْجَوْرَبَيْنِ، وَفِي كَيْفِيَّةِ الْمَسْحِ هَلْ يَعُمُّ أَعْلَى الْخُفِّ وَأَسْفَلَهُ أَمْ يَكْتَفِي بِأَعْلَاهُ.",
+      "translation": "Mayoritas fuqaha membolehkan mengusap kedua khuf baik dalam perjalanan maupun mukim karena kuatnya sunnah yang mutawatir. Mereka berselisih mengenai batasan waktu sehari semalam bagi mukim dan tiga hari bagi musafir, hukum mengusap kaus kaki (jawrabain), serta tata cara usapan apakah mencakup bagian atas dan bawah atau cukup bagian atas saja."
+    },
+    {
+      "title": "Kitab Thaharah: Pembatal-Pembatal Wudhu",
+      "titleArabic": "كِتَابُ الطَّهَارَةِ: نَوَاقِضُ الْوُضُوءِ",
+      "arabic": "اِتَّفَقُوا عَلَى النَّقْضِ بِالْخَارِجِ الْمُعْتَادِ مِنَ السَّبِيلَيْنِ وَبِالنَّوْمِ الْمُسْتَغْرِقِ، وَاخْتَلَفُوا فِي النَّقْضِ بِالْقَيْءِ وَالرُّعَافِ وَمَسِّ الذَّكَرِ وَمَسِّ النِّسَاءِ وَأَكْلِ لَحْمِ الْإِبِلِ، وَسَبَبُهُ اخْتِلَافُ الْأَحَادِيثِ وَمَفْهُومُ الْمُلَامَسَةِ فِي الْقُرْآنِ هَلْ هِيَ الْجِمَاعُ أَمْ مُطْلَقُ اللَّمْسِ.",
+      "translation": "Ulama sepakat bahwa keluarnya sesuatu yang lazim dari dua jalan serta tidur lelap membatalkan wudhu. Mereka berselisih tentang muntah, mimisan, menyentuh kemaluan, bersentuhan kulit dengan lawan jenis, dan memakan daging unta. Sebabnya ialah keragaman hadis dan penafsiran kata mulamasah dalam Al-Qur'an apakah bermakna jimak atau sekadar sentuhan kulit."
+    },
+    {
+      "title": "Kitab Thaharah: Mandi Wajib (Al-Ghusl)",
+      "titleArabic": "كِتَابُ الطَّهَارَةِ: الْغُسْلُ وَمُوجِبَاتُهُ",
+      "arabic": "يَجِبُ الْغُسْلُ بِإِنْزَالِ الْمَنِيِّ دَفْقًا وَبِالْتِقَاءِ الْخِتَانَيْنِ وَإِنْ لَمْ يُنْزِلْ، وَبِانْقِطَاعِ دَمِ الْحَيْضِ وَالنِّفَاسِ، وَاخْتَلَفُوا فِي غُسْلِ الْجُمُعَةِ هَلْ هُوَ وَاجِبٌ أَمْ سُنَّةٌ، وَفِي اشْتِرَاطِ النِّيَّةِ وَالْمَضْمَضَةِ وَالِاسْتِنْشَاقِ وَتَخْلِيلِ الشَّعْرِ فِي الْغُسْلِ.",
+      "translation": "Mandi wajib disebabkan oleh keluarnya mani yang memancar, bertemunya dua khitan (persetubuhan) meskipun tidak keluar mani, serta berhentinya darah haid dan nifas. Ulama berselisih tentang hukum mandi Jumat apakah wajib atau sunnah, serta tentang syarat niat, berkumur, istinsyaq, dan menyela-nyela pangkal rambut saat mandi."
+    },
+    {
+      "title": "Kitab Thaharah: Tayammum dan Hukumnya",
+      "titleArabic": "كِتَابُ الطَّهَارَةِ: التَّيَمُّمُ وَأَحْكَامُهُ",
+      "arabic": "شَرَعَ اللَّهُ التَّيَمُّمَ عِنْدَ فَقْدِ الْمَاءِ أَوِ الْعَجْزِ عَنِ اسْتِعْمَالِهِ لِمَرَضٍ، وَاخْتَلَفَ الْعُلَمَاءُ فِي صِفَةِ الصَّعِيدِ الطَّيِّبِ هَلْ هُوَ التُّرَابُ خَاصَّةً أَمْ كُلُّ مَا صَعِدَ عَلَى وَجْهِ الْأَرْضِ، وَفِي حَدِّ الْيَدَيْنِ هَلْ إِلَى الْكُوعَيْنِ أَمْ إِلَى الْمِرْفَقَيْنِ، وَهَلْ يُصَلَّى بِالتَّيَمُّمِ الْوَاحِدِ أَكْثَرُ مِنْ فَرِيضَةٍ.",
+      "translation": "Allah mensyariatkan tayammum ketika ketiadaan air atau ketidakmampuan menggunakannya karena sakit. Ulama berselisih mengenai sifat sha'id thayyib apakah khusus debu tanah atau segala permukaan bumi, batas usapan tangan apakah hingga pergelangan atau siku, serta apakah satu tayammum sah untuk lebih dari satu shalat fardhu."
+    },
+    {
+      "title": "Kitab Thaharah: Najis dan Cara Menyucikannya",
+      "titleArabic": "كِتَابُ الطَّهَارَةِ: النَّجَاسَاتُ وَإِزَالَتُهَا",
+      "arabic": "اِتَّفَقُوا عَلَى نَجَاسَةِ الْبَوْلِ وَالْغَائِطِ وَالدَّمِ الْمَسْفُوحِ وَلَحْمِ الْخِنْزِيرِ، وَاخْتَلَفُوا فِي طَهَارَةِ مَا يَخْرُجُ مِنَ الْحَيَوَانِ الْمَأْكُولِ اللَّحْمِ وَفِي سُؤْرِ الْكَلْبِ وَالْهِرَّةِ، وَفِي حُكْمِ إِزَالَةِ النَّجَاسَةِ مِنَ الثَّوْبِ وَالْبَدَنِ هَلْ هِيَ شَرْطُ صِحَّةٍ فِي الصَّلَاةِ أَمْ وَاجِبٌ مُسْتَقِلٌّ.",
+      "translation": "Ulama sepakat atas kenajisan air kencing, kotoran manusia, darah yang mengalir, dan daging babi. Mereka berselisih mengenai kesucian kotoran hewan yang halal dimakan, bekas jilatan anjing dan kucing, serta status penghapusan najis dari pakaian dan badan apakah merupakan syarat sah shalat atau kewajiban tersendiri."
+    },
+    {
+      "title": "Kitab Thaharah: Haid, Istihadhah, dan Nifas",
+      "titleArabic": "كِتَابُ الطَّهَارَةِ: الْحَيْضُ وَالِاسْتِحَاضَةُ وَالنِّفَاسُ",
+      "arabic": "اِخْتَلَفَ الْفُقَهَاءُ فِي أَقَلِّ الْحَيْضِ وَأَكْثَرِهِ وَأَقَلِّ الطُّهْرِ بَيْنَ الْحَيْضَتَيْنِ لِعَدَمِ التَّوْقِيفِ الصَّرِيحِ فِي الشَّرْعِ، وَاتَّفَقُوا عَلَى أَنَّ الْمُسْتَحَاضَةَ تَغْتَسِلُ عِنْدَ انْقِطَاعِ حَيْضِهَا وَتُصَلِّي، وَاخْتَلَفُوا هَلْ تَتَوَضَّأُ لِكُلِّ صَلَاةٍ أَمْ لَا، وَكَذَا اخْتَلَفُوا فِي أَكْثَرِ مُدَّةِ النِّفَاسِ.",
+      "translation": "Para fuqaha berselisih mengenai batas minimal dan maksimal masa haid serta batas minimal masa suci di antara dua haid karena tidak adanya batasan tegas dalam nash. Mereka sepakat bahwa wanita istihadhah wajib mandi ketika masa haidnya berakhir lalu shalat, namun berselisih apakah ia wajib berwudhu untuk setiap shalat. Demikian pula mereka berbeda pendapat mengenai batas maksimal masa nifas."
+    },
+    {
+      "title": "Kitab Shalat: Kewajiban dan Waktu-Waktu Shalat",
+      "titleArabic": "كِتَابُ الصَّلَاةِ: وُجُوبُ الصَّلَاةِ وَمَوَاقِيتُهَا",
+      "arabic": "أَجْمَعَ الْمُسْلِمُونَ عَلَى وُجُوبِ الصَّلَوَاتِ الْخَمْسِ وَمَوَاقِيتِهَا الْمَعْلُومَةِ بِالتَّوَاتُرِ، وَاخْتَلَفُوا فِي بَعْضِ التَّفَاصِيلِ كَآخِرِ وَقْتِ الظُّهْرِ وَدُخُولِ وَقْتِ الْعَصْرِ بِالْمِثْلِ أَوِ الْمِثْلَيْنِ، وَفِي امْتِدَادِ وَقْتِ الْمَغْرِبِ إِلَى مَغِيبِ الشَّفَقِ الْأَحْمَرِ أَوِ الْأَبْيَضِ، وَفِي الْأَوْقَاتِ الْمَنْهِيِّ عَنِ الصَّلَاةِ فِيهَا.",
+      "translation": "Kaum muslimin bersepakat atas wajibnya shalat lima waktu beserta waktu-waktunya yang diketahui secara mutawatir. Mereka berbeda pendapat dalam rincian batas akhir waktu Zhuhur dan awal Ashar (apakah bayangan sepanjang benda atau dua kali lipatnya), rentang waktu Maghrib hingga hilangnya mega merah atau putih, serta rincian waktu-waktu terlarang untuk shalat."
+    },
+    {
+      "title": "Kitab Shalat: Adzan dan Iqamah",
+      "titleArabic": "كِتَابُ الصَّلَاةِ: الْأَذَانُ وَالْإِقَامَةُ",
+      "arabic": "اِخْتَلَفَ الْعُلَمَاءُ فِي حُكْمِ الْأَذَانِ هَلْ هُوَ فَرْضُ كِفَايَةٍ أَمْ سُنَّةٌ مُؤَكَّدَةٌ، وَفِي صِيغَتِهِ مِنَ التَّرْجِيعِ وَعَدَمِهِ، وَفِي تَثْنِيَةِ الْإِقَامَةِ أَوْ إِفْرَادِهَا، وَسَبَبُ ذَلِكَ اخْتِلَافُ الْآثَارِ الْمَرْوِيَّةِ عَنْ بِلَالٍ وَأَبِي مَحْذُورَةَ رَضِيَ اللَّهُ عَنْهُمَا.",
+      "translation": "Ulama berselisih mengenai hukum adzan apakah fardhu kifayah atau sunnah muakkadah, mengenai lafaz tarji' dalam adzan, serta apakah lafaz iqamah digenapkan atau diganjilkan. Sebabnya ialah perbedaan riwayat praktik adzan Bilal dan Abu Mahdzurah radhiyallahu 'anhuma."
+    },
+    {
+      "title": "Kitab Shalat: Syarat Sah Shalat (Kiblat dan Menutup Aurat)",
+      "titleArabic": "كِتَابُ الصَّلَاةِ: شُرُوطُ الصَّلَاةِ مِنَ الْقِبْلَةِ وَسَتْرِ الْعَوْرَةِ",
+      "arabic": "اِتَّفَقُوا عَلَى اشْتِرَاطِ اسْتِقْبَالِ الْقِبْلَةِ وَسَتْرِ الْعَوْرَةِ فِي الْجُمْلَةِ، وَاخْتَلَفُوا فِي حَدِّ عَوْرَةِ الرَّجُلِ وَالْمَرْأَةِ وَالْأَمَةِ، وَفِي حُكْمِ مَنْ صَلَّى بِاجْتِهَادٍ إِلَى غَيْرِ الْقِبْلَةِ ثُمَّ تَبَيَّنَ لَهُ الْخَطَأُ هَلْ يُعِيدُ فِي الْوَقْتِ أَمْ لَا.",
+      "translation": "Ulama sepakat mengenai syarat menghadap kiblat dan menutup aurat secara umum. Mereka berselisih mengenai batasan aurat laki-laki, wanita merdeka, dan budak wanita, serta hukum orang yang shalat berdasarkan ijtihad arah kiblat lalu terbukti keliru, apakah ia wajib mengulang di dalam waktu atau tidak."
+    },
+    {
+      "title": "Kitab Shalat: Tata Cara Shalat dan Rukun-Rukunnya",
+      "titleArabic": "كِتَابُ الصَّلَاةِ: صِفَةُ الصَّلَاةِ وَأَرْكَانُهَا",
+      "arabic": "تَشْتَمِلُ الصَّلَاةُ عَلَى أَقْوَالٍ وَأَفْعَالٍ، فَأَرْكَانُهَا الْمُتَّفَقُ عَلَيْهَا تَكْبِيرَةُ الْإِحْرَامِ وَالْقِيَامُ وَالْقِرَاءَةُ وَالرُّكُوعُ وَالسُّجُودُ وَالْجُلُوسُ الْأَخِيرُ، وَاخْتَلَفُوا فِي تَعْيِينِ الْفَاتِحَةِ عَلَى الْمَأْمُومِ وَفِي الْبَسْمَلَةِ وَالتَّأْمِينِ وَرَفْعِ الْيَدَيْنِ وَالطُّمَأْنِينَةِ وَالتَّشَهُّدِ وَالتَّسْلِيمِ.",
+      "translation": "Shalat tersusun dari ucapan dan perbuatan. Rukun yang disepakati ialah takbiratul ihram, berdiri, membaca Al-Qur'an, rukuk, sujud, dan duduk akhir. Ulama berselisih mengenai kewajiban membaca Al-Fatihah bagi makmum, status bacaan basmalah (jahr atau sirr), ucapan amin, mengangkat tangan, tuma'ninah, tasyahhud, serta salam."
+    },
+    {
+      "title": "Kitab Shalat: Shalat Berjamaah dan Hukum Imamah",
+      "titleArabic": "كِتَابُ الصَّلَاةِ: الْجَمَاعَةُ وَالْإِمَامَةُ",
+      "arabic": "اِخْتَلَفَ الْعُلَمَاءُ فِي حُكْمِ صَلَاةِ الْجَمَاعَةِ هَلْ هِيَ فَرْضُ عَيْنٍ أَمْ فَرْضُ كِفَايَةٍ أَمْ سُنَّةٌ مُؤَكَّدَةٌ، وَفِي إِمَامَةِ الْفَاسِقِ وَالْمُسَافِرِ لِلْمُقِيمِ وَالْمَفْتَرِضِ خَلْفَ الْمُتَنَفِّلِ، وَفِي إِدْرَاكِ الرَّكْعَةِ بِإِدْرَاكِ الرُّكُوعِ مَعَ الْإِمَامِ.",
+      "translation": "Ulama berselisih mengenai hukum shalat berjamaah apakah fardhu 'ain, fardhu kifayah, atau sunnah muakkadah. Mereka juga berbeda pendapat tentang keabsahan imamah orang fasik, musafir mengimami mukim, orang shalat wajib bermakmum kepada orang shalat sunnah, serta apakah mendapati rukuk bersama imam terhitung mendapatkan satu rakaat."
+    },
+    {
+      "title": "Kitab Shalat: Sujud Sahwi dan Sujud Tilawah",
+      "titleArabic": "كِتَابُ الصَّلَاةِ: سُجُودُ السَّهْوِ وَالتِّلَاوَةِ",
+      "arabic": "اِتَّفَقُوا عَلَى مَشْرُوعِيَّةِ سُجُودِ السَّهْوِ، وَاخْتَلَفُوا فِي مَحَلِّهِ هَلْ هُوَ قَبْلَ السَّلَامِ أَمْ بَعْدَهُ أَمْ يُفَصَّلُ بَيْنَ الزِّيَادَةِ وَالنُّقْصَانِ، وَفِي حُكْمِ سُجُودِ التِّلَاوَةِ هَلْ هُوَ وَاجِبٌ أَمْ سُنَّةٌ وَفِي عَدَدِ مَوَاضِعِهِ فِي الْقُرْآنِ.",
+      "translation": "Ulama sepakat atas disyariatkannya sujud sahwi, namun berselisih tentang posisinya apakah sebelum salam, sesudah salam, atau dirinci antara kekurangan dan kelebihan gerakan shalat. Mereka juga berselisih mengenai hukum sujud tilawah apakah wajib atau sunnah serta jumlah ayat sajdah dalam Al-Qur'an."
+    },
+    {
+      "title": "Kitab Shalat: Shalat Safar, Khauf, Jumat, dan Dua Hari Raya",
+      "titleArabic": "كِتَابُ الصَّلَاةِ: صَلَاةُ السَّفَرِ وَالْخَوْفِ وَالْجُمُعَةِ وَالْعِيدَيْنِ",
+      "arabic": "يُشْرَعُ لِلْمُسَافِرِ قَصْرُ الرُّبَاعِيَّةِ وَالْجَمْعُ بَيْنَ الصَّلَاتَيْنِ، وَاخْتَلَفُوا فِي مَسَافَةِ الْقَصْرِ وَمُدَّةِ الْإِقَامَةِ الَّتِي يَنْقَطِعُ بِهَا السَّفَرُ. وَاتَّفَقُوا عَلَى وُجُوبِ الْجُمُعَةِ وَاخْتَلَفُوا فِي شُرُوطِهَا كَالْعَدَدِ وَالْمِصْرِ، وَفِي حُكْمِ صَلَاةِ الْعِيدَيْنِ وَالْكُسُوفِ وَالِاسْتِسْقَاءِ.",
+      "translation": "Bagi musafir disyariatkan mengqashar shalat empat rakaat dan menjamak dua shalat, namun ulama berbeda pendapat mengenai jarak minimal qashar dan batas hari mukim yang memutus hukum safar. Mereka sepakat atas wajibnya shalat Jumat dan berselisih tentang syarat jumlah jamaah dan wilayah kota, serta hukum shalat dua hari raya, gerhana, dan istisqa."
+    },
+    {
+      "title": "Kitab Jenazah: Memandikan, Mengafani, Menyalatkan, dan Mengubur",
+      "titleArabic": "كِتَابُ الْجَنَائِزِ",
+      "arabic": "اِتَّفَقَ الْفُقَهَاءُ عَلَى أَنَّ تَجْهِيزَ الْمَيِّتِ مِنْ غُسْلٍ وَتَكْفِينٍ وَصَلَاةٍ وَدَفْنٍ فَرْضٌ عَلَى الْكِفَايَةِ، وَاخْتَلَفُوا فِي غُسْلِ الشَّهِيدِ وَالصَّلَاةِ عَلَيْهِ، وَفِي عَدَدِ التَّكْبِيرَاتِ فِي صَلَاةِ الْجَنَازَةِ، وَفِي الصَّلَاةِ عَلَى الْغَائِبِ وَالدُّعَاءِ لِلْأَمْوَاتِ.",
+      "translation": "Para fuqaha sepakat bahwa mengurus jenazah mulai dari memandikan, mengafani, menyalatkan, dan menguburkan adalah fardhu kifayah. Mereka berselisih mengenai hukum memandikan dan menyalatkan orang yang mati syahid, jumlah takbir dalam shalat jenazah, serta keabsahan shalat ghaib."
+    },
+    {
+      "title": "Kitab Zakat: Harta yang Wajib Dizakati dan Nishabnya",
+      "titleArabic": "كِتَابُ الزَّكَاةِ: الْأَمْوَالُ الَّتِي تَجِبُ فِيهَا الزَّكَاةُ",
+      "arabic": "تَجِبُ الزَّكَاةُ فِي الذَّهَبِ وَالْفِضَّةِ وَالسَّائِمَةِ مِنَ الْأَنْعَامِ وَالْحُبُوبِ وَالثِّمَارِ الْمُقْتَاتَةِ عِنْدَ بُلُوغِ النِّصَابِ وَحَوَلَانِ الْحَوْلِ فِي غَيْرِ الزُّرُوعِ، وَاخْتَلَفُوا فِي زَكَاةِ الْحُلِيِّ الْمُبَاحِ وَعُرُوضِ التِّجَارَةِ وَالْخُضْرَوَاتِ وَالْمَعَادِنِ وَالدَّيْنِ.",
+      "translation": "Zakat wajib dikeluarkan pada emas, perak, hewan ternak yang digembalakan, serta biji-bijian dan buah-buahan makanan pokok apabila mencapai nishab dan berlalu satu haul (kecuali hasil pertanian). Ulama berselisih mengenai zakat perhiasan wanita yang mubah, harta dagangan, sayur-mayur, barang tambang, dan harta piutang."
+    },
+    {
+      "title": "Kitab Zakat: Mustahiq Zakat dan Zakat Fitrah",
+      "titleArabic": "كِتَابُ الزَّكَاةِ: مَصَارِفُ الزَّكَاةِ وَزَكَاةُ الْفِطْرِ",
+      "arabic": "حَصَرَ اللَّهُ مَصَارِفَ الزَّكَاةِ فِي الْأَصْنَافِ الثَّمَانِيَةِ، وَاخْتَلَفُوا هَلْ يَجِبُ اسْتِيعَابُهُمْ أَمْ يَجُوزُ الِاقْتِصَارُ عَلَى بَعْضِهِمْ، وَفِي نَقْلِ الزَّكَاةِ مِنْ بَلَدٍ إِلَى بَلَدٍ. وَاتَّفَقُوا عَلَى وُجُوبِ زَكَاةِ الْفِطْرِ صَاعًا مِنْ طَعَامٍ، وَاخْتَلَفُوا فِي إِخْرَاجِ قِيمَتِهَا نَقْدًا.",
+      "translation": "Allah membatasi penerima zakat pada delapan golongan. Ulama berselisih apakah seluruh golongan harus diberi merata atau boleh diberikan kepada sebagian saja, serta hukum memindahkan zakat ke negeri lain. Mereka sepakat atas wajibnya zakat fitrah sebesar satu sha' bahan makanan, namun berbeda pendapat tentang kebolehan membayarnya dengan nilai uang."
+    },
+    {
+      "title": "Kitab Puasa: Hukum, Syarat, Rukun, dan Pembatal Puasa",
+      "titleArabic": "كِتَابُ الصِّيَامِ",
+      "arabic": "اِتَّفَقُوا عَلَى وُجُوبِ صَوْمِ رَمَضَانَ بِرُؤْيَةِ الْهِلَالِ أَوْ إِكْمَالِ شَعْبَانَ ثَلَاثِينَ، وَاخْتَلَفُوا فِي اخْتِلَافِ الْمَطَالِعِ وَتَبْيِيتِ النِّيَّةِ كُلَّ لَيْلَةٍ، وَفِي إِفْطَارِ الْمُفْطِرِ عَمْدًا بِالْأَكْلِ هَلْ يَلْزَمُهُ الْكَفَّارَةُ مَعَ الْقَضَاءِ أَمِ الْقَضَاءُ فَقَطْ، وَفِي حُكْمِ صَوْمِ الْمُسَافِرِ وَالْمَرِيضِ وَالْحَامِلِ.",
+      "translation": "Ulama sepakat wajibnya puasa Ramadhan berdasarkan rukyatul hilal atau menyempurnakan Sya'ban tiga puluh hari. Mereka berselisih tentang perbedaan mathla' (wilayah terbit bulan), keharusan memperbarui niat setiap malam, kewajiban kafarat bagi yang sengaja berbuka dengan makan/minum (di samping qadha), serta ketentuan puasa bagi musafir, orang sakit, dan wanita hamil."
+    },
+    {
+      "title": "Kitab I'tikaf: Pengertian, Syarat, dan Pembatalnya",
+      "titleArabic": "كِتَابُ الِاعْتِكَافِ",
+      "arabic": "اَلِاعْتِكَافُ سُنَّةٌ مَشْرُوعَةٌ وَلَا يَجِبُ إِلَّا بِالنَّذْرِ، وَاخْتَلَفَ الْعُلَمَاءُ فِي اشْتِرَاطِ الصَّوْمِ لِصِحَّتِهِ وَفِي أَقَلِّ مُدَّتِهِ، وَفِي الْمَسْجِدِ الَّذِي يَصِحُّ فِيهِ الِاعْتِكَافُ هَلْ هُوَ الْمَسَاجِدُ الثَّلَاثَةُ خَاصَّةً أَمْ كُلُّ مَسْجِدٍ يُجَمَّعُ فِيهِ أَمْ كُلُّ مَسْجِدٍ مُطْلَقًا.",
+      "translation": "I'tikaf adalah ibadah sunnah yang tidak menjadi wajib kecuali karena nadzar. Ulama berselisih mengenai syarat puasa bagi sahnya i'tikaf, batas waktu minimalnya, serta masjid yang sah digunakan beri'tikaf apakah khusus tiga masjid utama, masjid jami', atau seluruh masjid secara umum."
+    },
+    {
+      "title": "Kitab Haji: Syarat Wajib, Miqat, dan Ihram",
+      "titleArabic": "كِتَابُ الْحَجِّ: شُرُوطُ الْوُجُوبِ وَالْمَوَاقِيتُ وَالْإِحْرَامُ",
+      "arabic": "اَلْحَجُّ فَرْضٌ مَرَّةً فِي الْعُمُرِ عَلَى الْمُسْتَطِيعِ، وَاخْتَلَفُوا فِي وُجُوبِهِ عَلَى الْفَوْرِ أَمْ عَلَى التَّرَاخِي وَفِي مَفْهُومِ الِاسْتِطَاعَةِ وَاشْتِرَاطِ الْمَحْرَمِ لِلْمَرْأَةِ. وَذَكَرُوا الْمَوَاقِيتَ الْمَكَانِيَّةَ وَالزَّمَانِيَّةَ وَأَنْسَاكَ الْإِحْرَامِ الثَّلَاثَةَ: الْإِفْرَادَ وَالتَّمَتُّعَ وَالْقِرَانَ وَأَيُّهَا أَفْضَلُ.",
+      "translation": "Haji wajib dilaksanakan sekali seumur hidup bagi yang mampu. Ulama berselisih apakah kewajibannya bersifat segera (faur) atau dapat ditunda (tarakhi), makna istitha'ah, serta syarat mahram bagi wanita. Dijelaskan pula miqat makani dan zamani serta tiga jenis manasik ihram (ifrad, tamattu', qiran) beserta keutamaan masing-masing."
+    },
+    {
+      "title": "Kitab Haji: Rukun, Wajib, Larangan Ihram, dan Umrah",
+      "titleArabic": "كِتَابُ الْحَجِّ: أَرْكَانُ الْحَجِّ وَوَاجِبَاتُهُ وَالْمَحْظُورَاتُ",
+      "arabic": "أَرْكَانُ الْحَجِّ: الْإِحْرَامُ وَالْوُقُوفُ بِعَرَفَةَ وَطَوَافُ الْإِفَاضَةِ وَالسَّعْيُ عِنْدَ الْجُمْهُورِ. وَاخْتَلَفُوا فِي الْمَبِيتِ بِمُزْدَلِفَةَ وَمِنًى وَرَمْيِ الْجِمَارِ وَالْحَلْقِ أَمْ التَّقْصِيرِ هَلْ هِيَ وَاجِبَاتٌ تُجْبَرُ بِالدَّمِ أَمْ سُنَنٌ، وَفِي حُكْمِ الْعُمْرَةِ هَلْ هِيَ وَاجِبَةٌ أَمْ سُنَّةٌ.",
+      "translation": "Rukun haji menurut mayoritas ulama ialah ihram, wuquf di Arafah, thawaf ifadhah, dan sa'i. Mereka berselisih mengenai mabit di Muzdalifah dan Mina, melempar jumrah, serta mencukur/memendekkan rambut apakah termasuk wajib haji yang ditambal dengan dam atau sunnah, serta hukum umrah apakah wajib atau sunnah."
+    },
+    {
+      "title": "Kitab Jihad: Hukum Perang, Tawanan, dan Harta Rampasan",
+      "titleArabic": "كِتَابُ الْجِهَادِ",
+      "arabic": "اَلْجِهَادُ فَرْضٌ عَلَى الْكِفَايَةِ، وَاخْتَلَفُوا فِي مُسْقِطَاتِهِ وَفِي قِتَالِ مَنْ لَمْ تَبْلُغْهُ الدَّعْوَةُ وَفِي قَتْلِ الشُّيُوخِ وَالرُّهْبَانِ، وَفِي التَّصَرُّفِ فِي الْأَسْرَى بَيْنَ الْمَنِّ وَالْفِدَاءِ وَالِاسْتِرْقَاقِ وَالْقَتْلِ، وَفِي قِسْمَةِ الْغَنِيمَةِ وَالْفَيْءِ وَأَحْكَامِ الْأَمَانِ وَالْهُدْنَةِ وَالْجِزْيَةِ.",
+      "translation": "Jihad hukumnya fardhu kifayah. Ulama berselisih mengenai uzur yang menggugurkannya, memerangi pihak yang belum sampai dakwah kepadanya, serta hukum tawanan perang antara dibebaskan cuma-cuma, ditebus, diperbudak, atau dihukum mati. Dibahas pula pembagian ghanimah dan fai', serta hukum jaminan keamanan (aman), gencatan senjata (hudnah), dan jizyah."
+    },
+    {
+      "title": "Kitab Sumpah dan Nadzar",
+      "titleArabic": "كِتَابُ الْأَيْمَانِ وَالنُّذُورِ",
+      "arabic": "اَلْيَمِينُ الْمُنْعَقِدَةُ بِاللَّهِ تَلْزَمُ فِيهَا الْكَفَّارَةُ عِنْدَ الْحِنْثِ، وَهِيَ إِطْعَامُ عَشَرَةِ مَسَاكِينَ أَوْ كِسْوَتُهُمْ أَوْ تَحْرِيرُ رَقَبَةٍ فَمَنْ لَمْ يَجِدْ فَصِيَامُ ثَلَاثَةِ أَيَّامٍ. وَاخْتَلَفُوا فِي الِاسْتِثْنَاءِ بِالْمَشِيئَةِ وَفِي يَمِينِ اللَّغْوِ وَالْغَمُوسِ، وَفِي نَذْرِ الْمَعْصِيَةِ وَالنَّذْرِ الْمُطْلَقِ.",
+      "translation": "Sumpah yang sah atas nama Allah mewajibkan kafarat jika dilanggar, yakni memberi makan sepuluh orang miskin, memberi mereka pakaian, atau memerdekakan budak; jika tidak mampu maka berpuasa tiga hari. Ulama berselisih mengenai syarat ucapan insyaAllah (istitsna'), definisi sumpah laghwu dan ghamus, serta hukum nadzar maksiat dan nadzar mutlak."
+    },
+    {
+      "title": "Kitab Kurban dan Aqiqah",
+      "titleArabic": "كِتَابُ الضَّحَايَا وَالْعَقِيقَةِ",
+      "arabic": "اِخْتَلَفَ الْعُلَمَاءُ فِي حُكْمِ الْأُضْحِيَّةِ هَلْ هِيَ سُنَّةٌ مُؤَكَّدَةٌ أَمْ وَاجِبَةٌ عَلَى الْمُوسِرِ، وَاتَّفَقُوا عَلَى اشْتِرَاطِ السَّلَامَةِ مِنَ الْعُيُوبِ الْفَاحِشَةِ وَالْبُلُوغِ فِي السِّنِّ. وَاخْتَلَفُوا فِي حُكْمِ الْعَقِيقَةِ عَنِ الْمَوْلُودِ وَعَدَدِهَا لِلذَّكَرِ وَالْأُنْثَى وَوَقْتِهَا.",
+      "translation": "Ulama berselisih mengenai hukum berkurban apakah sunnah muakkadah atau wajib bagi orang mampu, namun sepakat atas syarat bebasnya hewan dari cacat berat dan mencukupi batas umur. Mereka juga berbeda pendapat mengenai hukum aqiqah bagi bayi yang baru lahir, jumlah hewan untuk anak laki-laki dan perempuan, serta batas waktunya."
+    },
+    {
+      "title": "Kitab Sembelihan, Hewan Buruan, Makanan, dan Minuman",
+      "titleArabic": "كِتَابُ الذَّبَائِحِ وَالصَّيْدِ وَالْأَطْعِمَةِ وَالْأَشْرِبَةِ",
+      "arabic": "اِتَّفَقُوا عَلَى أَنَّ التَّذْكِيَةَ الشَّرْعِيَّةَ شَرْطٌ لِحِلِّ الْحَيَوَانِ الْمَقْدُورِ عَلَيْهِ إِلَّا السَّمَكَ وَالْجَرَادَ، وَاخْتَلَفُوا فِي اشْتِرَاطِ التَّسْمِيَةِ عَمْدًا وَسَهْوًا وَفِي ذَبِيحَةِ أَهْلِ الْكِتَابِ وَفِي ذَكَاةِ الْجَنِينِ بِذَكَاةِ أُمِّهِ. وَذَكَرُوا مَا يَحِلُّ وَمَا يَحْرُمُ مِنَ الْحَيَوَانَاتِ وَالْأَشْرِبَةِ الْمُسْكِرَةِ.",
+      "translation": "Ulama sepakat bahwa penyembelihan syar'i merupakan syarat halalnya hewan darat yang dapat dikuasai, selain ikan dan belalang. Mereka berselisih mengenai kewajiban membaca basmalah (saat sengaja maupun lupa), sembelihan Ahli Kitab, serta status janin dengan penyembelihan induknya. Dibahas pula rincian hewan yang halal dan haram dimakan serta keharaman minuman memabukkan."
+    },
+    {
+      "title": "Kitab Nikah: Khitbah, Rukun Nikah, Wali, dan Saksi",
+      "titleArabic": "كِتَابُ النِّكَاحِ: الْخِطْبَةُ وَالْأَرْكَانُ وَالْوَلِيُّ وَالشُّهُودُ",
+      "arabic": "اَلتَّرْغِيبُ فِي النِّكَاحِ مَعْلُومٌ، وَاخْتَلَفُوا فِي حُكْمِهِ هَلْ هُوَ وَاجِبٌ أَمْ مَنْدُوبٌ، وَفِي النَّظَرِ إِلَى الْمَخْطُوبَةِ. وَاخْتَلَفُوا فِي اشْتِرَاطِ الْوَلِيِّ فِي صِحَّةِ النِّكَاحِ وَفِي اشْتِرَاطِ الشُّهُودِ عِنْدَ الْعَقْدِ أَوْ إِعْلَانِهِ فَقَطْ، وَفِي إِجْبَارِ الْبِكْرِ وَالثَّيِّبِ وَحُكْمِ الْكَفَاءَةِ.",
+      "translation": "Anjuran menikah telah ma'lum dalam syariat, namun ulama berbeda pendapat tentang hukumnya apakah wajib atau sunnah serta batas kebolehan melihat calon istri. Mereka berselisih mengenai syarat wali bagi keabsahan nikah, syarat saksi saat akad atau cukup diumumkan, hak ijbar terhadap gadis atau janda, serta kedudukan kafa'ah (kesetaraan)."
+    },
+    {
+      "title": "Kitab Nikah: Mahar, Wanita Haram Dinikahi, dan Hak Suami Istri",
+      "titleArabic": "كِتَابُ النِّكَاحِ: الصَّدَاقُ وَالْمُحَرَّمَاتُ وَالْحُقُوقُ الزَّوْجِيَّةُ",
+      "arabic": "اَلصَّدَاقُ وَاجِبٌ بِالْعَقْدِ وَلَا حَدَّ لِأَكْثَرِهِ، وَاخْتَلَفُوا فِي أَقَلِّهِ وَفِي صِحَّةِ نِكَاحِ التَّفْوِيضِ وَنِكَاحِ الشِّغَارِ وَالْمُتْعَةِ. وَبَيَّنَ الْمُحَرَّمَاتِ بِالنَّسَبِ وَالرَّضَاعِ وَالْمُصَاهَرَةِ، وَاخْتَلَفُوا فِي عَدَدِ الرَّضَعَاتِ الْمُحَرِّمَةِ وَفِي حُكْمِ نِكَاحِ الْكِتَابِيَّةِ وَالْعَدْلِ بَيْنَ الزَّوْجَاتِ.",
+      "translation": "Mahar wajib diberikan sebab akad dan tidak ada batas maksimalnya, namun ulama berselisih mengenai batas minimalnya, serta hukum nikah tafwidh, syighar, dan mut'ah. Dijelaskan pula wanita yang haram dinikahi karena nasab, sepersusuan, dan mushaharah, perbedaan pendapat jumlah susuan yang mengharamkan, pernikahan dengan Ahli Kitab, dan keadilan antaristri."
+    },
+    {
+      "title": "Kitab Thalaq: Pembagian Thalaq, Lafaz, dan Ruju'",
+      "titleArabic": "كِتَابُ الطَّلَاقِ: أَقْسَامُهُ وَالرَّجْعَةُ",
+      "arabic": "اَلطَّلَاقُ يَنْقَسِمُ إِلَى سُنِّيٍّ وَبِدْعِيٍّ، وَاخْتَلَفُوا فِي وُقُوعِ الطَّلَاقِ الْبِدْعِيِّ كَالطَّلَاقِ فِي الْحَيْضِ وَالطَّلَاقِ الثَّلَاثِ بِلَفْظٍ وَاحِدٍ هَلْ يَقَعُ ثَلَاثًا أَمْ وَاحِدَةً، وَفِي طَلَاقِ الْمُكْرَهِ وَالسَّكْرَانِ وَالْمُعَلَّقِ بِالشَّرْطِ، وَفِي كَيْفِيَّةِ الرَّجْعَةِ هَلْ تَحْصُلُ بِالْفِعْلِ أَمْ لَا بُدَّ مِنَ الْقَوْلِ.",
+      "translation": "Thalaq terbagi menjadi thalaq sunni dan thalaq bid'i. Ulama berselisih mengenai jatuhnya thalaq bid'i seperti thalaq saat haid dan thalaq tiga sekaligus dengan satu lafaz apakah jatuh tiga atau satu. Dibahas pula thalaq orang terpaksa, orang mabuk, thalaq bersyarat (ta'liq), serta tata cara rujuk apakah sah dengan perbuatan atau harus dengan ucapan."
+    },
+    {
+      "title": "Kitab Khulu', Ila', Zhihar, dan Li'an",
+      "titleArabic": "كِتَابُ الْخُلْعِ وَالْإِيلَاءِ وَالظِّهَارِ وَاللِّعَانِ",
+      "arabic": "اَلْخُلْعُ بَذْلُ الْمَرْأَةِ الْعِوَضَ لِتَخْلِيصِ نَفْسِهَا وَاخْتَلَفُوا هَلْ هُوَ طَلَاقٌ أَمْ فَسْخٌ. وَالْإِيلَاءُ هُوَ الْحَلِفُ عَلَى تَرْكِ الْوَطْءِ أَكْثَرَ مِنْ أَرْبَعَةِ أَشْهُرٍ. وَالظِّهَارُ تَشْبِيهُ الزَّوْجَةِ بِمَنْ تَحْرُمُ عَلَيْهِ وَتَجِبُ فِيهِ الْكَفَّارَةُ. وَاللِّعَانُ أَيْمَانٌ مُؤَكَّدَةٌ عِنْدَ قَذْفِ الزَّوْجِ امْرَأَتَهُ أَوْ نَفْيِ الْوَلَدِ.",
+      "translation": "Khulu' adalah tebusan yang dibayar istri untuk berpisah; ulama berselisih apakah ia berstatus thalaq atau fasakh. Ila' adalah sumpah suami tidak menggauli istri lebih dari empat bulan. Zhihar adalah menyamakan istri dengan mahram sehingga mewajibkan kafarat. Adapun li'an adalah sumpah berat di hadapan hakim ketika suami menuduh istrinya berzina atau mengingkari nasab anak."
+    },
+    {
+      "title": "Kitab 'Iddah, Ihdad (Berkabung), dan Nafkah",
+      "titleArabic": "كِتَابُ الْعِدَّةِ وَالْإِحْدَادِ وَالنَّفَقَاتِ",
+      "arabic": "تَجِبُ الْعِدَّةُ بِالْفُرْقَةِ بَعْدَ الدُّخُولِ، وَعِدَّةُ ذَاتِ الْأَقْرَاءِ ثَلَاثَةُ قُرُوءٍ وَاخْتَلَفُوا فِي الْقُرْءِ هَلْ هُوَ الطُّهْرُ أَمِ الْحَيْضُ، وَعِدَّةُ الْمُتَوَفَّى عَنْهَا زَوْجُهَا أَرْبَعَةُ أَشْهُرٍ وَعَشْرًا مَعَ وُجُوبِ الْإِحْدَادِ. وَاخْتَلَفُوا فِي نَفَقَةِ الْمَبْتُوتَةِ وَسُكْنَاهَا وَفِي نَفَقَةِ الْأَقَارِبِ وَالْحَضَانَةِ.",
+      "translation": "Masa iddah wajib dijalani akibat perpisahan setelah dukhul. Iddah wanita yang masih haid adalah tiga quru', yang diperselisihkan ulama maknanya antara masa suci atau masa haid. Iddah wafat adalah empat bulan sepuluh hari disertai kewajiban ihdad. Ulama juga berselisih mengenai nafkah dan tempat tinggal wanita yang ditalak ba'in, nafkah kerabat, serta hak asuh anak (hadhanah)."
+    },
+    {
+      "title": "Kitab Jual Beli: Syarat Sah dan Hukum Riba",
+      "titleArabic": "كِتَابُ الْبُيُوعِ: شُرُوطُ الصِّحَّةِ وَالرِّبَا",
+      "arabic": "أَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا، وَيَتِمُّ الْبَيْعُ بِالْإِيجَابِ وَالْقَبُولِ وَتَرَاضِي الْمُتَعَاقِدَيْنِ، وَاخْتَلَفُوا فِي بَيْعِ الْمُعَاطَاةِ وَبَيْعِ الْفُضُولِيِّ. وَالرِّبَا قِسْمَانِ: رِبَا النَّسِيئَةِ وَرِبَا الْفَضْلِ فِي الْأَصْنَافِ السِّتَّةِ، وَاخْتَلَفُوا فِي عِلَّةِ الرِّبَا فِي النَّقْدَيْنِ وَالطَّعَامِ هَلْ هِيَ الْوَرْقِيَّةُ وَالطُّعْمُ أَمِ الِاقْتِيَاتُ وَالِادِّخَارُ أَمِ الْكَيْلُ وَالْوَزْنُ.",
+      "translation": "Allah menghalalkan jual beli dan mengharamkan riba. Jual beli sah dengan ijab qabul dan kerelaan kedua pihak; ulama berselisih tentang jual beli mu'athah (tanpa lafaz) dan jual beli fudhuli (tanpa izin pemilik). Riba terbagi menjadi riba nasi'ah dan riba fadhl pada enam komoditas, dengan perbedaan pendapat mengenai illat riba antara nilai tukar, makanan pokok yang tahan lama, atau takaran dan timbangan."
+    },
+    {
+      "title": "Kitab Jual Beli: Gharar dan Transaksi Terlarang",
+      "titleArabic": "كِتَابُ الْبُيُوعِ: الْغَرَرُ وَالْبُيُوعُ الْمَنْهِيُّ عَنْهَا",
+      "arabic": "نَهَى النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ بَيْعِ الْغَرَرِ وَعَنْ بَيْعِ مَا لَيْسَ عِنْدَكَ وَعَنْ بَيْعِ الثَّمَرَةِ قَبْلَ بُدُوِّ صَلَاحِهَا وَعَنِ الْمُزَابَنَةِ وَالْمُحَاقَلَةِ وَبَيْعِ الْعِينَةِ وَبَيْعَتَيْنِ فِي بَيْعَةٍ. وَاخْتَلَفَ الْفُقَهَاءُ فِي تَحْدِيدِ الْغَرَرِ الْمُؤَثِّرِ فِي فَسَادِ الْعَقْدِ مِنَ الْغَرَرِ الْيَسِيرِ الْمَعْفُوِّ عَنْهُ.",
+      "translation": "Nabi shallallahu 'alaihi wa sallam melarang jual beli gharar, menjual barang yang belum dimiliki, menjual buah sebelum tampak kelayakannya, muzabanah, muhaqalah, bai' al-'inah, serta dua transaksi dalam satu akad. Para fuqaha berselisih dalam membedakan antara gharar besar yang membatalkan akad dan gharar ringan yang dimaafkan."
+    },
+    {
+      "title": "Kitab Sharf (Penukaran Uang) dan Salam (Pesanan)",
+      "titleArabic": "كِتَابُ الصَّرْفِ وَالسَّلَمِ",
+      "arabic": "اَلصَّرْفُ هُوَ بَيْعُ النَّقْدِ بِالنَّقْدِ، وَيُشْتَرَطُ فِيهِ التَّقَابُضُ فِي الْمَجْلِسِ وَالتَّمَاثُلُ إِذَا اتَّحَدَ الْجِنْسُ. وَالسَّلَمُ بَيْعُ مَوْصُوفٍ فِي الذِّمَّةِ إِلَى أَجَلٍ مَعْلُومٍ بِثَمَنٍ مَقْبُوضٍ فِي الْمَجْلِسِ، وَاخْتَلَفُوا فِي السَّلَمِ الْحَالِّ وَفِي مِقْدَارِ الْأَجَلِ وَشُرُوطِ الْمُسْلَمِ فِيهِ.",
+      "translation": "Sharf adalah transaksi jual beli mata uang dengan mata uang yang mensyaratkan serah terima tunai di majelis akad dan kesamaan ukuran bila sejenis. Salam adalah jual beli barang terdeskripsi dalam tanggungan hingga tempo tertentu dengan modal yang dibayar lunas di majelis akad; ulama berselisih tentang kebolehan salam tunai, batas tempo, dan rincian syarat barang pesanan."
+    },
+    {
+      "title": "Kitab Khiyar, Murabahah, dan Iqalah",
+      "titleArabic": "كِتَابُ الْخِيَارِ وَالْمُرَابَحَةِ وَالْإِقَالَةِ",
+      "arabic": "يَثْبُتُ الْخِيَارُ فِي الْبَيْعِ بِالشَّرْطِ وَبِالْعَيْبِ وَبِالْمَجْلِسِ عِنْدَ الشَّافِعِيِّ وَأَحْمَدَ خِلَافًا لِمَالِكٍ وَأَبِي حَنِيفَةَ. وَالْمُرَابَحَةُ بَيْعٌ بِالثَّمَنِ الْأَوَّلِ مَعَ زِيَادَةِ رِبْحٍ مَعْلُومٍ. وَالْإِقَالَةُ رَفْعُ الْعَقْدِ بِتَرَاضِي الطَّرَفَيْنِ، وَاخْتَلَفُوا هَلْ هِيَ فَسْخٌ أَمْ بَيْعٌ جَدِيدٌ.",
+      "translation": "Hak khiyar (memilih melanjutkan atau membatalkan akad) berlaku karena syarat, cacat barang, dan khiyar majelis menurut Syafi'i dan Ahmad berbeda dengan Malik dan Abu Hanifah. Murabahah adalah penjualan dengan harga modal ditambah margin keuntungan yang diketahui. Iqalah adalah pembatalan akad atas kerelaan kedua pihak yang diperselisihkan statusnya apakah fasakh atau jual beli baru."
+    },
+    {
+      "title": "Kitab Rahn (Gadai)",
+      "titleArabic": "كِتَابُ الرَّهْنِ",
+      "arabic": "اَلرَّهْنُ جَعْلُ عَيْنٍ مَالِيَّةٍ وَثِيقَةً بِدَيْنٍ يُسْتَوْفَى مِنْهَا عِنْدَ تَعَذُّرِ الْوَفَاءِ، وَيَجُوزُ فِي السَّفَرِ وَالْحَضَرِ. وَاخْتَلَفُوا فِي اشْتِرَاطِ الْقَبْضِ لِلُزُومِ الرَّهْنِ وَفِي انْتِفَاعِ الْمُرْتَهِنِ بِالرَّهْنِ وَفِي هَلَاكِ الرَّهْنِ عَلَى مَنْ يَكُونُ ضَمَانُهُ.",
+      "translation": "Rahn adalah menjadikan barang bernilai harta sebagai jaminan utang yang dapat dilunasi darinya saat debitur gagal bayar, dan boleh dilakukan baik saat safar maupun mukim. Ulama berselisih mengenai syarat serah terima (qabdh) bagi mengikatnya gadai, kebolehan pemanfaatan barang gadai oleh penerima gadai, serta pihak yang menanggung risiko kerusakan barang gadai."
+    },
+    {
+      "title": "Kitab Taflis (Kepailitan) dan Hajr (Pengampuan)",
+      "titleArabic": "كِتَابُ التَّفْلِيسِ وَالْحَجْرِ",
+      "arabic": "يُحْجَرُ عَلَى الْمُفْلِسِ الَّذِي زَادَتْ دُيُونُهُ عَلَى مَالِهِ بِطَلَبِ الْغُرَمَاءِ وَيُبَاعُ مَالُهُ وَيُقْسَمُ بَيْنَهُمْ بِالْحِصَصِ، وَاخْتَلَفُوا فِي حَقِّ مَنْ وَجَدَ عَيْنَ مَالِهِ عِنْدَ الْمُفْلِسِ. وَيُحْجَرُ كَذَلِكَ عَلَى الصَّغِيرِ وَالْمَجْنُونِ وَالسَّفِيهِ حِفْظًا لِأَمْوَالِهِمْ.",
+      "translation": "Orang pailit yang utangnya melebihi hartanya dikenai penetapan hajr atas tuntutan para kreditur, lalu hartanya dijual dan dibagikan secara proporsional; ulama berselisih mengenai hak pemilik barang yang mendapati barangnya masih utuh pada orang pailit tersebut. Hajr juga diberlakukan terhadap anak kecil, orang gila, dan orang boros (safih) demi menjaga harta mereka."
+    },
+    {
+      "title": "Kitab Shulh (Perdamaian dalam Sengketa)",
+      "titleArabic": "كِتَابُ الصُّلْحِ",
+      "arabic": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلَّا صُلْحًا حَرَّمَ حَلَالًا أَوْ أَحَلَّ حَرَامًا، وَهُوَ يَجُوزُ عَلَى الْإِقْرَارِ وَيُجْزَى مَجْرَى الْبَيْعِ أَوِ الْإِجَارَةِ أَوِ الْهِبَةِ. وَاخْتَلَفَ الْعُلَمَاءُ فِي صِحَّةِ الصُّلْحِ عَنِ الْإِنْكَارِ، وَفِي الصُّلْحِ عَنِ الْمَجْهُولِ.",
+      "translation": "Perdamaian (shulh) dibolehkan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram. Shulh atas dasar pengakuan disamakan hukumnya dengan jual beli, sewa, atau hibah. Ulama berselisih mengenai keabsahan shulh atas dasar pengingkaran terdakwa dan shulh terhadap hak yang tidak diketahui kadarnya."
+    },
+    {
+      "title": "Kitab Kafalah (Penjaminan) dan Hawalah (Pengalihan Utang)",
+      "titleArabic": "كِتَابُ الْكَفَالَةِ وَالْحَوَالَةِ",
+      "arabic": "اَلْكَفَالَةُ ضَمُّ ذِمَّةِ الْكَفِيلِ إِلَى ذِمَّةِ الْمَكْفُولِ عَنْهُ فِي الْمُطَالَبَةِ بِالدَّيْنِ أَوِ النَّفْسِ، وَاخْتَلَفُوا فِي صِحَّةِ الْكَفَالَةِ بِالْوَجْهِ وَبِالدَّيْنِ الْمَجْهُولِ. وَالْحَوَالَةُ نَقْلُ الدَّيْنِ مِنْ ذِمَّةٍ إِلَى أُخْرَى، وَتَبْرَأُ بِهَا ذِمَّةُ الْمُحِيلِ عِنْدَ الْجُمْهُورِ إِلَّا إِذَا تُوِيَ حَقُّ الْمُحَالِ.",
+      "translation": "Kafalah adalah menggabungkan tanggungan penjamin kepada tanggungan pihak terjamin dalam penagihan utang atau kehadiran diri; ulama berselisih tentang keabsahan kafalah badan dan kafalah utang yang belum jelas jumlahnya. Hawalah adalah pengalihan utang dari satu tanggungan ke tanggungan lain yang membebaskan pihak pengalih menurut mayoritas ulama."
+    },
+    {
+      "title": "Kitab Wakalah (Perwakilan)",
+      "titleArabic": "كِتَابُ الْوَكَالَةِ",
+      "arabic": "اَلْوَكَالَةُ إِقَامَةُ الْإِنْسَانِ غَيْرَهُ مَقَامَ نَفْسِهِ فِي تَصَرُّفٍ جَائِزٍ مَعْلُومٍ، وَتَصِحُّ فِي الْعُقُودِ وَالْخُصُومَاتِ وَاسْتِيفَاءِ الْحُقُوقِ. وَاخْتَلَفُوا فِي جَوَازِ التَّوْكِيلِ فِي الْحُدُودِ وَفِي عَزْلِ الْوَكِيلِ قَبْلَ عِلْمِهِ وَفِي تَعَدِّي الْوَكِيلِ وَضَمَانِهِ.",
+      "translation": "Wakalah adalah pendelegasian wewenang oleh seseorang kepada orang lain dalam tindakan hukum yang dibolehkan dan jelas, mencakup akad, litigasi, serta penagihan hak. Ulama berselisih mengenai kebolehan perwakilan dalam pelaksanaan hudud, pencabutan mandat wakil sebelum diketahuinya, serta batas tanggung jawab wakil jika melampaui mandat."
+    },
+    {
+      "title": "Kitab Syirkah (Perkongsian) dan Qiradh (Mudharabah)",
+      "titleArabic": "كِتَابُ الشِّرْكَةِ وَالْقِرَاضِ",
+      "arabic": "تَصِحُّ شَرِكَةُ الْعِنَانِ بِاتِّفَاقٍ بِأَنْ يَشْتَرِكَا بِمَالَيْهِمَا وَيَعْمَلَا فِيهِ، وَاخْتَلَفُوا فِي شَرِكَةِ الْمُفَاوَضَةِ وَشَرِكَةِ الْأَبْدَانِ وَشَرِكَةِ الْوُجُوهِ. وَالْقِرَاضُ أَنْ يَدْفَعَ الْمَالُ إِلَى مَنْ يَتَّجِرُ فِيهِ بِجُزْءٍ شَائِعٍ مِنَ الرِّبْحِ، وَاخْتَلَفُوا فِي اشْتِرَاطِ كَوْنِ رَأْسِ الْمَالِ نَقْدًا لَا عَرْضًا.",
+      "translation": "Syirkah 'inan disepakati keabsahannya, yakni dua pihak menggabungkan modal dan bekerja bersama. Ulama berselisih tentang syirkah mufawadhah, syirkah abdan (kerja), dan syirkah wujuh (reputasi). Qiradh (mudharabah) adalah penyerahan modal kepada pengelola dengan pembagian nisbah keuntungan bersama; ulama berbeda pendapat apakah modal wajib berupa uang tunai atau boleh berupa barang."
+    },
+    {
+      "title": "Kitab Musaqah dan Muzara'ah (Bagi Hasil Pertanian)",
+      "titleArabic": "كِتَابُ الْمُسَاقَاةِ وَالْمُزَارَعَةِ",
+      "arabic": "اَلْمُسَاقَاةُ دَفْعُ الشَّجَرِ إِلَى مَنْ يَسْقِيهِ وَيَقُومُ عَلَيْهِ بِجُزْءٍ مَعْلُومٍ مِنْ ثَمَرِهِ، أَجَازَهَا الْجُمْهُورُ لِعَمَلِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي خَيْبَرَ وَمَنَعَهَا أَبُو حَنِيفَةَ. وَالْمُزَارَعَةُ دَفْعُ الْأَرْضِ لِلزِّرَاعَةِ بِجُزْءٍ مِنَ الْخَارِجِ، وَاخْتَلَفُوا فِيهَا لِتَعَارُضِ أَحَادِيثِ النَّهْيِ وَحَدِيثِ خَيْبَرَ.",
+      "translation": "Musaqah adalah penyerahan pemeliharaan kebun kepada penggarap dengan imbalan persentase hasil panen, yang dibolehkan mayoritas ulama berdasarkan praktik Nabi di Khaibar namun ditolak Abu Hanifah. Muzara'ah adalah bagi hasil garapan lahan pertanian, yang diperselisihkan ulama karena pertentangan antara hadis larangan penyewaan lahan dengan hadis Khaibar."
+    },
+    {
+      "title": "Kitab Ijarah (Sewa-Menyewa) dan Ju'alah (Sayembara)",
+      "titleArabic": "كِتَابُ الْإِجَارَةِ وَالْجُعَالَةِ",
+      "arabic": "اَلْإِجَارَةُ عَقْدٌ عَلَى مَنْفَعَةٍ مَعْلُومَةٍ مُبَاحَةٍ بِعِوَضٍ مَعْلُومٍ، وَاخْتَلَفُوا فِي انْفِسَاخِهَا بِالْمَوْتِ وَفِي أَخْذِ الْأُجْرَةِ عَلَى تَعْلِيمِ الْقُرْآنِ وَالطَّاعَاتِ وَضَمَانِ الْأَجِيرِ الْمُشْتَرَكِ. وَالْجُعَالَةُ التِزَامُ عِوَضٍ مَعْلُومٍ عَلَى عَمَلٍ مَعْلُومٍ أَوْ مَجْهُولٍ عَسِرٍ كَرَدِّ الضَّالَّةِ، أَجَازَهَا الْجُمْهُورُ دُونَ الْحَنَفِيَّةِ.",
+      "translation": "Ijarah adalah akad atas pemanfaatan jasa atau benda yang jelas dan mubah dengan imbalan tertentu. Ulama berselisih apakah ijarah batal sebab kematian, hukum mengambil upah atas pengajaran Al-Qur'an dan ibadah, serta tanggung jawab ganti rugi pekerja umum (ajir musytarak). Ju'alah adalah janji imbalan atas keberhasilan pekerjaan tertentu seperti mengembalikan barang hilang, yang dibolehkan jumhur namun ditolak Hanafiyah."
+    },
+    {
+      "title": "Kitab Ariyah (Pinjam-Meminjam) dan Wadi'ah (Titipan)",
+      "titleArabic": "كِتَابُ الْعَارِيَةِ وَالْوَدِيعَةِ",
+      "arabic": "اَلْعَارِيَةُ إِبَاحَةُ الِانْتِفَاعِ بِعَيْنٍ بِغَيْرِ عِوَضٍ مَعَ بَقَاءِ رَقَبَتِهَا، وَاخْتَلَفُوا فِي ضَمَانِ الْمُسْتَعِيرِ إِذَا تَلِفَتْ مِنْ غَيْرِ تَعَدٍّ وَلَا تَفْرِيطٍ. وَالْوَدِيعَةُ اسْتِنَابَةٌ فِي حِفْظِ مَالٍ، وَالْمُودَعُ أَمِينٌ لَا يَضْمَنُ إِلَّا بِالتَّعَدِّي أَوِ التَّفْرِيطِ بِاتِّفَاقٍ.",
+      "translation": "Ariyah adalah pemberian izin memanfaatkan barang secara cuma-cuma dengan tetap menjaga wujud asalnya; ulama berselisih apakah peminjam wajib menanggung ganti rugi jika barang rusak tanpa kelalaian. Adapun wadi'ah adalah akad penitipan harta di mana penerima titipan berstatus pemegang amanah yang sepakat ulama tidak menanggung ganti rugi kecuali bila melampaui batas atau lalai."
+    },
+    {
+      "title": "Kitab Ghashb (Perampasan) dan Syuf'ah (Hak Beli Prioritas)",
+      "titleArabic": "كِتَابُ الْغَصْبِ وَالشُّفْعَةِ",
+      "arabic": "اَلْغَصْبُ أَخْذُ مَالِ الْغَيْرِ ظُلْمًا وَعُدْوَانًا، وَيَجِبُ رَدُّ الْعَيْنِ الْمَغْصُوبَةِ وَزِيَادَتِهَا أَوْ مِثْلِهَا وَقِيمَتِهَا عِنْدَ التَّلَفِ. وَالشُّفْعَةُ حَقُّ الشَّرِيكِ فِي انْتِزَاعِ حِصَّةِ شَرِيكِهِ الْمَبِيعَةِ مِنَ الْمُشْتَرِي بِالثَّمَنِ، وَاخْتَلَفُوا فِي شُفْعَةِ الْجَارِ الْمُلَاصِقِ وَفِي الشُّفْعَةِ فِي الْمَنْقُولِ.",
+      "translation": "Ghashb adalah mengambil harta orang lain secara zalim dan paksa; pelakunya wajib mengembalikan barang beserta tambahannya, atau mengganti barang sejenis/nilainya bila rusak. Syuf'ah adalah hak mitra kepemilikan untuk mengambil alih bagian mitranya yang dijual kepada pihak luar dengan harga yang sama; ulama berselisih mengenai hak syuf'ah bagi tetangga yang berbatasan dan pada benda bergerak."
+    },
+    {
+      "title": "Kitab Qismah (Pembagian Harta Bersama) dan Ihya' al-Mawat",
+      "titleArabic": "كِتَابُ الْقِسْمَةِ وَإِحْيَاءِ الْمَوَاتِ",
+      "arabic": "تَجِبُ الْقِسْمَةُ عِنْدَ طَلَبِ الشَّرِيكِ فِيمَا يَقْبَلُ الْقِسْمَةَ مِنْ غَيْرِ ضَرَرٍ، وَتُقْسَمُ الْمَنَافِعُ بِالْمُهَايَأَةِ. وَإِحْيَاءُ الْمَوَاتِ هُوَ تَعْمِيرُ الْأَرْضِ الْخَالِيَةِ الَّتِي لَا مَالِكَ لَهَا، فَيَمْلِكُهَا الْمُحْيِي، وَاخْتَلَفُوا فِي اشْتِرَاطِ إِذْنِ الْإِمَامِ فِي ذَلِكَ.",
+      "translation": "Pembagian aset bersama (qismah) wajib dipenuhi bila diminta salah satu mitra sepanjang tidak menimbulkan kerusakan, sedangkan pembagian manfaat dilakukan dengan bergiliran (muhaya'ah). Ihya' al-mawat adalah menggarap lahan tak bertuan sehingga menjadi milik penggarapnya; ulama berselisih mengenai keharusan izin pemerintah dalam proses tersebut."
+    },
+    {
+      "title": "Kitab Luqathah (Barang Temuan)",
+      "titleArabic": "كِتَابُ اللُّقَطَةِ",
+      "arabic": "مَنْ وَجَدَ لُقَطَةً لَهَا قِيمَةٌ وَجَبَ عَلَيْهِ تَعْرِيفُهَا سَنَةً فِي الْمَجَامِعِ ثُمَّ تَمَلَّكَهَا أَوْ تَصَدَّقَ بِهَا مَعَ الضَّمَانِ إِنْ جَاءَ صَاحِبُهَا، وَاخْتَلَفُوا فِي لُقَطَةِ الْحَرَمِ وَفِي تَمَلُّكِ الْغَنِيِّ لَهَا بَعْدَ التَّعْرِيفِ وَفِي ضَوَالِّ الْإِبِلِ وَالْغَنَمِ.",
+      "translation": "Barang siapa menemukan barang berharga yang tercecer wajib mengumumkannya selama satu tahun di tempat keramaian, lalu setelah itu boleh memilikinya atau menyedekahkannya dengan jaminan mengganti apabila pemiliknya kelak datang. Ulama berselisih mengenai hukum barang temuan di Tanah Haram, hak kepemilikan orang kaya atas temuan tersebut, serta hukum unta dan kambing tersesat."
+    },
+    {
+      "title": "Kitab Hibah dan Sedekah",
+      "titleArabic": "كِتَابُ الْهِبَةِ وَالصَّدَقَةِ",
+      "arabic": "اَلْهِبَةُ تَمْلِيكٌ فِي الْحَيَاةِ بِغَيْرِ عِوَضٍ، وَاخْتَلَفُوا فِي اشْتِرَاطِ الْقَبْضِ لِتَمَامِ الْهِبَةِ وَفِي الرُّجُوعِ فِيهَا بَعْدَ الْقَبْضِ هَلْ يَجُوزُ لِلْوَالِدِ خَاصَّةً أَمْ لِغَيْرِهِ، وَفِي حُكْمِ التَّسْوِيَةِ بَيْنَ الْأَوْلَادِ فِي الْعَطِيَّةِ وَفِي هِبَةِ الْعُمْرَى وَالرُّقْبَى.",
+      "translation": "Hibah adalah pemberian hak milik semasa hidup tanpa imbalan. Ulama berselisih mengenai syarat serah terima (qabdh) bagi sempurnanya hibah, hukum menarik kembali hibah setelah diterima (apakah khusus bagi orang tua kepada anaknya atau lebih luas), kewajiban bersikap adil dalam pemberian kepada anak-anak, serta hukum hibah 'umra dan ruqba."
+    },
+    {
+      "title": "Kitab Wasiat",
+      "titleArabic": "كِتَابُ الْوَصَايَا",
+      "arabic": "تَجُوزُ الْوَصِيَّةُ فِي الثُّلُثِ فَأَقَلَّ لِغَيْرِ الْوَارِثِ، وَتَبْطُلُ فِيمَا زَادَ عَلَى الثُّلُثِ أَوْ لِوَارِثٍ إِلَّا بِإِجَازَةِ الْوَرَثَةِ. وَاخْتَلَفُوا فِي حُكْمِ إِجَازَتِهِمْ هَلْ هِيَ تَنْفِيذٌ لِلْوَصِيَّةِ أَمْ عَطِيَّةٌ مُبْتَدَأَةٌ، وَفِي التَّنَازُعِ عَلَى الْمُوَصَّى بِهِ وَالْإِيصَاءِ بِالْحَمْلِ وَالْمَعْدُومِ.",
+      "translation": "Wasiat sah maksimal sepertiga dari harta peninggalan dan ditujukan kepada selain ahli waris; wasiat melebihi sepertiga atau kepada ahli waris tidak sah kecuali disetujui para ahli waris. Ulama berselisih apakah persetujuan ahli waris itu berstatus pengesahan wasiat atau hibah baru, serta hukum wasiat kepada janin atau pihak yang belum ada."
+    },
+    {
+      "title": "Kitab Fara'idh (Hukum Kewarisan)",
+      "titleArabic": "كِتَابُ الْفَرَائِضِ",
+      "arabic": "يَتَعَلَّقُ بِالتَّرِكَةِ حُقُوقٌ مُرَتَّبَةٌ: التَّجْهِيزُ وَالدُّيُونُ وَالْوَصَايَا ثُمَّ الْإِرْثُ. وَأَسْبَابُ الْإِرْثِ النَّسَبُ وَالنِّكَاحُ وَالْوَلَاءُ، وَمَوَانِعُهُ الْقَتْلُ وَاخْتِلَافُ الدِّينِ وَالرِّقُّ. وَاخْتَلَفُوا فِي مَسَائِلَ كَالْجَدِّ مَعَ الْإِخْوَةِ وَالْعَوْلِ وَالرَّدِّ وَتَوْرِيثِ ذَوِي الْأَرْحَامِ وَالْمُشَرَّكَةِ.",
+      "translation": "Harta peninggalan terkait dengan urutan hak: pengurusan jenazah, pelunasan utang, pelaksanaan wasiat, lalu pembagian waris. Sebab waris adalah nasab, pernikahan, dan wala', sedangkan penghalangnya adalah pembunuhan, perbedaan agama, dan perbudakan. Ulama berselisih dalam masalah bagian kakek bersama saudara, 'aul, radd, waris dzawil arham, dan kasus musyarakah."
+    },
+    {
+      "title": "Kitab Pembebasan Budak ('Itq, Mukatab, Mudabbar, dan Ummu Walad)",
+      "titleArabic": "كِتَابُ الْعِتْقِ وَالْمُكَاتَبِ وَالْمُدَبَّرِ وَأُمَّهَاتِ الْأَوْلَادِ",
+      "arabic": "اَلْعِتْقُ قُرْبَةٌ مَحْبُوبَةٌ وَيَثْبُتُ بِهِ الْوَلَاءُ لِلْمُعْتِقِ. وَيَتَنَاوَلُ الْبَابُ أَحْكَامَ عِتْقِ بَعْضِ الْعَبْدِ وَالْمُشْتَرَكِ، وَالْمُكَاتَبِ الَّذِي يَشْتَرِي نَفْسَهُ بِمَالٍ مُنَجَّمٍ، وَالْمُدَبَّرِ الَّذِي عُلِّقَ عِتْقُهُ بِمَوْتِ سَيِّدِهِ، وَأُمِّ الْوَلَدِ الَّتِي تَعْتِقُ بِمَوْتِ سَيِّدِهَا.",
+      "translation": "Memerdekakan budak adalah ibadah mulia yang melahirkan hak wala' bagi pembebasnya. Bab ini merinci hukum memerdekakan sebagian kepemilikan budak, budak mukatab yang menebus kemerdekaannya secara bertahap, budak mudabbar yang kemerdekaannya digantungkan pada wafatnya tuan, serta ummu walad yang otomatis merdeka sepeninggal tuannya."
+    },
+    {
+      "title": "Kitab Jinayat: Pelukaan, Pembunuhan, dan Qishash",
+      "titleArabic": "كِتَابُ الْجِرَاحِ وَالْقِصَاصِ",
+      "arabic": "اَلْقَتْلُ ثَلَاثَةُ أَقْسَامٍ: عَمْدٌ وَشِبْهُ عَمْدٍ وَخَطَأٌ. وَيَجِبُ الْقَوَدُ فِي الْعَمْدِ الْعُدْوَانِ بِشَرْطِ التَّكَافُؤِ، وَاخْتَلَفُوا فِي قَتْلِ الْمُسْلِمِ بِالْكَافِرِ وَالْحُرِّ بِالْعَبْدِ وَالْجَمَاعَةِ بِالْوَاحِدِ وَالْوَالِدِ بِوَلَدِهِ. وَيَجْرِي الْقِصَاصُ فِي الْأَطْرَافِ وَالْجِرَاحِ الْمُمْكِنِ فِيهَا الْمُمَاثَلَةُ.",
+      "translation": "Pembunuhan terbagi menjadi tiga kategori: sengaja ('amd), semi sengaja (syibh 'amd), dan tersalah (khatha'). Qishash wajib pada pembunuhan sengaja dengan syarat kesetaraan; ulama berselisih mengenai qishash muslim yang membunuh non-muslim, orang merdeka terhadap budak, kelompok terhadap satu korban, dan orang tua terhadap anaknya. Qishash juga berlaku pada pelukaan anggota tubuh yang memungkinkan kesepadanan."
+    },
+    {
+      "title": "Kitab Diyat (Denda Darah) dan Qasamah",
+      "titleArabic": "كِتَابُ الدِّيَاتِ وَالْقَسَامَةِ",
+      "arabic": "اَلدِّيَةُ الْكَامِلَةُ مِائَةٌ مِنَ الْإِبِلِ فِي النَّفْسِ، وَتُغَلَّظُ فِي الْعَمْدِ وَشِبْهِ الْعَمْدِ وَتُخَفَّفُ فِي الْخَطَإِ عَلَى الْعَاقِلَةِ. وَاخْتَلَفُوا فِي دِيَةِ الْمَرْأَةِ وَدِيَةِ الذِّمِّيِّ وَمَقَادِيرِ دِيَاتِ الْأَعْضَاءِ وَالْحُكُومَةِ. وَالْقَسَامَةُ خَمْسُونَ يَمِينًا تُثْبِتُ دَمَ الْقَتِيلِ عِنْدَ وُجُودِ اللَّوْثِ.",
+      "translation": "Diyat penuh atas nyawa adalah seratus ekor unta, yang diperberat sifatnya pada pembunuhan sengaja atau semi sengaja dan diringankan pada pembunuhan tersalah dengan dibebankan kepada 'aqilah (kerabat). Ulama berselisih tentang kadar diyat wanita, ahli dzimmah, dan rincian diyat anggota tubuh. Qasamah adalah lima puluh sumpah untuk pembuktian pembunuhan ketika terdapat indikasi kuat (lauts)."
+    },
+    {
+      "title": "Kitab Hudud: Had Zina dan Had Qadzaf",
+      "titleArabic": "كِتَابُ الْحُدُودِ: حَدُّ الزِّنَا وَحَدُّ الْقَذْفِ",
+      "arabic": "حَدُّ الزَّانِي غَيْرِ الْمُحْصَنِ مِائَةُ جَلْدَةٍ، وَاخْتَلَفُوا فِي التَّغْرِيبِ عَامًا، وَحَدُّ الْمُحْصَنِ الرَّجْمُ. وَيَثْبُتُ الزِّنَا بِالْإِقْرَارِ أَوْ بِشَهَادَةِ أَرْبَعَةٍ عُدُولٍ. وَحَدُّ الْقَذْفِ ثَمَانُونَ جَلْدَةً لِمَنْ رَمَى مُحْصَنًا بِالزِّنَا وَلَمْ يَأْتِ بِأَرْبَعَةِ شُهَدَاءَ، مَعَ سُقُوطِ شَهَادَتِهِ.",
+      "translation": "Hukuman pezina yang belum menikah (ghairu muhshan) adalah seratus kali cambuk, sedangkan pengasingan satu tahun diperselisihkan ulama; adapun pezina muhshan hukumannya rajam. Zina terbukti melalui pengakuan atau kesaksian empat saksi adil. Had qadzaf adalah delapan puluh kali cambuk bagi penuduh zina terhadap orang baik-baik tanpa menghadirkan empat saksi, disertai gugurnya hak kesaksiannya."
+    },
+    {
+      "title": "Kitab Hudud: Had Pencurian dan Perampokan (Hirabah)",
+      "titleArabic": "كِتَابُ الْحُدُودِ: حَدُّ السَّرِقَةِ وَالْحِرَابَةِ",
+      "arabic": "تُقْطَعُ يَدُ السَّارِقِ إِذَا سَرَقَ نِصَابًا مُحْرَزًا بِلَا شُبْهَةٍ، وَاخْتَلَفُوا فِي مِقْدَارِ النِّصَابِ وَمَوْضِعِ الْقَطْعِ، وَفِي سَرِقَةِ ذِي الرَّحِمِ. وَالْمُحَارِبُونَ يُعَاقَبُونَ بِالْقَتْلِ أَوِ الصَّلْبِ أَوِ التَّقْطِيعِ مِنْ خِلَافٍ أَوِ النَّفْيِ بِحَسَبِ جَرَائِمِهِمْ، وَتَسْقُطُ عَنْهُمُ الْحُدُودُ بِالتَّوْبَةِ قَبْلَ الْقُدْرَةِ عَلَيْهِمْ.",
+      "translation": "Tangan pencuri dipotong apabila mengambil harta mencapai nishab dari tempat penyimpanan yang layak tanpa syubhat; ulama berselisih tentang kadar nishab, batas pemotongan, dan pencurian oleh kerabat. Pelaku perampokan bersenjata (hirabah) dihukum mati, disalib, dipotong tangan dan kaki bersilang, atau diasingkan sesuai tingkat kejahatannya, dan hukuman had gugur jika bertaubat sebelum tertangkap."
+    },
+    {
+      "title": "Kitab Hudud: Had Khamr, Ta'zir, dan Riddah",
+      "titleArabic": "كِتَابُ الْحُدُودِ: حَدُّ الْخَمْرِ وَالتَّعْزِيرِ وَالرِّدَّةِ",
+      "arabic": "يُجْلَدُ شَارِبُ الْخَمْرِ حَدًّا، وَاخْتَلَفُوا فِي عَدَدِ جَلَدَاتِهِ بَيْنَ الْأَرْبَعِينَ وَالثَّمَانِينَ. وَالتَّعْزِيرُ تَأْدِيبٌ مَفْوُضٌ إِلَى اجْتِهَادِ الْحَاكِمِ فِي كُلِّ مَعْصِيَةٍ لَا حَدَّ فِيهَا وَلَا كَفَّارَةَ. وَالْمُرْتَدُّ يُسْتَتَابُ ثُمَّ يُعَاقَبُ عِنْدَ إِصْرَارِهِ، وَاخْتَلَفُوا فِي اسْتِتَابَتِهِ وَفِي حُكْمِ الْمَرْأَةِ الْمُرْتَدَّةِ.",
+      "translation": "Peminum khamr dikenai hukuman cambuk had, yang diperselisihkan jumlahnya antara empat puluh dan delapan puluh kali. Ta'zir adalah sanksi edukatif yang diserahkan kepada ijtihad hakim atas setiap pelanggaran yang tidak memiliki had maupun kafarat. Pelaku kemurtadan diminta bertaubat sebelum dijatuhi hukuman jika tetap membangkang; ulama berselisih tentang kewajiban meminta taubat serta hukuman bagi wanita murtad."
+    },
+    {
+      "title": "Kitab Peradilan (Aqdhiyah) dan Persaksian (Syahadat)",
+      "titleArabic": "كِتَابُ الْأَقْضِيَةِ وَالشَّهَادَاتِ",
+      "arabic": "يُشْتَرَطُ فِي الْقَاضِي الْعَقْلُ وَالْبُلُوغُ وَالْإِسْلَامُ وَالْعَدَالَةُ وَالْعِلْمُ بِالْأَحْكَامِ، وَاخْتَلَفُوا فِي قَضَاءِ الْمَرْأَةِ وَالْمُقَلِّدِ. وَيَحْكُمُ الْقَاضِي بِالْبَيِّنَةِ عَلَى الْمُدَّعِي وَالْيَمِينِ عَلَى مَنْ أَنْكَرَ، وَاخْتَلَفُوا فِي الْقَضَاءِ بِالشَّاهِدِ وَالْيَمِينِ وَبِعِلْمِ الْقَاضِي وَفِي قَبُولِ شَهَادَةِ الْأُصُولِ وَالْفُرُوعِ وَالنِّسَاءِ، وَبِهَذَا تَمَّ الْكِتَابُ وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
+      "translation": "Syarat seorang hakim meliputi berakal, baligh, Islam, adil, dan menguasai ilmu hukum syariat; ulama berselisih mengenai keabsahan hakim wanita dan hakim muqallid. Hakim memutus perkara berdasarkan bukti dari penggugat dan sumpah dari tergugat yang mengingkari. Ulama berbeda pendapat mengenai putusan dengan satu saksi disertai sumpah, putusan berdasar pengetahuan pribadi hakim, serta kesaksian kerabat garis lurus dan wanita. Dengan bab ini sempurnalah kitab, segala puji bagi Allah Tuhan semesta alam."
     }
   ]
 }
