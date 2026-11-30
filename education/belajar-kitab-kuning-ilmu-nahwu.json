@@ -1,112 +1,188 @@
 {
-  "title": "Modul Panduan Cepat Belajar Ilmu Nahwu dari Nol: Cara Mudah Membaca Kitab Kuning",
-  "intro": "Selamat datang di panduan belajar Nahwu paling praktis! Modul ini dirancang khusus untuk pemula dari tingkat NOL agar dapat memahami struktur kalimat bahasa Arab, menentukan harakat akhir kalimat gundul, dan langsung dapat mempraktekkannya dengan mudah dan percaya diri.",
+  "title": "Modul Lengkap Belajar Kitab Kuning dari Nol: Ilmu Nahwu Praktis untuk Pemula",
+  "intro": "Selamat datang di modul panduan praktis belajar Ilmu Nahwu. Banyak orang mengira membaca kitab kuning (kitab Arab gundul tanpa harakat) itu sulit dan butuh waktu bertahun-tahun. Padahal, rahasianya hanya satu: memahami pola perubahan akhir kata (Ilmu Nahwu). Modul ini disusun khusus untuk pemula dari tingkat nol agar Anda cepat paham, hafal rumus praktisnya, serta langsung mampu membaca kitab kuning dan memahami susunan ayat Al-Qur'an dengan benar dan percaya diri.",
   "steps": [
     {
       "stepNumber": 1,
-      "title": "Mengenal 3 Jenis Kata Utama dalam Bahasa Arab",
-      "explanation": "Sebelum membaca kalimat tanpa harakat, kita wajib mengenal 3 'bahan baku' utama dalam bahasa Arab. Setiap kata dalam Al-Qur'an maupun Kitab Kuning pasti termasuk salah satu dari tiga jenis ini: 1) Isim (Kata Benda/Sifat/Nama), 2) Fi'il (Kata Kerja), atau 3) Huruf (Kata Sambung/Tugas). Ciri mudah Isim: biasanya berakhiran tanwin atau diawali 'AL' (ال).",
+      "title": "Langkah 1: Mengenal 3 Jenis Kata (Kalimah) sebagai Fondasi Utama",
+      "explanation": "Sebelum membaca kalimat panjang, kita harus tahu bahwa setiap kata dalam bahasa Arab (disebut Kalimah) hanya terbagi menjadi 3 jenis saja: (1) ISIM (Kata Benda/Nama/Sifat), (2) FI'IL (Kata Kerja), dan (3) HURUF (Kata Sambung/Depan).\n\nDalam kitab induk nahwu dasar Matan Al-Ajurrumiyyah karya Imam Ibnu Ajurrum Ash-Shanhaji disebutkan ibarat:\n«الْكَلَامُ هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ، وَأَقْسَامُهُ ثَلَاثَةٌ: اسْمٌ، وَفِعْلٌ، وَحَرْفٌ جَاءَ لِمَعْنًى»\n(Artinya: Kalam adalah ucapan yang tersusun, memberi makna sempurna, dan disengaja dengan bahasa Arab. Pembagian katanya ada tiga: Isim, Fi'il, dan Huruf yang memiliki makna).\n\nBagaimana cara orang awam membedakan ketiganya dengan cepat di teks gundul? Gunakan Rumus Cepat 'AL-TANWIN-JAR':\n- Jika sebuah kata diawali AL (ال), atau bisa berakhiran TANWIN (ـٌ / ـً / ـٍ), atau didahului HURUF JAR (seperti فِيْ = di dalam, إِلَى = ke, عَلَى = di atas, مِنْ = dari), maka 100% kata itu adalah ISIM.\n- Jika kata itu menunjukkan aktivitas/perbuatan yang terikat waktu (telah, sedang, atau perintah), maka itu FI'IL.\n- Jika kata itu pendek, tidak punya arti jika berdiri sendiri, dan hanya berfungsi menyambung kata lain, itu HURUF.\n\nKitab Matan Al-Ajurrumiyyah menegaskan ciri Isim:\n«فَالِاسْمُ يُعْرَفُ بِالْخَفْضِ، وَالتَّنْوِينِ، وَدُخُولِ الْأَلِفِ وَاللَّامِ، وَحُرُوفِ الْخَفْضِ»\n(Isim dikenali dengan harakat kasrah/khafdh, tanwin, masuknya Alif-Lam, dan huruf khafdh/jar).",
       "examples": [
         {
-          "arabic": "كِتَابٌ",
-          "read": "Kitābun",
-          "meaning": "Buku",
-          "note": "ISIM (Kata benda, cirinya berakhiran tanwin '-un')"
+          "arabic": "اَلْكِتَابُ",
+          "read": "Al-Kitaabu",
+          "meaning": "Buku itu",
+          "note": "Ini adalah ISIM (Kata Benda). Tandanya sangat jelas: ada awalan Alif-Lam (اَلْ). Ingat: jika ada Alif-Lam di depan, akhirannya tidak boleh ditanwin (bukan Al-Kitaabun)."
+        },
+        {
+          "arabic": "طَالِبٌ",
+          "read": "Thaalibun",
+          "meaning": "Seorang murid / penuntut ilmu",
+          "note": "Ini adalah ISIM (Kata Benda/Pelaku). Tandanya: berakhiran Tanwin (ـٌ)."
         },
         {
           "arabic": "كَتَبَ",
           "read": "Kataba",
-          "meaning": "Dia (pria) telah menulis",
-          "note": "FI'IL (Kata kerja bentuk lampau/pasti menunjukkan pekerjaan)"
+          "meaning": "Dia (laki-laki) telah menulis",
+          "note": "Ini adalah FI'IL MADHI (Kata Kerja Lampau). Menunjukkan pekerjaan menulis yang sudah terjadi."
         },
         {
-          "arabic": "فِي",
-          "read": "Fī",
-          "meaning": "Di / Di dalam",
-          "note": "HURUF (Kata hubung/depan, tidak punya arti sempurna jika berdiri sendiri)"
+          "arabic": "يَكْتُبُ",
+          "read": "Yaktubu",
+          "meaning": "Dia (laki-laki) sedang/akan menulis",
+          "note": "Ini adalah FI'IL MUDHARI' (Kata Kerja Sekarang/Akan Datang). Cirinya diawali salah satu huruf 'A-NA-I-TU' (أ، ن، ي، ت). Di sini diawali huruf Ya (يَـ)."
+        },
+        {
+          "arabic": "فِيْ",
+          "read": "Fii",
+          "meaning": "Di dalam",
+          "note": "Ini adalah HURUF JAR (Kata Depan). Tidak bisa berdiri sendiri maknanya kecuali disambung dengan Isim setelahnya."
         }
       ],
-      "actionTip": "Buka Al-Qur'an Surah Al-Ikhlas, kelompokkan kata mana yang tergolong Isim (ada tanwin/AL) dan Huruf (seperti 'Lam' atau 'Waw')."
+      "actionTip": "Bukalah Al-Qur'an Surah Al-Fatihah atau halaman pertama kitab kuning. Tandai 5 kata yang memiliki Alif-Lam (ال) atau Tanwin, lalu pastikan dalam hati Anda: 'Ini pasti Isim!'."
     },
     {
       "stepNumber": 2,
-      "title": "Menyusun Kalimat Nominal: Jumlah Ismiyyah (Mubtada' & Khabar)",
-      "explanation": "Jumlah Ismiyyah adalah kalimat sempurna yang DIAWALI oleh Isim. Kalimat ini terdiri dari dua komponen wajib: 1) Mubtada' (Subjek - biasanya kata ber-AL dan berharakat akhir Dhommah 'u'), dan 2) Khabar (Predikat - kata penjelas berharakat akhir Dhommatain 'un'). Rumus Cepat: [Subjek Ber-AL] + [Predikat Ber-Tanwin].",
+      "title": "Langkah 2: Mengenal Rahasia Perubahan Harakat Akhir (I'rob: U - A - I - Sukun)",
+      "explanation": "Mengapa dalam bahasa Arab kata 'Muhammad' kadang dibaca Muhammadun (U), kadang Muhammadan (A), dan kadang Muhammadin (I)? Perubahan harakat di huruf paling belakang inilah yang disebut I'ROB, dan inilah inti dari Ilmu Nahwu.\n\nDalam Matan Al-Ajurrumiyyah dijelaskan:\n«الْإِعْرَابُ هُوَ تَغْيِيرُ أَوَاخِرِ الْكَلِمِ لِاخْتِلَافِ الْعَوَامِلِ الدَّاخِلَةِ عَلَيْهَا لَفْظًا أَوْ تَقْدِيرًا، وَأَقْسَامُهُ أَرْبَعَةٌ: رَفْعٌ، وَنَصْبٌ، وَخَفْضٌ، وَجَزْمٌ»\n(Artinya: I'rob adalah berubahnya akhir-akhir kalimat karena berbedanya amil/faktor yang masuk kepadanya, baik secara nyata maupun diperkirakan. Pembagiannya ada empat: Rofa', Nashob, Khofadh/Jar, dan Jazm).\n\nAgar pemula langsung hafal, gunakan Rumus Cepat 'U-A-I-MATI':\n1. ROFA' -> Tanda aslinya Dhommah (ـُ / ـٌ, bunyi U). Biasanya untuk Subjek atau Pelaku.\n2. NASHOB -> Tanda aslinya Fathah (ـَ / ـً, bunyi A). Biasanya untuk Objek penderita.\n3. JAR / KHOFADH -> Tanda aslinya Kasrah (ـِ / ـٍ, bunyi I). Khusus untuk Isim setelah Huruf Jar atau kata majemuk.\n4. JAZM -> Tanda aslinya Sukun (ـْ, huruf mati). Khusus untuk Fi'il Mudhari' saja, tidak pernah masuk pada Isim.\n\nCatatan emas dalam Nazham Al-Imrithi karya Syaikh Syarafuddin Yahya Al-Imrithi:\n«فَالِاسْمُ مِنْ ذَاكَ الرَّفْعُ وَالنَّصْبُ كَمَا # قَدْ خُصَّ بِالْخَفْضِ وَمِنْهُ قَدْ عُلِمَا»\n(Isim hanya menerima Rofa', Nashob, dan Jar; sedangkan Fi'il menerima Rofa', Nashob, dan Jazm, serta tidak pernah menerima Jar/Kasrah).",
       "examples": [
         {
-          "arabic": "اَلْمَسْجِدُ كَبِيْرٌ",
-          "read": "Al-masjidu kabīrun",
-          "meaning": "Masjid itu besar",
-          "note": "اَلْمَسْجِدُ = Mubtada' (Subjek ber-AL, akhir dhommah 'u'), كَبِيْرٌ = Khabar (Predikat penjelas, akhir tanwin 'un')"
+          "arabic": "جَاءَ زَيْدٌ",
+          "read": "Jaa-a (telah datang) Zaidun (si Zaid)",
+          "meaning": "Zaid telah datang",
+          "note": "Kata 'Zaidun' dibaca DHOMMAH/U (I'rob Rofa') karena posisinya sebagai PELAKU (Fa'il) dari kata kerja datang."
         },
         {
-          "arabic": "اَلطَّالِبُ ذَكِيٌّ",
-          "read": "At-thālibu zakiyyun",
-          "meaning": "Siswa itu cerdas",
-          "note": "اَلطَّالِبُ = Mubtada' (Subjek), ذَكِيٌّ = Khabar (Predikat)"
+          "arabic": "رَأَيْتُ زَيْدًا",
+          "read": "Ra-aitu (aku telah melihat) Zaidan (kepada Zaid)",
+          "meaning": "Aku telah melihat Zaid",
+          "note": "Kata 'Zaidan' dibaca FATHAH/A (I'rob Nashob) karena posisinya sebagai OBJEK yang dilihat (Maf'ul Bih)."
+        },
+        {
+          "arabic": "مَرَرْتُ بِزَيْدٍ",
+          "read": "Marartu (aku telah melewati) bi-Zaidin (dengan/pada Zaid)",
+          "meaning": "Aku telah berpapasan dengan Zaid",
+          "note": "Kata 'Zaidin' dibaca KASRAH/I (I'rob Jar) karena tepat di depannya ada huruf Jar 'Bi' (بِ)."
+        },
+        {
+          "arabic": "لَمْ يَذْهَبْ",
+          "read": "Lam (belum/tidak) yadzhab (dia pergi)",
+          "meaning": "Dia belum/tidak pergi",
+          "note": "Kata 'Yadzhab' asalnya 'Yadzhabu' (berakhiran U), berubah menjadi SUKUN (I'rob Jazm) karena didahului oleh kata penafi 'Lam' (لَمْ)."
         }
       ],
-      "actionTip": "Buatlah 3 kalimat sederhana berunsur [Isim Pakai AL] + [Isim Kata Sifat Pakai Tanwin], contoh: Baju itu bersih, Rumah itu indah."
+      "actionTip": "Latih lisan Anda mengucapkan 3 kata yang sama dengan akhir berbeda: 'Kitaabun (subjek) - Kitaaban (objek) - Kitaabin (setelah huruf jar)'. Rasakan perbedaannya!"
     },
     {
       "stepNumber": 3,
-      "title": "Menyusun Kalimat Verbal: Jumlah Fi'liyyah (Fi'il + Fa'il + Maf'ul Bih)",
-      "explanation": "Jumlah Fi'liyyah adalah kalimat yang DIAWALI oleh Kata Kerja (Fi'il). Urutan penyusunannya sangat rapi: 1) Fi'il (Kata Kerja), 2) Fa'il (Pelaku/Subjek -> harakat akhir WAJIB Dhommah 'u/un'), 3) Maf'ul Bih (Objek Penderita -> harakat akhir WAJIB Fathah 'a/an'). Rumus Cepat: [Kata Kerja] + [Pelaku (u)] + [Objek (a)].",
+      "title": "Langkah 3: Menguasai 2 Pola Kalimat Dasar Kitab Kuning (Jumlah Ismiyyah & Fi'liyyah)",
+      "explanation": "Hampir 90% kalimat dalam Kitab Kuning dan Al-Qur'an tersusun dari dua pola kalimat utama. Jika Anda hafal rumus dua pola ini, Anda sudah bisa menebak harakat gundul dengan tepat!\n\nPOLA 1: JUMLAH ISMIYYAH (Kalimat yang diawali Isim/Kata Benda).\nSusunannya terdiri dari: MUBTADA (Subjek/Topik) + KHOBAR (Predikat/Keterangan).\nRumus Cepat Pola 1: 'MUBTADA-KHOBAR SELALU U-U (ROFA'-ROFA')'.\nDalam Matan Al-Ajurrumiyyah disebutkan:\n«الْمُبْتَدَأُ هُوَ الِاسْمُ الْمَرْفُوعُ الْعَارِي عَنِ الْعَوَامِلِ اللَّفْظِيَّةِ، وَالْخَبَرُ هُوَ الِاسْمُ الْمَرْفُوعُ الْمُسْنَدُ إِلَيْهِ»\n(Mubtada adalah Isim yang dibaca Rofa' yang sepi dari amil lafzhi, sedangkan Khobar adalah Isim yang dibaca Rofa' yang disandarkan kepada Mubtada).\n\nPOLA 2: JUMLAH FI'LIYYAH (Kalimat yang diawali Fi'il/Kata Kerja).\nSusunannya terdiri dari: FI'IL (Kata Kerja) + FA'IL (Pelaku) + MAF'UL BIH (Objek).\nRumus Cepat Pola 2: 'KATA KERJA + PELAKU (U) + OBJEK (A)'.\nDalam Matan Al-Ajurrumiyyah dijelaskan:\n«الْفَاعِلُ هُوَ الِاسْمُ الْمَرْفُوعُ الْمَذْكُورُ قَبْلَهُ فِعْلُهُ»\n(Fa'il adalah Isim yang dibaca Rofa' yang disebutkan sebelumnya kata kerjanya).\nDan tentang objek (Maf'ul Bih):\n«الْمَفْعُولُ بِهِ هُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يَقَعُ بِهِ الْفِعْلُ»\n(Maf'ul Bih adalah Isim yang dibaca Nashob yang dikenai pekerjaan).",
       "examples": [
         {
-          "arabic": "قَرَأَ الطَّالِبُ الكِتَابَ",
-          "read": "Qara'a at-thālibu al-kitāba",
-          "meaning": "Siswa itu telah membaca buku",
-          "note": "قَرَأَ = Fi'il (Membaca), اَلطَّالِبُ = Fa'il (Pelaku -> harakat akhir 'u'), اَلْكِتَابَ = Maf'ul Bih (Objek -> harakat akhir 'a')"
+          "arabic": "اَلْعِلْمُ نُوْرٌ",
+          "read": "Al-'Ilmu (ilmu itu) nuurun (adalah cahaya)",
+          "meaning": "Ilmu itu adalah cahaya",
+          "note": "POLA 1 (Jumlah Ismiyyah). 'Al-Ilmu' = Mubtada (dibaca U/Rofa', pakai Alif-Lam karena makrifat/khusus). 'Nuurun' = Khobar (dibaca U/Rofa', pakai Tanwin karena nakirah/umum)."
+        },
+        {
+          "arabic": "اَللّٰهُ غَفُوْرٌ",
+          "read": "Allaahu (Allah) ghafuurun (Maha Pengampun)",
+          "meaning": "Allah Maha Pengampun",
+          "note": "POLA 1 (Jumlah Ismiyyah). 'Allaahu' = Mubtada (U). 'Ghafuurun' = Khobar (U). Perhatikan akhiran keduanya sama-sama Dhommah (U-U)."
+        },
+        {
+          "arabic": "قَرَأَ مُحَمَّدٌ الْقُرْآنَ",
+          "read": "Qara-a (telah membaca) Muhammadun (Muhammad) Al-Qur'aana (Al-Qur'an)",
+          "meaning": "Muhammad telah membaca Al-Qur'an",
+          "note": "POLA 2 (Jumlah Fi'liyyah). 'Qara-a' = Fi'il Madhi (Kata Kerja). 'Muhammadun' = Fa'il/Pelaku, wajib dibaca U (Rofa'). 'Al-Qur'aana' = Maf'ul Bih/Objek, wajib dibaca A (Nashob)."
+        },
+        {
+          "arabic": "يَنْصُرُ اللّٰهُ الْمُؤْمِنَ",
+          "read": "Yanshuru (sedang/akan menolong) Allaahu (Allah) Al-Mu'mina (orang mukmin)",
+          "meaning": "Allah menolong orang yang beriman",
+          "note": "POLA 2 (Jumlah Fi'liyyah). 'Yanshuru' = Fi'il Mudhari'. 'Allaahu' = Pelaku (dibaca U). 'Al-Mu'mina' = Objek yang ditolong (dibaca A)."
         }
       ],
-      "actionTip": "Latihlah mengenali susunan ini: Jika ada kata kerja di depan, cari kata setelahnya yang berakhiran 'u' (Pelaku) dan kata setelahnya yang berakhiran 'a' (Objek)."
+      "actionTip": "Coba terapkan Rumus U-U pada kata 'Al-Masjidu Kabiirun' (Masjid itu besar) dan Rumus Pelaku(U)-Objek(A) pada 'Fataha Zaidun Al-Baaba' (Zaid telah membuka pintu)."
     },
     {
       "stepNumber": 4,
-      "title": "Memahami Rahasia Harakat Kasrah: Pengaruh Huruf Jar",
-      "explanation": "Di dalam Kitab Kuning, harakat akhir suatu Isim bisa berubah menjadi Kasrah ('i' atau 'in') jika DIDAHULUI oleh 'Huruf Jar' (Kata Depan). Kata benda yang jatuh setelah Huruf Jar disebut 'Isim Majrur'. Huruf Jar yang paling sering muncul adalah: فِي (di dalam), إِلَى (ke), مِنْ (dari), عَلَى (di atas), بِـ (dengan).",
+      "title": "Langkah 4: Mengenal Pengubah Harakat Akhir (Huruf Jar, Kaana, Inna, dan Mudhof)",
+      "explanation": "Setelah menguasai kondisi normal (U-U), kini saatnya mengenal 4 faktor paling sering muncul di kitab kuning yang bertugas mengubah harakat akhir kata:\n\n1. HURUF JAR (Membuat kata setelahnya wajib Kasrah / I).\nDi antaranya: مِنْ (dari), إِلَى (ke), عَنْ (dari/tentang), عَلَى (di atas), فِيْ (di dalam), بِـ (dengan), لِـ (untuk/milik).\n\n2. KAANA (كَانَ = adalah/dahulu) & Kawan-kawannya.\nTugasnya masuk ke kalimat Mubtada-Khobar lalu mengubah rumus U-U menjadi U-A.\n\n3. INNA (إِنَّ = sesungguhnya) & Kawan-kawannya.\nTugasnya kebalikan dari Kaana, ia mengubah rumus U-U menjadi A-U.\n\nDalam Matan Al-Ajurrumiyyah diterangkan kaidah Kaana dan Inna:\n«فَأَمَّا كَانَ وَأَخَوَاتُهَا فَإِنَّهَا تَرْفَعُ الِاسْمَ وَتَنْصِبُ الْخَبَرَ... وَأَمَّا إِنَّ وَأَخَوَاتُهَا فَإِنَّهَا تَنْصِبُ الِاسْمَ وَتَرْفَعُ الْخَبَرَ»\n(Adapun Kaana dan saudaranya, sesungguhnya ia merofa'kan Isimnya dan menashobkan Khobarnya... Adapun Inna dan saudaranya, sesungguhnya ia menashobkan Isimnya dan merofa'kan Khobarnya).\n\n4. IDHOFAH (Kata Majemuk / Kepemilikan = Kata 1 + Kata 2).\nRumus Cepat Idhofah: 'Kata pertama buang Tanwin & Alif-Lam, Kata kedua wajib KASRAH (I)'. Contoh: 'Kitaabu Zaidin' (Bukunya Zaid). Dalam Alfiyah Ibnu Malik disebutkan:\n«نُونًا تَلِي الْإِعْرَابَ أَوْ تَنْوِينَا # مِمَّا تُضِيفُ احْذِفْ كَطُورِ سِينَا»\n(Buanglah nun i'rob atau tanwin dari kata yang engkau idhofahkan, seperti kata Thuuri Siinaa).",
       "examples": [
         {
-          "arabic": "ذَهَبَ زَيْدٌ إِلَى الْمَدْرَسَةِ",
-          "read": "Dzahaba Zaidun ilāl-madrasati",
-          "meaning": "Zaid telah pergi ke sekolah",
-          "note": "إِلَى = Huruf Jar, maka kata اَلْمَدْرَسَةِ wajib dibaca berharakat akhir Kasrah ('i') yaitu 'al-madrasati'."
+          "arabic": "اَلطَّالِبُ فِي الْمَسْجِدِ",
+          "read": "Ath-Thaalibu (murid itu) fil-masjidi (di dalam masjid)",
+          "meaning": "Murid itu berada di dalam masjid",
+          "note": "Kata 'Al-Masjidi' wajib dibaca KASRAH (I) karena didahului Huruf Jar 'Fii' (فِي)."
         },
         {
-          "arabic": "الْقَلَمُ عَلَى الْمَكْتَبِ",
-          "read": "Al-qalamu 'alāl-maktabi",
-          "meaning": "Pena itu di atas meja",
-          "note": "عَلَى = Huruf Jar, maka kata اَلْمَكْتَبِ dibaca 'al-maktabi' (ujungnya 'i')."
+          "arabic": "كَانَ اللّٰهُ غَفُوْرًا",
+          "read": "Kaana (adalah) Allaahu (Allah) Ghafuuran (Maha Pengampun)",
+          "meaning": "Allah Maha Pengampun",
+          "note": "Rumus KAANA = U - A. Asalnya 'Allaahu Ghafuurun' (U-U), kemasukan 'Kaana' maka kata pertama tetap U ('Allaahu'), kata kedua berubah jadi A ('Ghafuuran')."
+        },
+        {
+          "arabic": "إِنَّ اللّٰهَ غَفُوْرٌ",
+          "read": "Inna (sesungguhnya) Allaaha (Allah) Ghafuurun (Maha Pengampun)",
+          "meaning": "Sesungguhnya Allah Maha Pengampun",
+          "note": "Rumus INNA = A - U. Asalnya 'Allaahu Ghafuurun' (U-U), kemasukan 'Inna' maka kata pertama berubah jadi A ('Allaaha'), kata kedua tetap U ('Ghafuurun')."
+        },
+        {
+          "arabic": "رَسُوْلُ اللّٰهِ",
+          "read": "Rasuulu (utusan) Allaahi (Allah)",
+          "meaning": "Utusan Allah",
+          "note": "Ini adalah IDHOFAH (Kata Majemuk). Kata 1 ('Rasuulu') tidak boleh ditanwin dan tidak boleh ada Alif-Lam. Kata 2 ('Allaahi') wajib dibaca KASRAH (I) sebagai Mudhof Ilaih."
         }
       ],
-      "actionTip": "Hafalkan 5 Huruf Jar utama (Fi, Ila, Min, 'Ala, Bi) dan langsung beri harakat kasrah pada kata setelahnya saat membaca teks."
+      "actionTip": "Hafalkan mantra ajaib ini di luar kepala: 'KANA U-A, INNA A-U, HURUF JAR selalu I, IDHOFAH kata kedua selalu I'."
     },
     {
       "stepNumber": 5,
-      "title": "Praktek Mandiri Membedah dan Membaca Teks Gundul Sederhana",
-      "explanation": "Saat melihat teks Arab tanpa harakat, gunakan 3 Langkah Detektif ini: 1) Tentukan jenis kalimatnya (Ismiyyah atau Fi'liyyah?). 2) Cari peran tiap kata (Mana Pelaku? Mana Objek? Mana Kata Depan?). 3) Terapkan harakat huruf terakhir sesuai hukumnya (Subjek = u, Objek = a, Setelah Kata Depan = i).",
+      "title": "Langkah 5: Praktek Mandiri Membaca Teks Gundul Kitab Kuning (Bedah Kalimat Asli)",
+      "explanation": "Sekarang kita gabungkan semua rumus dari Langkah 1 sampai 4 untuk membaca teks gundul asli dari dua kitab kuning dasar paling populer di pesantren: Kitab Ta'limul Muta'allim dan Kitab Safinatun Najah.\n\nMari kita gunakan '4 Langkah Bedah Teks Gundul':\n1. Pisahkan tiap kata dan tentukan jenisnya (Isim / Fi'il / Huruf).\n2. Cari apakah ada Huruf Jar, Inna, atau Kaana.\n3. Jika kalimat diawali Isim, terapkan rumus Mubtada-Khobar (U-U). Jika ada kata bersambung tanpa Alif-Lam dan tanpa Tanwin di awal, curigai itu Idhofah (kata kedua wajib Kasrah/I).\n4. Bacalah utuh dengan yakin!\n\nMari kita bedah teks gundul pertama dari Kitab Ta'limul Muta'allim karya Imam Az-Zarnuji:\nTeks gundul: طلب العلم فريضة على كل مسلم\nMari kita analisa kata per kata sebelum memberi harakat:\n- طلب (Thalab): Isim di awal kalimat -> Mubtada (harus U), dan ia disambung dengan kata العلم yang punya Alif-Lam -> Idhofah! Jadi طلب tidak boleh ditanwin, dibaca: Thalabu.\n- العلم (Al-'Ilm): Kata kedua dari Idhofah -> wajib Kasrah (I) -> dibaca: Al-'Ilmi.\n- فريضة (Fariidhah): Ini penjelas dari 'Menuntut ilmu itu...' -> Khobar! Harus U (Rofa') dan bertanwin karena tidak ada Alif-Lam -> dibaca: Fariidhatun.\n- على ('Alaa): Huruf Jar -> dibaca: 'Alaa.\n- كل (Kull): Isim setelah Huruf Jar -> wajib Kasrah (I) -> dibaca: Kulli. Dan ia bersambung dengan kata مسلم -> Idhofah!\n- مسلم (Muslim): Kata kedua dari Idhofah -> wajib Kasrah (I) dan bertanwin karena tidak ada Alif-Lam -> dibaca: Muslimin.\nHasil bacaan sempurna: Thalabul 'ilmi fariidhatun 'alaa kulli muslimin!\n\nMari bedah teks gundul kedua dari Kitab Safinatun Najah karya Syaikh Salim bin Sumair Al-Hadhrami:\nTeks gundul: أركان الإسلام خمسة\n- أركان (Arkaan): Isim di awal kalimat (Mubtada, harus U) dan disambung dengan kata الإسلام (Idhofah, tanpa tanwin) -> Arkaanu.\n- الإسلام (Al-Islaam): Kata kedua dari Idhofah -> wajib Kasrah (I) -> Al-Islaami.\n- خمسة (Khamsah): Khobar/penjelasnya (harus U, bertanwin) -> Khamsatun.\nHasil bacaan sempurna: Arkaanul Islaami khamsatun!",
       "examples": [
         {
-          "arabic": "يَكْتُبُ مُحَمَّدٌ الرِّسَالَةَ فِي الْبَيْتِ",
-          "read": "Yaktubu Muhammadun ar-risālata fīl-baiti",
-          "meaning": "Muhammad sedang menulis surat di dalam rumah",
-          "note": "Yaktubu (Fi'il/Kerja) -> Muhammadun (Fa'il/Pelaku -> dhommatain 'un') -> ar-risālata (Maf'ul/Objek -> fathah 'a') -> fīl-baiti (Huruf Jar + Majrur -> kasrah 'i')."
+          "arabic": "طَلَبُ الْعِلْمِ فَرِيْضَةٌ عَلَى كُلِّ مُسْلِمٍ",
+          "read": "Thalabu (menuntut) al-'ilmi (ilmu) fariidhatun (adalah kewajiban) 'alaa (atas) kulli (setiap) muslimin (orang Islam)",
+          "meaning": "Menuntut ilmu itu wajib atas setiap orang Islam",
+          "note": "Sumber: Kitab Ta'limul Muta'allim. Thalabu = Mubtada (U) + Mudhof; Al-'Ilmi = Mudhof Ilaih (I); Fariidhatun = Khobar (U); 'Alaa = Huruf Jar; Kulli = Majrur (I) + Mudhof; Muslimin = Mudhof Ilaih (I)."
+        },
+        {
+          "arabic": "أَرْكَانُ الْإِسْلَامِ خَمْسَةٌ",
+          "read": "Arkaanu (rukun-rukun) al-Islaami (Islam) khamsatun (ada lima)",
+          "meaning": "Rukun Islam itu ada lima",
+          "note": "Sumber: Kitab Safinatun Najah. Arkaanu = Mubtada (U) + Mudhof; Al-Islaami = Mudhof Ilaih (I); Khamsatun = Khobar (U)."
+        },
+        {
+          "arabic": "اَلنِّيَّةُ قَصْدُ الشَّيْءِ مُقْتَرِنًا بِفِعْلِهِ",
+          "read": "An-Niyyatu (niat itu) qashdu (maksud/menyengaja) asy-syai-i (sesuatu) muqtarinan (serta dibarengi) bi-fi'lihi (dengan pelaksanaannya)",
+          "meaning": "Niat adalah menyengaja sesuatu yang dibarengi dengan pelaksanaannya",
+          "note": "Sumber: Kitab Safinatun Najah. An-Niyyatu = Mubtada (U); Qashdu = Khobar (U) + Mudhof; Asy-Syai-i = Mudhof Ilaih (I); Muqtarinan = Hal/Keterangan kondisi (A); Bi-fi'lihi = Huruf Jar 'Bi' + Majrur 'Fi'li' (I) + kata ganti 'hi' (nya)."
         }
       ],
-      "actionTip": "Coba ambil satu kalimat gundul pendek, beri harakat huruf terakhirnya sendiri menggunakan rumus Subjek(u)-Objek(a)-KataDepan(i), lalu cocokan dengan kitab berharakat."
+      "actionTip": "Sekarang buka Kitab Safinatun Najah atau Matan Al-Ajurrumiyyah halaman 1, tutup versi berharakatnya jika ada, dan cobalah baca 3 baris pertama dengan menerapkan 4 Langkah Bedah Teks Gundul di atas!"
     }
   ],
   "sections": [
     {
-      "title": "Ringkasan Kaidah Penting (Rumus Harakat Akhir)",
-      "content": "1. SUBJEK (Mubtada' / Fa'il) -> Harakat akhir selalu MARFU' (Dhommah 'u' / 'un').\n2. OBJEK (Maf'ul Bih) -> Harakat akhir selalu MANSHUB (Fathah 'a' / 'an').\n3. KETERANGAN TEMPAT/KATA DEPAN (Isim Majrur setelah Huruf Jar) -> Harakat akhir selalu MAJRUR (Kasrah 'i' / 'in').\n4. ATURAN AL: Jika kata memakai 'AL' (ال), TIDAK BOLEH Pakai Tanwin. Jika TIDAK ada 'AL', BOLEH Pakai Tanwin."
+      "title": "Ringkasan Kaidah Penting & Rujukan Kitab Turats",
+      "content": "Berikut rangkuman kaidah emas yang wajib Anda simpan:\n\n1. Pembagian Kata (Matan Al-Ajurrumiyyah): Semua kata dalam kitab kuning hanya ada 3, yaitu Isim (kata benda), Fi'il (kata kerja), dan Huruf (kata sambung).\nIbarat: «وَأَقْسَامُهُ ثَلَاثَةٌ: اسْمٌ، وَفِعْلٌ، وَحَرْفٌ جَاءَ لِمَعْنًى»\n\n2. Ciri Utama Isim (Matan Al-Ajurrumiyyah): Bisa menerima Kasrah, Tanwin, Alif-Lam, dan didahului Huruf Jar.\nIbarat: «فَالِاسْمُ يُعْرَفُ بِالْخَفْضِ، وَالتَّنْوِينِ، وَدُخُولِ الْأَلِفِ وَاللَّامِ، وَحُرُوفِ الْخَفْضِ»\n\n3. Empat Jenis I'rob (Matan Al-Ajurrumiyyah): Rofa' (tanda dasar U), Nashob (tanda dasar A), Khafadh/Jar (tanda dasar I), Jazm (tanda dasar Sukun). Isim tidak pernah Sukun, Fi'il tidak pernah Kasrah.\nIbarat: «فَلِلْأَسْمَاءِ مِنْ ذَلِكَ الرَّفْعُ، وَالنَّصْبُ، وَالْخَفْضُ، وَلَا جَزْمَ فِيهَا؛ وَلِلْأَفْعَالِ مِنْ ذَلِكَ الرَّفْعُ، وَالنَّصْبُ، وَالْجَزْمُ، وَلَا خَفْضَ فِيهَا»\n\n4. Rumus Kalimat Inti:\n- Mubtada + Khobar = U + U.\n- Fi'il + Fa'il (Pelaku) + Maf'ul Bih (Objek) = Kata Kerja + U + A.\n- Kaana = U + A.\n- Inna = A + U.\n- Huruf Jar = kata setelahnya wajib I.\n- Idhofah (Kata Majemuk) = kata depan buang Alif-Lam & Tanwin, kata kedua wajib I."
+    },
+    {
+      "title": "Kamus Mini Istilah Nahwu untuk Pemula",
+      "content": "- Marfu' / Rofa': Kata yang berakhiran tanda Rofa' (dasarnya Dhommah/U).\n- Manshub / Nashob: Kata yang berakhiran tanda Nashob (dasarnya Fathah/A).\n- Majrur / Makhfudh / Jar: Kata yang berakhiran tanda Jar (dasarnya Kasrah/I).\n- Majzum / Jazm: Kata kerja yang berakhiran tanda Jazm (dasarnya Sukun).\n- Amil: Kata yang datang sebelumnya dan bertugas mengubah harakat akhir kata setelahnya (seperti Huruf Jar, Kaana, Inna).\n- Mudhof & Mudhof Ilaih: Dua kata benda yang digabung menjadi satu arti majemuk/kepemilikan (contoh: Baabun + Al-Masjid = Baabul Masjidi)."
+    },
+    {
+      "title": "Catatan Penting Tambahan: Mengenal Kata yang Tanda I'robnya Bukan Harakat",
+      "content": "Dalam Al-Qur'an dan Kitab Kuning, ada beberapa jenis Isim yang tanda Rofa'-Nashob-Jar-nya tidak memakai harakat U-A-I, melainkan memakai HURUF (disebut Mu'rob bil Huruf), yaitu:\n1. Isim Mutsanna (Kata bermakna dua): Rofa'-nya memakai Alif-Nun (ـَانِ), Nashob dan Jar-nya memakai Ya-Nun (ـَيْنِ). Contoh: رَجُلَانِ / رَجُلَيْنِ.\n2. Jamak Mudzakkar Salim (Kata banyak laki-laki): Rofa'-nya memakai Wau-Nun (ـُوْنَ), Nashob dan Jar-nya memakai Ya-Nun (ـِيْنَ). Contoh: اَلْمُؤْمِنُوْنَ / اَلْمُؤْمِنِيْنَ (seperti dalam Al-Qur'an: قَدْ أَفْلَحَ الْمُؤْمِنُونَ karena sebagai pelaku/Fa'il).\n\nDalam Alfiyah Ibnu Malik disebutkan:\n«بِالْأَلِفِ ارْفَعِ الْمُثَنَّى...» (Rofa'kanlah isim mutsanna dengan huruf Alif) dan «وَارْفَعْ بِوَاوٍ وَبِيَا اجْرُرْ وَانْصِبِ # سَالِمَ جَمْعِ عَامِرٍ وَمُذْنِبِ» (Rofa'kan dengan Wau, dan Jarkan serta Nashobkan dengan Ya pada jamak mudzakkar salim)."
     }
   ],
   "tips": [
-    "Fokus utama belajar Nahwu adalah menentukan HARAKAT HURUF TERAKHIR pada suatu kata, bukan huruf depan atau tengahnya.",
-    "Jangan takut salah harakat saat pertama kali membaca gundul. Analisis struktur kalimatnya terlebih dahulu.",
-    "Setiap kali melihat kata ber-AL (ال), langsung coret/abaikan opsi tanwin pada akhir kata tersebut."
+    "Rumus Cepat 'AL-TANWIN': Dalam satu kata Isim, Alif-Lam (ال) dan Tanwin tidak akan pernah bisa berkumpul bersama. Jika ada 'Al', haram ditanwin. Jika tidak ada 'Al' (dan bukan Idhofah), umumnya wajib ditanwin.",
+    "Rumus Cepat 'U-A-I': Saat bingung menentukan akhir suatu kata benda di teks gundul, tanyakan 3 hal: Apakah ia Pelaku/Subjek? (Baca U). Apakah ia Objek? (Baca A). Apakah sebelumnya ada Huruf Jar atau kata lain yang bersambung? (Baca I).",
+    "Jangan menghafal semua bab Nahwu sekaligus. Kuasai dulu 5 langkah di modul ini sampai lancar, lalu praktekkan setiap hari minimal 3 baris dari kitab tipis seperti Safinatun Najah atau Arbain Nawawi.",
+    "Sandingkan belajar Nahwu dengan memperbanyak kosa kata (Mufrodat) harian serta dasar Ilmu Shorof (perubahan bentuk kata kerja) agar Anda tidak hanya tepat harakatnya, tetapi juga paham artinya secara utuh.",
+    "Biasakan 'Ngesahi' atau memberi makna gandul/terjemah perkata di kitab kuning dengan simbol kedudukan (seperti 'utawi' untuk Mubtada, 'iku' untuk Khobar, 'sopo' untuk Fa'il, 'ing' untuk Maf'ul) sebagaimana tradisi pesantren agar struktur Nahwu langsung terpatri di pikiran."
   ],
-  "summary": "Selamat! Anda telah menguasai fondasi utama dan inti dari Ilmu Nahwu. Kunci utama keberhasilan membaca Kitab Kuning gundul bukanlah menghafal ribuan aturan rumit, melainkan konsistensi dalam mempraktikkan analisis struktur kalimat sederhana (Subjek, Objek, dan Kata Depan) secara bertahap setiap hari. Terus berlatih dan nikmati prosesnya!"
+  "summary": "Belajar Ilmu Nahwu untuk membaca Kitab Kuning dan memahami Al-Qur'an bukanlah hal yang mustahil bagi orang awam. Kuncinya adalah memahami bahwa harakat akhir dalam bahasa Arab bukanlah hiasan, melainkan penunjuk jabatan kata dalam kalimat (Subjek = U, Objek = A, Setelah Huruf Jar/Majemuk = I). Dengan menguasai 5 langkah bertahap di atas secara konsisten dan rajin mempraktekkannya langsung pada kalimat-kalimat pendek di kitab dasar, insyaAllah dalam waktu singkat Anda akan mulai merasakan kelezatan membaca kitab para ulama secara mandiri. Teruslah istiqamah, karena ilmu adalah cahaya yang hanya Allah berikan kepada hamba-Nya yang bersungguh-sungguh."
 }
