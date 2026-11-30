@@ -1,0 +1,68 @@
+{
+  "profile": {
+    "name": "Matan Al-Jurumiyah",
+    "originalTitle": "مُقَدِّمَةٌ فِي النَّحْوِ",
+    "author": "Abu Abdillah Muhammad bin Muhammad bin Dawud ash-Shanhaji (Ibnu Ajurrum)",
+    "field": "Ilmu Nahwu",
+    "about": "Kitab Matan Al-Jurumiyah merupakan salah satu kitab fundamental dalam disiplin ilmu Nahwu yang paling otoritatif di kalangan pesantren seluruh dunia. Ditulis oleh Ibnu Ajurrum, kitab ini menjadi pintu gerbang bagi para pemula untuk memahami kaidah tata bahasa Arab secara ringkas namun padat dan sistematis. Struktur kitab ini dimulai dari pembagian kalam, pengenalan i'rab, hingga bab-bab spesifik mengenai tanda-tanda i'rab dan pelaku dalam kalimat. Keaslian dan kemudahan metode penyusunannya menjadikannya kitab wajib dalam kurikulum pendidikan Islam klasik. Kitab ini tidak hanya berfungsi sebagai pengantar, tetapi juga sebagai pondasi logika bahasa yang digunakan dalam memahami kitab-kitab turath yang lebih besar.",
+    "authorBorn": "672 H / 1273 M",
+    "authorDied": "723 H / 1323 M",
+    "authorCentury": "Abad ke-8 Hijriah"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah (Pendahuluan)",
+      "titleArabic": "مُقَدِّمَةٌ",
+      "arabic": "الْكَلَامُ هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ. وَأَقْسَامُهُ ثَلَاثَةٌ: اسْمٌ، وَفِعْلٌ، وَحَرْفٌ جَاءَ لِمَعْنًى. فَالِاسْمُ يُعْرَفُ بِالْخَفْضِ، وَالتَّنْوِينِ، وَدُخُولِ الْأَلِفِ وَاللَّامِ، وَحُرُوفِ الْخَفْضِ، وَهِيَ: مِنْ، وَإِلَى، وَعَنْ، وَعَلَى، وَفِي، وَرُبَّ، وَالْبَاءُ، وَالْكَافُ، وَاللَّامُ، وَحُرُوفُ الْقَسَمِ، وَهِيَ: الْوَاوُ، وَالْبَاءُ، وَالتَّاءُ. وَالْفِعْلُ يُعْرَفُ بِقَدْ، وَالسِّينُ، وَسَوْفَ، وَتَاءِ التَّأْنِيثِ السَّاكِنَةِ. وَالْحَرْفُ مَا لَا يَصْلُحُ مَعَهُ دَلِيلُ الِاسْمِ وَلَا دَلِيلُ الْفِعْلِ.",
+      "translation": "Kalam (kalimat) adalah lafadz yang tersusun, memberikan pemahaman, dan disengaja (menggunakan bahasa Arab). Bagian-bagian kalam ada tiga: Isim (kata benda), Fi'il (kata kerja), dan Huruf yang menunjukkan makna. Isim dapat dikenali dengan adanya khafadh, tanwin, masuknya alif dan lam, serta huruf khafadh, yaitu: Min, Ila, 'An, 'Ala, Fi, Rubba, Ba', Kaf, Lam, dan huruf Qasam yaitu: Wawu, Ba', dan Ta'. Fi'il dikenali dengan adanya Qad, Sin, Sawfa, dan Ta' Ta'nits yang mati. Huruf adalah apa saja yang tidak dapat menerima tanda-tanda isim dan tanda-tanda fi'il."
+    },
+    {
+      "title": "Bab I'rab",
+      "titleArabic": "بَابُ الْإِعْرَابِ",
+      "arabic": "الْإِعْرَابُ هُوَ تَغْيِيرُ أَوَاخِرِ الْكَلِمِ لِاخْتِلَافِ الْعَوَامِلِ الدَّاخِلَةِ عَلَيْهَا لَفْظًا أَوْ تَقْدِيرًا. وَأَقْسَامُهُ أَرْبَعَةٌ: رَفْعٌ، وَنَصْبٌ، وَخَفْضٌ، وَجَزْمٌ. فَلِلْأَسْمَاءِ مِنْ ذَلِكَ الرَّفْعُ وَالنَّصْبُ وَالْخَفْضُ، وَلَا جَزْمَ فِيهَا. وَلِلْأَفْعَالِ مِنْ ذَلِكَ الرَّفْعُ وَالنَّصْبُ وَالْجَزْمُ، وَلَا خَفْضَ فِيهَا.",
+      "translation": "I'rab adalah perubahan akhir kata karena perbedaan amil yang masuk kepadanya, baik secara lafadz (terucap) maupun secara taqdiri (diperkirakan). Pembagian i'rab ada empat: Rafa', Nashab, Khafadh (Jar), dan Jazm. Isim mendapatkan bagian rafa', nashab, dan khafadh, tidak ada jazm di dalamnya. Fi'il mendapatkan bagian rafa', nashab, dan jazm, tidak ada khafadh di dalamnya."
+    },
+    {
+      "title": "Bab Tanda-Tanda Rafa'",
+      "titleArabic": "بَابُ مَعْرِفَةِ عَلَامَاتِ الْإِعْرَابِ",
+      "arabic": "لِلرَّفْعِ أَرْبَعُ عَلَامَاتٍ: الضَّمَّةُ، وَالْوَاوُ، وَالْأَلِفُ، وَالنُّونُ. فَأَمَّا الضَّمَّةُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي أَرْبَعَةِ مَوَاضِعَ: فِي الِاسْمِ الْمُفْرَدِ، وَجَمْعِ التَّكْسِيرِ، وَجَمْعِ الْمُؤَنَّثِ السَّالِمِ، وَالْفِعْلِ الْمُضَارِعِ الَّذِي لَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ.",
+      "translation": "Rafa' memiliki empat tanda: Dhammah, Wawu, Alif, dan Nun. Adapun Dhammah menjadi tanda rafa' pada empat tempat: Isim Mufrad, Jama' Taksir, Jama' Muannats Salim, dan Fi'il Mudhari' yang akhirnya tidak bersambung dengan sesuatu apapun."
+    },
+    {
+      "title": "Bab Tanda-Tanda Nashab",
+      "titleArabic": "بَابُ عَلَامَاتِ النَّصْبِ",
+      "arabic": "وَلِلنَّصْبِ خَمْسُ عَلَامَاتٍ: الْفَتْحَةُ، وَالْأَلِفُ، وَالْكَسْرَةُ، وَالْيَاءُ، وَحَذْفُ النُّونِ. فَأَمَّا الْفَتْحَةُ فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الِاسْمِ الْمُفْرَدِ، وَجَمْعِ التَّكْسِيرِ، وَالْفِعْلِ الْمُضَارِعِ إِذَا دَخَلَ عَلَيْهِ نَاصِبٌ وَلَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ.",
+      "translation": "Nashab memiliki lima tanda: Fathah, Alif, Kasrah, Ya', dan Hadzfu Nun. Adapun Fathah menjadi tanda nashab pada tiga tempat: Isim Mufrad, Jama' Taksir, dan Fi'il Mudhari' apabila kemasukan amil nashab dan akhirnya tidak bersambung dengan sesuatu apapun."
+    },
+    {
+      "title": "Bab Tanda-Tanda Khafadh (Jar)",
+      "titleArabic": "بَابُ عَلَامَاتِ الْخَفْضِ",
+      "arabic": "وَلِلْخَفْضِ ثَلَاثُ عَلَامَاتٍ: الْكَسْرَةُ، وَالْيَاءُ، وَالْفَتْحَةُ. فَأَمَّا الْكَسْرَةُ فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الِاسْمِ الْمُفْرَدِ الْمُنْصَرِفِ، وَجَمْعِ التَّكْسِيرِ الْمُنْصَرِفِ، وَجَمْعِ الْمُؤَنَّثِ السَّالِمِ.",
+      "translation": "Khafadh memiliki tiga tanda: Kasrah, Ya', dan Fathah. Adapun Kasrah menjadi tanda khafadh pada tiga tempat: Isim Mufrad Munsharif, Jama' Taksir Munsharif, dan Jama' Muannats Salim."
+    },
+    {
+      "title": "Bab Tanda-Tanda Jazm",
+      "titleArabic": "بَابُ عَلَامَاتِ الْجَزْمِ",
+      "arabic": "وَلِلْجَزْمِ عَلَامَتَانِ: السُّكُونُ وَالْحَذْفُ. فَأَمَّا السُّكُونُ فَيَكُونُ عَلَامَةً لِلْجَزْمِ فِي الْفِعْلِ الْمُضَارِعِ الصَّحِيحِ الْآخِرِ.",
+      "translation": "Jazm memiliki dua tanda: Sukun dan Hadzf. Adapun Sukun menjadi tanda jazm pada Fi'il Mudhari' yang akhirannya shahih (bukan huruf illat)."
+    },
+    {
+      "title": "Bab Isim-Isim yang Dirafa'kan",
+      "titleArabic": "بَابُ الْمَرْفُوعَاتِ مِنَ الْأَسْمَاءِ",
+      "arabic": "الْمَرْفُوعَاتُ سَبْعَةٌ: وَهِيَ الْفَاعِلُ، وَالْمَفْعُولُ الَّذِي لَمْ يُسَمَّ فَاعِلُهُ، وَالْمُبْتَدَأُ وَخَبَرُهُ، وَاسْمُ كَانَ وَأَخَوَاتِهَا، وَخَبَرُ إِنَّ وَأَخَوَاتِهَا، وَالتَّابِعُ لِلْمَرْفُوعِ، وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالْعَطْفُ، وَالتَّوْكِيدُ، وَالْبَدَلُ.",
+      "translation": "Isim-isim yang dirafa'kan ada tujuh: Fa'il, Maf'ul yang tidak disebut fa'ilnya (Naibul Fa'il), Mubtada' dan Khabarnya, Isim Kana dan saudaranya, Khabar Inna dan saudaranya, serta pengikut (Tawabi') bagi yang dirafa'kan, yaitu ada empat: Na'at (sifat), 'Athaf (kata sambung), Taukid (penegas), dan Badal (pengganti)."
+    },
+    {
+      "title": "Bab Isim-Isim yang Dinashabkan",
+      "titleArabic": "بَابُ الْمَنْصُوبَاتِ مِنَ الْأَسْمَاءِ",
+      "arabic": "الْمَنْصُوبَاتُ خَمْسَةَ عَشَرَ: وَهِيَ الْمَفْعُولُ بِهِ، وَالْمَصْدَرُ، وَظَرْفُ الزَّمَانِ وَظَرْفُ الْمَكَانِ، وَالْحَالُ، وَالتَّمْيِيزُ، وَالْمُسْتَثْنَى، وَاسْمُ لَا، وَالْمُنَادَى، وَالْمَفْعُولُ مِنْ أَجْلِهِ، وَالْمَفْعُولُ مَعَهُ، وَخَبَرُ كَانَ وَأَخَوَاتِهَا، وَاسْمُ إِنَّ وَأَخَوَاتِهَا، وَالتَّابِعُ لِلْمَنْصُوبِ وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالْعَطْفُ، وَالتَّوْكِيدُ، وَالْبَدَلُ.",
+      "translation": "Isim-isim yang dinashabkan ada lima belas: Maf'ul bih, Mashdar, Zharaf Zaman dan Zharaf Makan, Hal, Tamyiz, Mustatsna, Isim La, Munada, Maf'ul Min Ajlih, Maf'ul Ma'ah, Khabar Kana dan saudaranya, Isim Inna dan saudaranya, serta pengikut bagi yang dinashabkan yaitu empat: Na'at, 'Athaf, Taukid, dan Badal."
+    },
+    {
+      "title": "Bab Isim-Isim yang Dikhofadhkan",
+      "titleArabic": "بَابُ الْمَخْفُوضَاتِ مِنَ الْأَسْمَاءِ",
+      "arabic": "الْمَخْفُوضَاتُ ثَلَاثَةٌ: مَخْفُوضٌ بِالْحَرْفِ، وَمَخْفُوضٌ بِالْإِضَافَةِ، وَتَابِعٌ لِلْمَخْفُوضِ.",
+      "translation": "Isim-isim yang dikhafadhkan ada tiga: Khafadh karena huruf jar, Khafadh karena idhafah, dan pengikut bagi yang dikhafadhkan."
+    }
+  ]
+}
