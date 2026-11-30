@@ -1,0 +1,32 @@
+{
+  "profile": {
+    "name": "Al-Bulghah fi al-Fiqh",
+    "originalTitle": "البلغة في الفقه",
+    "author": "Abu al-Khattab Mahfuzh bin Ahmad al-Kalwadhani al-Hanbali",
+    "field": "Fiqih Madzhab Hanbali",
+    "about": "Kitab Al-Bulghah fi al-Fiqh adalah karya monumental dalam mazhab Hanbali yang disusun oleh Abu al-Khattab al-Kalwadhani. Kitab ini dikenal sebagai ringkasan fiqih yang padat namun mencakup pembahasan mendalam mengenai hukum-hukum ibadah dan muamalah. Penulisnya adalah seorang ulama besar yang juga menulis Al-Hidayah, sehingga kitab ini sering dijadikan rujukan oleh para penuntut ilmu untuk memahami kerangka dasar mazhab Imam Ahmad bin Hanbal. Sistematikanya mengikuti pola kitab fiqih klasik yang dimulai dari bab thaharah hingga pembahasan akhir mengenai peradilan dan kesaksian. Karya ini tetap relevan hingga kini karena keakuratan dalam memaparkan pendapat-pendapat mu'tamad dalam mazhab.",
+    "authorBorn": "432 H",
+    "authorDied": "510 H",
+    "authorCentury": "Abad ke-5 hingga ke-6 Hijriyah"
+  },
+  "chapters": [
+    {
+      "title": "Bab Thaharah (Bersuci)",
+      "titleArabic": "بَابُ الطَّهَارَةِ",
+      "arabic": "كُلُّ مَاءٍ بَقِيَ عَلَى خِلْقَتِهِ فَهُوَ طَهُورٌ، يَجُوزُ بِهِ رَفْعُ الْحَدَثِ وَإِزَالَةُ النَّجَسِ. وَإِنْ غَيَّرَتْهُ نَجَاسَةٌ فَهُوَ نَجِسٌ، أَوْ شَيْءٌ طَاهِرٌ لَا يُسْلَبُ الطُّهُورِيَّةَ. وَالْمَاءُ الْيَسِيرُ إِذَا لَاقَتْهُ نَجَاسَةٌ نَجُسَ وَإِنْ لَمْ يَتَغَيَّرْ.",
+      "translation": "Setiap air yang masih dalam sifat asalnya (seperti saat diciptakan) adalah suci lagi menyucikan (thahur), boleh digunakan untuk mengangkat hadats dan menghilangkan najis. Jika air tersebut berubah sifatnya karena najis, maka ia menjadi najis. Jika berubah karena benda suci (selain najis), ia tidak kehilangan sifat sucinya. Air yang sedikit (kurang dari dua qullah), jika kemasukan najis, maka ia menjadi najis meskipun tidak berubah sifatnya."
+    },
+    {
+      "title": "Bab Wudhu",
+      "titleArabic": "بَابُ الْوُضُوءِ",
+      "arabic": "فُرُوضُ الْوُضُوءِ سِتَّةٌ: غَسْلُ الْوَجْهِ، وَغَسْلُ الْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ، وَمَسْحُ الرَّأْسِ، وَغَسْلُ الرِّجْلَيْنِ إِلَى الْكَعْبَيْنِ، وَالتَّرْتِيبُ، وَالْمُوَالَاةُ. وَالنِّيَّةُ شَرْطٌ لِذَلِكَ.",
+      "translation": "Fardhu wudhu ada enam: membasuh wajah, membasuh kedua tangan hingga siku, mengusap kepala, membasuh kedua kaki hingga mata kaki, tertib, dan muwalah (berkesinambungan). Niat adalah syarat bagi semuanya."
+    },
+    {
+      "title": "Bab Shalat",
+      "titleArabic": "بَابُ الصَّلَاةِ",
+      "arabic": "الصَّلَوَاتُ الْخَمْسُ وَاجِبَةٌ عَلَى كُلِّ مُكَلَّفٍ مُسْلِمٍ، وَوَقْتُ الظُّهْرِ مِنْ زَوَالِ الشَّمْسِ إِلَى أَنْ يَصِيرَ ظِلُّ كُلِّ شَيْءٍ مِثْلَهُ. وَالْعَصْرُ بَعْدَهُ إِلَى اصْفِرَارِ الشَّمْسِ. وَالْمَغْرِبُ غُرُوبُ الشَّمْسِ إِلَى مَغِيبِ الشَّفَقِ. وَالْعِشَاءُ إِلَى نِصْفِ اللَّيْلِ. وَالْفَجْرُ مِنَ الْفَجْرِ الصَّادِقِ إِلَى طُلُوعِ الشَّمْسِ.",
+      "translation": "Shalat lima waktu wajib bagi setiap Muslim yang mukallaf. Waktu Dzuhur dimulai dari tergelincirnya matahari hingga bayangan benda setinggi aslinya. Ashar setelah itu sampai matahari menguning. Maghrib dari terbenam matahari hingga hilangnya syafaq (mega merah). Isya hingga pertengahan malam. Subuh dari terbit fajar shadiq hingga terbit matahari."
+    }
+  ]
+}
