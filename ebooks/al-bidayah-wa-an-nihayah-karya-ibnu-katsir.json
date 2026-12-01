@@ -1,50 +1,44 @@
 {
   "profile": {
-    "name": "Al-Bidayah wa An-Nihayah",
+    "name": "Al-Bidayah wa An-Nihayah karya Ibnu Katsir",
     "originalTitle": "البداية والنهاية",
-    "author": "Al-Hafizh Imaduddin Abu al-Fida' Ismail bin Umar bin Katsir",
+    "author": "Al-Hafiz Imaduddin Abul Fida Ismail bin Umar bin Katsir",
     "field": "Tarikh (Sejarah Islam)",
-    "about": "Kitab Al-Bidayah wa An-Nihayah adalah karya monumental dalam bidang historiografi Islam yang ditulis oleh Ibnu Katsir. Kitab ini mencakup sejarah alam semesta dari permulaan penciptaan makhluk, kisah para nabi, sejarah umat terdahulu, perjalanan hidup Nabi Muhammad SAW, hingga peristiwa-peristiwa yang terjadi setelah kewafatan beliau. Penulis menggunakan pendekatan kritis dengan menyandarkan riwayat pada dalil Al-Qur'an dan As-Sunnah serta analisis ahli hadits. Kitab ini dianggap sebagai referensi primer bagi sejarawan Muslim karena ketelitiannya dalam memilah riwayat yang shahih dan lemah. Karya ini berfungsi sebagai ensiklopedia sejarah yang menghubungkan masa lalu dengan eskatologi Islam.",
-    "authorBorn": "701 H (1301 M)",
-    "authorDied": "774 H (1373 M)",
+    "about": "Kitab Al-Bidayah wa An-Nihayah adalah karya monumentaldalam disiplin ilmu tarikh yang menyajikan sejarah dunia sejak penciptaan alam semesta hingga peristiwa yang sezaman dengan penulisnya. Penulis menyusun kitab ini dengan pendekatan berbasis riwayat (atsar) serta tinjauan kritis terhadap sanad dan matan sejarah. Kitab ini dianggap sebagai ensiklopedia sejarah paling otoritatif bagi kalangan ulama karena memadukan antara akidah, sirah nabawiyah, dan kronik peristiwa kekhalifahan. Karya ini menjadi rujukan utama dalam memahami perjalanan peradaban manusia dari sudut pandang Islam. Melalui kitab ini, Ibnu Katsir memberikan kontribusi besar dalam membedakan antara fakta sejarah yang valid dan riwayat-riwayat israiliyat atau dhaif.",
+    "authorBorn": "701 H / 1301 M",
+    "authorDied": "774 H / 1373 M",
     "authorCentury": "Abad ke-8 Hijriah"
   },
   "chapters": [
     {
-      "title": "Muqaddimah tentang Penciptaan Awal",
-      "titleArabic": "مقدمة في بدء الخلق",
-      "arabic": "بسم الله الرحمن الرحيم. الْحَمْدُ للهِ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَجَعَلَ الظُّلُمَاتِ وَالنُّورَ. هَذَا كِتَابُ الْبِدَايَةِ وَالنِّهَايَةِ فِي التَّارِيخِ، نَذْكُرُ فِيهِ أَوَّلَ مَا خَلَقَ اللهُ تَعَالَى مِنْ ذَلِكَ الْعَرْشِ وَالْكُرْسِيِّ.",
-      "translation": "Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah yang telah menciptakan langit dan bumi serta menjadikan gelap dan terang. Ini adalah Kitab Al-Bidayah wa An-Nihayah mengenai sejarah, di mana kami akan menyebutkan permulaan apa yang Allah ciptakan dari Arsy dan Kursi."
+      "title": "Muqaddimah",
+      "titleArabic": "مُقَدِّمَةُ الْكِتَابِ",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَجَعَلَ الظُّلُمَاتِ وَالنُّورَ، ثُمَّ الَّذِينَ كَفَرُوا بِرَبِّهِمْ يَعْدِلُونَ. نَحْمَدُهُ عَلَى مَا أَنْعَمَ وَأَوْلَى، وَنَشْكُرُهُ عَلَى مَا أَسْدَى وَأَعْطَى.",
+      "translation": "Segala puji bagi Allah yang telah menciptakan langit dan bumi, dan mengadakan kegelapan serta cahaya, kemudian orang-orang kafir mempersekutukan Tuhan mereka. Kami memuji-Nya atas nikmat yang diberikan, dan bersyukur atas apa yang telah dianugerahkan dan dikaruniakan."
+    },
+    {
+      "title": "Penciptaan Arsy dan Kursi",
+      "titleArabic": "بَابُ ذِكْرِ خَلْقِ الْعَرْشِ وَالْكُرْسِيِّ",
+      "arabic": "وَقَدِ اخْتَلَفَ النَّاسُ فِي أَيُّهُمَا أَكْبَرُ؟ وَالظَّاهِرُ أَنَّ الْعَرْشَ أَعْظَمُ لِقَوْلِهِ تَعَالَى: رَبُّ الْعَرْشِ الْعَظِيمِ. وَهُوَ سَقْفُ الْمَخْلُوقَاتِ.",
+      "translation": "Para ulama berbeda pendapat mengenai manakah yang lebih besar antara Arsy dan Kursi. Namun pendapat yang kuat (zhahir) adalah Arsy lebih agung berdasarkan firman Allah Ta'ala: 'Tuhan Arsy yang Agung'. Arsy merupakan atap (penutup) bagi seluruh makhluk."
     },
     {
       "title": "Penciptaan Langit dan Bumi",
-      "titleArabic": "ذكر خلق السماوات والأرض",
-      "arabic": "قَالَ اللهُ تَعَالَى: {وَهُوَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ}. وَاخْتَلَفَ الْعُلَمَاءُ فِي هَذِهِ الْأَيَّامِ هَلْ هِيَ كَأَيَّامِنَا هَذِهِ أَمْ كُلُّ يَوْمٍ كَأَلْفِ سَنَةٍ.",
-      "translation": "Allah SWT berfirman: 'Dan Dialah yang menciptakan langit dan bumi dalam enam masa'. Para ulama berbeda pendapat mengenai hari-hari ini, apakah seperti hari-hari kita atau setiap harinya setara dengan seribu tahun."
+      "titleArabic": "بَابُ خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ",
+      "arabic": "خَلَقَ اللَّهُ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ، ثُمَّ اسْتَوَى عَلَى الْعَرْشِ. كَمَا جَاءَ فِي الْآيَاتِ الْكَرِيمَةِ فِي الْقُرْآنِ الْعَظِيمِ.",
+      "translation": "Allah menciptakan langit dan bumi dalam enam masa, kemudian Dia beristiwa di atas Arsy. Sebagaimana dijelaskan dalam ayat-ayat mulia di dalam Al-Qur'an yang agung."
     },
     {
-      "title": "Kisah Nabi Adam AS",
-      "titleArabic": "ذكر قصة آدم عليه السلام",
-      "arabic": "وَقَالَ اللهُ تَعَالَى: {وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً}. فَخَلَقَ اللهُ آدَمَ مِنْ تُرَابٍ، ثُمَّ نَفَخَ فِيهِ الرُّوحَ، وَأَمَرَ الْمَلَائِكَةَ بِالسُّجُودِ لَهُ.",
-      "translation": "Allah SWT berfirman: 'Ingatlah ketika Tuhanmu berfirman kepada malaikat: Sesungguhnya Aku hendak menjadikan seorang khalifah di muka bumi'. Maka Allah menciptakan Adam dari tanah, lalu meniupkan ruh ke dalamnya, dan memerintahkan malaikat untuk bersujud kepadanya."
+      "title": "Penciptaan Malaikat",
+      "titleArabic": "بَابُ خَلْقِ الْمَلَائِكَةِ",
+      "arabic": "وَمِنْ جُمْلَةِ مَا خَلَقَ اللَّهُ الْمَلَائِكَةَ، وَهُمْ عَالَمٌ غَيْبِيٌّ لَا يَعْصُونَ اللَّهَ مَا أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ. وَأَوَّلُهُمْ جِبْرِيلُ عَلَيْهِ السَّلَامُ.",
+      "translation": "Di antara apa yang diciptakan Allah adalah Malaikat. Mereka adalah alam gaib yang tidak pernah mendurhakai Allah terhadap apa yang diperintahkan kepada mereka dan selalu mengerjakan apa yang diperintahkan. Yang paling utama di antara mereka adalah Jibril 'alaihis salam."
     },
     {
-      "title": "Kisah Nabi Nuh AS",
-      "titleArabic": "ذكر قصة نوح عليه السلام",
-      "arabic": "وَكَانَ نُوحٌ عَلَيْهِ السَّلَامُ أَوَّلَ رَسُولٍ بُعِثَ إِلَى أَهْلِ الْأَرْضِ. دَعَاهُمْ إِلَى تَوْحِيدِ اللهِ عَزَّ وَجَلَّ، وَبَقِيَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا.",
-      "translation": "Nabi Nuh AS adalah rasul pertama yang diutus kepada penduduk bumi. Beliau mengajak mereka untuk mengesakan Allah Azza wa Jalla, dan menetap di antara mereka selama seribu tahun kurang lima puluh tahun."
-    },
-    {
-      "title": "Sirah Rasulullah SAW: Kelahiran Beliau",
-      "titleArabic": "سيرة رسول الله صلى الله عليه وسلم: ولادته",
-      "arabic": "وُلِدَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي عَامِ الْفِيلِ، يَوْمَ الِاثْنَيْنِ، فِي شَهْرِ رَبِيعٍ الْأَوَّلِ. وَكَانَ ذَلِكَ إِرْهَاصًا لِنُبُوَّتِهِ وَرَحْمَةً لِلْعَالَمِينَ.",
-      "translation": "Rasulullah SAW dilahirkan pada tahun Gajah, pada hari Senin, di bulan Rabiul Awal. Hal tersebut merupakan pertanda awal kenabian beliau dan rahmat bagi semesta alam."
-    },
-    {
-      "title": "Khatimah: Peristiwa Hari Kiamat",
-      "titleArabic": "خاتمة: أحوال يوم القيامة",
-      "arabic": "وَأَمَّا النِّهَايَةُ فَهِيَ ذِكْرُ أَحْوَالِ يَوْمِ الْقِيَامَةِ، وَمَا يَكُونُ فِيهِ مِنَ الْحَشْرِ وَالْحِسَابِ، وَالصِّرَاطِ، وَدُخُولِ أَهْلِ الْجَنَّةِ الْجَنَّةَ وَأَهْلِ النَّارِ النَّارَ.",
-      "translation": "Adapun An-Nihayah (akhir) adalah penyebutan tentang keadaan hari kiamat, apa yang terjadi di dalamnya berupa mahsyar, hisab, jembatan (shirat), serta masuknya penghuni surga ke dalam surga dan penghuni neraka ke dalam neraka."
+      "title": "Kisah Nabi Adam",
+      "titleArabic": "قِصَّةُ آدَمَ عَلَيْهِ السَّلَامُ",
+      "arabic": "وَأَمَّا بَدْءُ خَلْقِ آدَمَ عَلَيْهِ السَّلَامُ، فَإِنَّ اللَّهَ خَلَقَهُ مِنْ تُرَابٍ، ثُمَّ نَفَخَ فِيهِ مِنْ رُوحِهِ، وَأَسْجَدَ لَهُ مَلَائِكَتَهُ.",
+      "translation": "Adapun permulaan penciptaan Nabi Adam 'alaihis salam, sesungguhnya Allah menciptakannya dari tanah, kemudian meniupkan ruh-Nya ke dalamnya, dan memerintahkan malaikat-Nya bersujud kepadanya."
     }
   ]
 }
