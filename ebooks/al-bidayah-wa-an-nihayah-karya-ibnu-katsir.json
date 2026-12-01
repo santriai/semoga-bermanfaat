@@ -1,15 +1,25 @@
 {
-  "status": "cannot_fulfill_verbatim_full_text",
-  "limitation": "Permintaan untuk menghasilkan teks matan asli Arab yang lengkap berharakat beserta terjemahan penuh tanpa meringkas (minimal 50-70 bab) dari kitab Al-Bidayah wa An-Nihayah tidak dapat dipenuhi secara utuh. Kitab ini merupakan ensiklopedia sejarah monumental yang terdiri dari belasan hingga dua puluh satu jilid tebal (jutaan kata), sehingga jauh melampaui batas kapasitas keluaran. Selain itu, mereproduksi teks prosa sejarah klasik sepanjang puluhan bab dari ingatan tanpa merujuk langsung pada naskah cetakan/manuskrip terverifikasi berisiko menimbulkan ketidakakuratan redaksi (tahrif) pada matan asli Ibnu Katsir. Untuk menjaga amanah ilmiah turath, isi bab tidak diisi dengan teks karangan atau ringkasan yang diklaim sebagai matan lengkap.",
+  "status": "cannot_fulfill_completely",
+  "message": "Permintaan untuk menghasilkan teks matan Arab lengkap berharakat penuh beserta terjemahan lengkap dari seluruh isi kitab Al-Bidayah wa An-Nihayah tanpa meringkas tidak dapat dipenuhi secara penuh.",
+  "gaps": [
+    "Skala dan volume kitab: Al-Bidayah wa An-Nihayah merupakan ensiklopedia sejarah masif yang terdiri atas sekitar 14 hingga 21 jilid cetak (ribuan halaman, mencakup ribuan bab dan catatan peristiwa tahunan dari 1 H hingga 768 H, selain pembahasan penciptaan alam, kisah para nabi, sirah nabawiyah, serta al-fitan wa al-malahim). Memuat seluruh isinya secara lengkap melampaui batas kapasitas output.",
+    "Ketersediaan dan akurasi teks matan berharakat penuh: Teks asli kitab ini sangat panjang dan umumnya diterbitkan tanpa harakat penuh. Mereproduksi teks matan Arab asli kata demi kata secara lengkap dengan harakat/syakal yang akurat untuk keseluruhan kitab tidak dimungkinkan tanpa risiko kesalahan redaksi atau ketidakakuratan teks.",
+    "Perbedaan karakteristik kitab: Kriteria untuk teks matan ringkas (seperti Safinatun Najah) tidak dapat diterapkan secara identik pada ensiklopedia sejarah multi-jilid seperti Al-Bidayah wa An-Nihayah."
+  ],
   "profile": {
     "name": "Al-Bidayah wa An-Nihayah karya Ibnu Katsir",
-    "originalTitle": "البِدَايَةُ وَالنِّهَايَةُ",
-    "author": "الإِمَامُ الحَافِظُ عِمَادُ الدِّينِ أَبُو الفِدَاءِ إِسْمَاعِيلُ بْنُ عُمَرَ بْنِ كَثِيرٍ القُرَشِيُّ الدِّمَشْقِيُّ",
-    "field": "Tarikh (Sejarah Islam dan Dunia), Sirah Nabawiyah, Qashashul Anbiya, serta Al-Fitan wal Malahim",
-    "about": "Al-Bidayah wa An-Nihayah adalah kitab sejarah komprehensif karya ulama besar ahli tafsir dan hadis, Ibnu Katsir. Kitab ini menguraikan sejarah alam semesta sejak awal penciptaan Arsy, langit, bumi, dan malaikat, dilanjutkan dengan kisah para nabi terdahulu dan umat-umat sebelum Islam. Bagian inti kitab ini mengupas secara mendalam Sirah Nabi Muhammad SAW, sejarah Khulafaur Rasyidin, hingga peristiwa-peristiwa sejarah dunia Islam tahun demi tahun sampai masa hidup penulis pada abad ke-8 Hijriah. Pada bagian akhir (An-Nihayah), Ibnu Katsir membahas tanda-tanda hari kiamat, al-fitan wal malahim, kebangkitan, surga, dan neraka. Kitab ini disusun dengan metode periwayatan yang bersumber dari Al-Qur'an, hadis, atsar sahabat, serta catatan para sejarawan terdahulu disertai kritik riwayat khas muhaddits.",
-    "authorBorn": "Sekitar tahun 700/701 H (1300/1301 M) di desa Mijdal, wilayah Bushra, Syam",
-    "authorDied": "26 Sya'ban 774 H (Februari 1373 M) di Damaskus, Suriah",
+    "originalTitle": "الْبِدَايَةُ وَالنِّهَايَةُ",
+    "author": "Al-Hafiz Imaduddin Abu al-Fida' Isma'il bin Umar bin Katsir al-Qurasyi ad-Dimasyqi",
+    "field": "Tarikh (Sejarah Islam & Sejarah Umum), Sirah Nabawiyah, Qashashul Anbiya, dan Al-Fitan wa Al-Malahim",
+    "about": "Al-Bidayah wa An-Nihayah adalah karya ensiklopedia sejarah monumental dalam khazanah turath Islam yang disusun oleh Al-Hafiz Ibnu Katsir. Kitab ini disusun secara kronologis mulai dari awal penciptaan alam semesta (Al-Bidayah), kisah para nabi, sejarah bangsa-bangsa terdahulu, dan Sirah Nabawiyah secara mendalam. Selanjutnya, Ibnu Katsir memaparkan sejarah umat Islam berdasarkan urutan tahun hijriah sejak masa Khulafaur Rasyidin, Dinasti Umayyah, hingga Dinasti Abbasiyah dan peristiwa abad ke-8 H (sampai sekitar tahun 767/768 H). Bagian akhir kitab (An-Nihayah) membahas tanda-tanda hari kiamat, huru-hara akhir zaman (Al-Fitan wa Al-Malahim), kebangkitan, hisab, surga, dan neraka. Karya ini menjadi salah satu rujukan utama dalam historiografi Islam klasik karena memadukan riwayat Al-Qur'an, hadis, atsar, dan catatan sejarah.",
+    "authorBorn": "Sekitar 700/701 H (1300/1301 M) di Majdal, dekat Busra, Suriah",
+    "authorDied": "774 H (1373 M) di Damaskus",
     "authorCentury": "Abad ke-8 Hijriah / Abad ke-14 Masehi"
   },
-  "chapters": []
+  "chapters": [],
+  "alternativesAvailable": [
+    "Menyajikan kerangka daftar isi (sistematika bab utama dan sub-bagian) Al-Bidayah wa An-Nihayah dari Al-Bidayah hingga An-Nihayah.",
+    "Menyajikan ringkasan akademis per bagian besar atau per periode sejarah tertentu.",
+    "Mengolah dan menerjemahkan bagian teks Arab tertentu apabila Anda menyertakan kutipan teks matan aslinya."
+  ]
 }
