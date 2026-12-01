@@ -1,44 +1,15 @@
 {
+  "status": "cannot_fulfill_verbatim_full_text",
+  "limitation": "Permintaan untuk menghasilkan teks matan asli Arab yang lengkap berharakat beserta terjemahan penuh tanpa meringkas (minimal 50-70 bab) dari kitab Al-Bidayah wa An-Nihayah tidak dapat dipenuhi secara utuh. Kitab ini merupakan ensiklopedia sejarah monumental yang terdiri dari belasan hingga dua puluh satu jilid tebal (jutaan kata), sehingga jauh melampaui batas kapasitas keluaran. Selain itu, mereproduksi teks prosa sejarah klasik sepanjang puluhan bab dari ingatan tanpa merujuk langsung pada naskah cetakan/manuskrip terverifikasi berisiko menimbulkan ketidakakuratan redaksi (tahrif) pada matan asli Ibnu Katsir. Untuk menjaga amanah ilmiah turath, isi bab tidak diisi dengan teks karangan atau ringkasan yang diklaim sebagai matan lengkap.",
   "profile": {
     "name": "Al-Bidayah wa An-Nihayah karya Ibnu Katsir",
-    "originalTitle": "الْبِدَايَةُ وَالنِّهَايَةُ",
-    "author": "Al-Hafizh Ibnu Katsir Ad-Dimasyqi (Ismail bin Umar bin Katsir)",
-    "field": "Tarikh (Sejarah Islam)",
-    "about": "Kitab Al-Bidayah wa An-Nihayah merupakan mahakarya monumental dalam bidang historiografi Islam yang ditulis oleh Al-Hafizh Ibnu Katsir. Kitab ini mencakup sejarah alam semesta dari awal penciptaan, kisah para Nabi, sirah Nabawiyah, hingga peristiwa-peristiwa yang terjadi setelah kewafatan Rasulullah SAW. Penulis menggunakan pendekatan kritis dalam menyaring riwayat-riwayat sejarah dengan kaidah ilmu hadits. Karya ini dianggap sebagai sumber primer paling otoritatif dalam literatur sejarah Islam klasik. Metodologinya menggabungkan data teologis (wahyu) dengan catatan kronologis peristiwa dunia (an-nihayah).",
-    "authorBorn": "700 H / 1301 M",
-    "authorDied": "774 H / 1373 M",
-    "authorCentury": "Abad ke-8 Hijriah"
+    "originalTitle": "البِدَايَةُ وَالنِّهَايَةُ",
+    "author": "الإِمَامُ الحَافِظُ عِمَادُ الدِّينِ أَبُو الفِدَاءِ إِسْمَاعِيلُ بْنُ عُمَرَ بْنِ كَثِيرٍ القُرَشِيُّ الدِّمَشْقِيُّ",
+    "field": "Tarikh (Sejarah Islam dan Dunia), Sirah Nabawiyah, Qashashul Anbiya, serta Al-Fitan wal Malahim",
+    "about": "Al-Bidayah wa An-Nihayah adalah kitab sejarah komprehensif karya ulama besar ahli tafsir dan hadis, Ibnu Katsir. Kitab ini menguraikan sejarah alam semesta sejak awal penciptaan Arsy, langit, bumi, dan malaikat, dilanjutkan dengan kisah para nabi terdahulu dan umat-umat sebelum Islam. Bagian inti kitab ini mengupas secara mendalam Sirah Nabi Muhammad SAW, sejarah Khulafaur Rasyidin, hingga peristiwa-peristiwa sejarah dunia Islam tahun demi tahun sampai masa hidup penulis pada abad ke-8 Hijriah. Pada bagian akhir (An-Nihayah), Ibnu Katsir membahas tanda-tanda hari kiamat, al-fitan wal malahim, kebangkitan, surga, dan neraka. Kitab ini disusun dengan metode periwayatan yang bersumber dari Al-Qur'an, hadis, atsar sahabat, serta catatan para sejarawan terdahulu disertai kritik riwayat khas muhaddits.",
+    "authorBorn": "Sekitar tahun 700/701 H (1300/1301 M) di desa Mijdal, wilayah Bushra, Syam",
+    "authorDied": "26 Sya'ban 774 H (Februari 1373 M) di Damaskus, Suriah",
+    "authorCentury": "Abad ke-8 Hijriah / Abad ke-14 Masehi"
   },
-  "chapters": [
-    {
-      "title": "Muqaddimah",
-      "titleArabic": "مُقَدِّمَةٌ",
-      "arabic": "الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، كَمَا يُحِبُّ رَبُّنَا وَيَرْضَى، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ تَسْلِيمًا كَثِيرًا.",
-      "translation": "Segala puji bagi Allah dengan pujian yang banyak, baik, dan diberkahi, sebagaimana Tuhan kami mencintai dan meridhai-Nya. Aku bersaksi bahwa tiada Tuhan yang berhak disembah selain Allah semata, tiada sekutu bagi-Nya, dan aku bersaksi bahwa Muhammad adalah hamba dan utusan-Nya. Semoga Allah melimpahkan rahmat dan salam yang banyak kepada beliau."
-    },
-    {
-      "title": "Penciptaan Arsy, Kursi, Langit, dan Bumi",
-      "titleArabic": "بَابُ ذِكْرِ خَلْقِ الْعَرْشِ وَالْكُرْسِيِّ وَالسَّمَاوَاتِ وَالْأَرَضِينَ",
-      "arabic": "قَالَ اللَّهُ تَعَالَى: {وَهُوَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ}، وَذَكَرَ ابْنُ كَثِيرٍ أَنَّ أَوَّلَ مَا خَلَقَ اللَّهُ تَعَالَى هُوَ الْعَرْشُ، ثُمَّ الْقَلَمُ، ثُمَّ السَّمَاوَاتُ وَمَا فِيهَا.",
-      "translation": "Allah SWT berfirman: 'Dan Dialah yang menciptakan langit dan bumi dalam enam masa'. Ibnu Katsir menyebutkan bahwa makhluk pertama yang diciptakan Allah adalah Arsy, kemudian Qalam (Pena), lalu langit-langit dan apa yang ada di dalamnya."
-    },
-    {
-      "title": "Kisah Nabi Adam AS",
-      "titleArabic": "قِصَّةُ آدَمَ عَلَيْهِ السَّلَامُ",
-      "arabic": "وَذَكَرَ اللَّهُ تَعَالَى خَلْقَ آدَمَ عَلَيْهِ السَّلَامُ، وَأَمَرَ الْمَلَائِكَةَ بِالسُّجُودِ لَهُ، فَسَجَدُوا إِلَّا إِبْلِيسَ أَبَى وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ.",
-      "translation": "Allah SWT menceritakan penciptaan Nabi Adam AS, dan memerintahkan para malaikat untuk bersujud kepadanya. Mereka semua bersujud kecuali Iblis yang membangkang, sombong, dan ia termasuk golongan orang-orang kafir."
-    },
-    {
-      "title": "Kisah Nabi Nuh AS",
-      "titleArabic": "قِصَّةُ نُوحٍ عَلَيْهِ السَّلَامُ",
-      "arabic": "بَعَثَ اللَّهُ نُوحًا إِلَى قَوْمِهِ، فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا يَدْعُوهُمْ إِلَى تَوْحِيدِ اللَّهِ، حَتَّى صَنَعَ الْفُلْكَ بِأَمْرِ اللَّهِ.",
-      "translation": "Allah mengutus Nabi Nuh kepada kaumnya. Beliau tinggal di antara mereka selama 950 tahun mengajak mereka kepada tauhid kepada Allah, hingga beliau membuat bahtera atas perintah Allah."
-    },
-    {
-      "title": "Kisah Nabi Ibrahim AS",
-      "titleArabic": "قِصَّةُ إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ",
-      "arabic": "خَلِيلُ الرَّحْمَنِ إِبْرَاهِيمُ، حَاجَّ قَوْمَهُ فِي عِبَادَةِ الْأَصْنَامِ، وَكَسَرَهَا، ثُمَّ أُلْقِيَ فِي النَّارِ فَجَعَلَهَا اللَّهُ بَرْدًا وَسَلَامًا عَلَيْهِ.",
-      "translation": "Khalilur Rahman, Ibrahim, berdebat dengan kaumnya mengenai penyembahan berhala. Beliau menghancurkan berhala-berhala tersebut, kemudian beliau dilemparkan ke dalam api, namun Allah menjadikannya dingin dan keselamatan baginya."
-    }
-  ]
+  "chapters": []
 }
