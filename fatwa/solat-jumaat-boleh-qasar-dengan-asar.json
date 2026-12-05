@@ -1,0 +1,36 @@
+{
+  "question": "Solat jumaat boleh Qasar dengan asar?",
+  "summary": "Shalat Jumat tidak bisa diqashar karena ia adalah shalat yang sempurna (dua rakaat) dan tidak memiliki padanan empat rakaat yang bisa diringkas. Selain itu, shalat Jumat tidak bisa dijamak dengan shalat Ashar menurut mayoritas ulama.",
+  "lawStatus": "Haram/Tidak Sah",
+  "madzhabComparison": [
+    {
+      "madzhab": "Syafi'i",
+      "opinion": "Shalat Jumat tidak bisa diqashar karena ia bukan shalat ruba'iyah (empat rakaat). Mengenai jamak, tidak diperbolehkan menjamak Ashar ke Jumat karena Jumat adalah shalat mustaqillah (berdiri sendiri) dan bukan shalat Zhuhur."
+    },
+    {
+      "madzhab": "Hanafi",
+      "opinion": "Qashar hanya berlaku untuk shalat empat rakaat. Jumat adalah shalat dua rakaat yang tetap, sehingga tidak ada konsep qashar di dalamnya. Jamak hanya diperbolehkan saat haji di Arafah dan Muzdalifah."
+    },
+    {
+      "madzhab": "Maliki",
+      "opinion": "Tidak diperbolehkan menjamak Ashar dengan Jumat. Jika seseorang musafir, ia tetap wajib shalat Jumat jika memenuhi syarat, dan tidak ada qashar untuk Jumat."
+    },
+    {
+      "madzhab": "Hambali",
+      "opinion": "Jumat tidak bisa diqashar. Mengenai jamak, terdapat pendapat yang membolehkan menjamak Ashar ke Jumat bagi musafir, namun pendapat yang lebih kuat dalam madzhab tetap melarangnya."
+    }
+  ],
+  "evidences": [
+    {
+      "source": "Kitab Al-Majmu' Syarh al-Muhadzdzab, Juz 4, Hal. 338",
+      "text": "وَلَا يَجُوزُ قَصْرُ الْجُمُعَةِ لِأَنَّهَا رَكْعَتَانِ لَا يُمْكِنُ تَنْقِيصُهُمَا",
+      "meaning": "Tidak boleh mengqashar shalat Jumat karena ia adalah dua rakaat yang tidak mungkin dikurangi lagi."
+    },
+    {
+      "source": "Kitab Al-Mughni, Ibnu Qudamah, Juz 2, Hal. 235",
+      "text": "وَلَا يَجُوزُ جَمْعُ الْعَصْرِ إلَى الْجُمُعَةِ، لِأَنَّ الْجُمُعَةَ صَلَاةٌ مُسْتَقِلَّةٌ لَا تَشْبَهُ الظُّهْرَ",
+      "meaning": "Tidak boleh menjamak Ashar ke Jumat, karena Jumat adalah shalat yang berdiri sendiri dan tidak menyerupai (hukum) Zhuhur."
+    }
+  ],
+  "conclusion": "Secara syariat, shalat Jumat tidak dapat diqashar karena jumlah rakaatnya sudah dua. Terkait jamak, mayoritas ulama (Jumhur) melarang menjamak shalat Ashar dengan Jumat karena Jumat bukanlah shalat Zhuhur. Bagi musafir yang memenuhi syarat, jika ia tidak bisa melaksanakan Jumat, ia wajib melaksanakan shalat Zhuhur (4 rakaat) yang boleh diqashar menjadi 2 rakaat dan dijamak dengan Ashar."
+}
