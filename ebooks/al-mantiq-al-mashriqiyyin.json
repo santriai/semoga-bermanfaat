@@ -1,0 +1,15 @@
+{
+  "status": "incomplete_data",
+  "limitation": "Permintaan untuk menghasilkan seluruh matan Arab asli secara lengkap dengan harakat akurat (minimal 50-70 bab hingga khatimah) untuk kitab Al-Mantiq al-Mashriqiyyin tidak dapat dipenuhi. Pertama, secara historis naskah Al-Mantiq al-Mashriqiyyin yang bertahan hingga kini (seperti edisi cetak Kairo 1910 M) memang tidak lengkap karena bagian-bagian lanjutan dari proyek Al-Hikmah al-Mashriqiyyah hilang dan naskahnya tidak memiliki struktur 50-70 bab utuh hingga khatimah. Kedua, saya tidak memiliki akses ke teks manuskrip/cetakan lengkap secara verbatim untuk mereproduksi matan Arab asli kata demi kata beserta harakatnya secara akurat; memaksakan pembuatan teks matan dari ingatan berisiko menghasilkan teks palsu yang menyalahi keotentikan naskah turath. Oleh karena itu, array chapters dikosongkan dan hanya profil terverifikasi yang disertakan. Jika Anda memiliki teks atau salinan naskah kitab ini dan ingin saya bantu menerjemahkan atau menyusunnya ke dalam JSON, silakan lampirkan teksnya.",
+  "profile": {
+    "name": "Al-Mantiq al-Mashriqiyyin",
+    "originalTitle": "مَنْطِقُ الْمَشْرِقِيِّينَ",
+    "author": "Abū 'Alī al-Ḥusayn ibn 'Abd Allāh ibn Sīnā (Ibnu Sina)",
+    "field": "Ilmu Mantiq (Logika) dan Filsafat",
+    "about": "Al-Mantiq al-Mashriqiyyin merupakan bagian logika yang bertahan dari karya besar Ibnu Sina berjudul Al-Hikmah al-Mashriqiyyah. Dalam bagian mukadimahnya, Ibnu Sina menegaskan bahwa karya ini ditujukan bagi kalangan pembelajar terpilih dengan metode penyajian yang berbeda dari komentar tradisional mazhab Peripatetik. Pembahasan di dalamnya mencakup pengantar tentang lafaz dan makna universal, tinjauan ulang terhadap kategori-kategori logika, proposisi beserta modalitasnya, serta pembahasan silogisme. Sebagian besar naskah Al-Hikmah al-Mashriqiyyah telah hilang dalam sejarah sehingga edisi cetak Al-Mantiq al-Mashriqiyyin yang tersedia saat ini berhenti pada pembahasan logika tanpa penutup utuh. Meskipun tidak lengkap, kitab ini menjadi sumber penting dalam kajian filsafat Islam untuk melihat kemandirian metodologi logika Ibnu Sina di masa akhir karyanya.",
+    "authorBorn": "Sekitar 370 H / 980 M di Afshana (dekat Bukhara)",
+    "authorDied": "428 H / 1037 M di Hamadan",
+    "authorCentury": "Abad ke-4 hingga ke-5 Hijriah / Abad ke-10 hingga ke-11 Masehi"
+  },
+  "chapters": []
+}
