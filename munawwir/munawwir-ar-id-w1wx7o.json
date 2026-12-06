@@ -1,0 +1,108 @@
+{
+  "arabic": "نَادٍ / النَّادِي",
+  "arabicHarokat": "نَادٍ (النَّادِي) ج أَنْدِيَةٌ وَنَوَادٍ",
+  "latin": "nādin / an-nādī",
+  "wordType": "isim",
+  "wordTypeIndo": "Isim Manqush (Bentuk Isim Fa'il / Isim Makan dari Fi'il Tsulatsi Mujarrad Naqish Wawi)",
+  "root": "ن - د - و",
+  "wazan": "فَاعٍ (asalnya فَاعِلٌ: نَادِوٌ)",
+  "page": "1403",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "نَدَا",
+    "mudhari": "يَنْدُو",
+    "mashdar": "نَدْوًا",
+    "fail": "نَادٍ (النَّادِي)",
+    "maful": "مَنْدُوٌّ",
+    "amr": "اُنْدُ",
+    "nahyi": "لَا تَنْدُ"
+  },
+  "singular": "نَادٍ (النَّادِي)",
+  "plural": "أَنْدِيَةٌ، نَوَادٍ (النَّوَادِي)",
+  "gender": "mudzakkar",
+  "transitivity": "keduanya",
+  "meanings": [
+    "Tempat perkumpulan, balai pertemuan, atau majelis tempat orang-orang berkumpul dan bermusyawarah (النَّدْوَةُ وَالمَجْلِسُ)",
+    "Klub, perkumpulan, perhimpunan, sanggar, atau asosiasi (misalnya klub olahraga, klub literasi)",
+    "Kaum, golongan, atau orang-orang yang hadir dan berkumpul di dalam suatu majelis (digunakan dalam makna majazi dari tempat ke penghuninya)",
+    "Pemanggil atau penyeru (makna harfiah Isim Fa'il dari fi'il نَدَا يَنْدُو)"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "فِي (dalam / di)",
+      "arabicPhrase": "فِي نَادِيكُمْ",
+      "meaning": "Di dalam majelis pertemuan atau perkumpulan kalian"
+    },
+    {
+      "preposition": "Idhofah / Na'at (السِّيَاسِيُّ / الرِّيَاضِيُّ)",
+      "arabicPhrase": "النَّادِي الرِّيَاضِيُّ",
+      "meaning": "Klub olahraga atau perkumpulan cabang olahraga"
+    },
+    {
+      "preposition": "Idhofah (دَعَا - يَدْعُو)",
+      "arabicPhrase": "دَعَا نَادِيَهُ",
+      "meaning": "Memanggil golongan, pengikut, atau anggota perkumpulannya untuk menolongnya"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "فَلْيَدْعُ نَادِيَهُ",
+      "latin": "Falyad'u nādiyahu",
+      "translation": "Maka biarlah dia memanggil golongannya (untuk menolongnya).",
+      "context": "Al-Qur'an Surah Al-'Alaq ayat 17 (merujuk pada penduduk majelis atau klan penolong)"
+    },
+    {
+      "arabic": "وَتَأْتُونَ فِي نَادِيكُمُ الْمُنْكَرَ",
+      "latin": "Wa ta'tūna fī nādīkumul-munkara",
+      "translation": "Dan kamu mengerjakan kemungkaran di tempat-tempat pertemuanmu.",
+      "context": "Al-Qur'an Surah Al-'Ankabut ayat 29 (bermakna tempat berkumpul/majelis)"
+    },
+    {
+      "arabic": "يَجْتَمِعُ الطُّلَّابُ فِي النَّادِي الثَّقَافِيِّ لِلْمُنَاظَرَةِ العِلْمِيَّةِ",
+      "latin": "Yajtami'uth-thullābu fīn-nādīts-tsaqāfiyyi lil-munāzharatil-'ilmiyyati",
+      "translation": "Para mahasiswa berkumpul di klub kebudayaan untuk berdiskusi ilmiah.",
+      "context": "Penggunaan Bahasa Arab Modern / Fusha Kontemporer"
+    }
+  ],
+  "synonyms": [
+    "مَجْلِسٌ",
+    "نَدْوَةٌ",
+    "مُنْتَدًى",
+    "مَحْفِلٌ",
+    "جَمْعِيَّةٌ"
+  ],
+  "antonyms": [
+    "عُزْلَةٌ",
+    "خَلْوَةٌ",
+    "اِنْفِرَادٌ"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "نَادَى - يُنَادِي",
+      "meaning": "Memanggil, menyeru, mengundang",
+      "type": "Fi'il Tsulatsi Mazid (Bab Mufa'alah)"
+    },
+    {
+      "arabic": "نِدَاءٌ / مُنَادَاةٌ",
+      "meaning": "Panggilan, seruan, ajakan",
+      "type": "Mashdar"
+    },
+    {
+      "arabic": "مُنَادٍ (المُنَادِي)",
+      "meaning": "Penyeru, juru panggil, muadzin",
+      "type": "Isim Fa'il (dari Bab Mufa'alah)"
+    },
+    {
+      "arabic": "نَدْوَةٌ",
+      "meaning": "Seminar, simposium, dewan musyawarah (seperti Darun Nadwah di Makkah)",
+      "type": "Isim Marrah / Isim Makan"
+    },
+    {
+      "arabic": "مُنْتَدًى",
+      "meaning": "Forum diskusi, gedung pertemuan, tempat berkumpul",
+      "type": "Isim Makan (dari اِنْتَدَى)"
+    }
+  ],
+  "notes": "Secara ilmu Shorof, kata نَادٍ adalah Isim Manqush (isim yang diakhiri ya' lazimah sebelumnya kasrah) dari akar kata ن د و. Bentuk asalnya adalah نَادِوٌ berwazan فَاعِلٌ. Karena huruf wawu berada di akhir setelah kasrah, ia berubah menjadi ya' (نَادِيٌ) sesuai kaidah I'lal. Ketika nakirah dalam keadaan rafa' dan jarr, huruf ya' dibuang dan diganti tanwin 'iwadh sehingga menjadi نَادٍ. Adapun ketika ma'rifah dengan Alif Lam (النَّادِي) atau dalam keadaan nashab nakirah (نَادِيًا), huruf ya' tetap ditulis dan dibaca. Dalam Kamus Al-Munawwir, kata ini merupakan turunan dari نَدَا يَنْدُو (berkumpul dalam majelis atau memanggil), yang juga berkaitan dengan tradisi Arab klasik seperti Darun Nadwah (دَارُ النَّدْوَةِ). Sebagai kata benda (isim), sifat muta'addi atau lazim merujuk pada fi'il asalnya نَدَا yang bisa bermakna muta'addi (memanggil) maupun lazim (berkumpul)."
+}
