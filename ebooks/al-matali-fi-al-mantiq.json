@@ -1,0 +1,63 @@
+{
+  "limitationNotice": "Teks matan Arab lengkap beserta harakat utuh dan seluruh rincian 50-70 sub-bab verbatim dari kitab Matali' al-Anwar fi al-Mantiq karya Siraj al-Din al-Urmawi tidak dapat disajikan secara penuh dari memori tanpa risiko pemalsuan atau ketidakakuratan redaksi turath asli. Oleh karena itu, kolom 'arabic' dibiarkan null agar tidak menghasilkan matan palsu, sementara 'profile' dan 'chapters' menyajikan struktur bab historis yang terverifikasi beserta ringkasan isi masing-masing bagian. Jika Anda memiliki naskah atau teks sumber yang ingin disusun atau diterjemahkan per bagian, silakan lampirkan teksnya.",
+  "profile": {
+    "name": "Al-Matali' fi al-Mantiq (Matali' al-Anwar)",
+    "originalTitle": "مَطَالِعُ الْأَنْوَارِ فِي الْحِكْمَةِ وَالْمَنْطِقِ (الْقِسْمُ الْأَوَّلُ: فِي الْمَنْطِقِ)",
+    "author": "Al-Imam Al-Qadi Siraj al-Din Abu al-Thana' Mahmud ibn Abi Bakr ibn Ahmad al-Urmawi al-Shafi'i",
+    "field": "Ilmu Mantiq (Logika Klasik Islam)",
+    "about": "Matali' al-Anwar adalah salah satu kitab standar tingkat tinggi (mutawwalat/mukhtashar mutaqaddimin-muta'akhkhirin) dalam tradisi ilmu mantiq dan hikmah pasca-Razi. Bagian pertamanya secara khusus membahas ilmu mantiq secara sistematis dan padat, mencakup mukadimah epistemologis, pembahasan lafaz dan konsep (tasawwurat), proposisi dan hukum-hukumnya (qadaya), serta silogisme dan lima seni penalaran (qiyas dan al-sina'at al-khams). Kitab ini sangat masyhur di lingkungan madrasah dan pesantren melalui syarah terkenalnya berjudul Lawami' al-Asrar karya Qutb al-Din al-Razi al-Tahtani, serta berbagai hasyiyah seperti karya al-Sayyid al-Sharif al-Jurjani.",
+    "authorBorn": "594 H / 1198 M di Urmia (Azerbaijan/Iran)",
+    "authorDied": "682 H / 1283 M di Konya (Anatolia/Turki)",
+    "authorCentury": "Abad ke-7 Hijriah / Abad ke-13 Masehi"
+  },
+  "chapters": [
+    {
+      "title": "Mukadimah: Hakikat Ilmu, Pembagiannya, dan Objek Ilmu Mantiq",
+      "titleArabic": "الْمُقَدِّمَةُ: فِي مَاهِيَّةِ الْعِلْمِ وَتَقْسِيمِهِ وَالْحَاجَةِ إِلَى الْمَنْطِقِ وَمَوْضُوعِهِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Membahas definisi ilmu atau persepsi (idrak), pembagian ilmu menjadi tasawwur (konsepsi) dan tasdiq (judgement/pembenaran), perbedaan antara yang bersifat badihi (aksiomatis) dan nazari (spekulatif), kebutuhan akal terhadap kaidah penalar yang menjaga dari kesalahan berpikir, serta penetapan objek bahasan (mawdu') ilmu mantiq yaitu al-ma'lumat al-tasawwuriyyah wa al-tasdiqiyyah."
+    },
+    {
+      "title": "Bagian Pertama (Al-Taraf al-Awwal): Tentang Mufradat dan Pembahasan Lafaz",
+      "titleArabic": "الطَّرَفُ الْأَوَّلُ: فِي الْمُفْرَدَاتِ - الْمَقَالَةُ الْأُولَى فِي الْأَلْفَاظِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Membahas hubungan antara lafaz dan makna, meliputi dalalah (penunjukan makna) baik wad'iyyah, 'aqliyyah, maupun tab'iyyah, serta pembagian dalalah lafziyyah wad'iyyah menjadi mutabaqah, tadammun, dan iltizam. Dilanjutkan dengan pembagian lafaz menjadi mufrad dan murakkab, kulli dan juz'i, serta klasifikasi relasi lafaz-makna seperti mutawati', mushakkik, mushtarak, mutaradif, dan mutabayin."
+    },
+    {
+      "title": "Bagian Pertama (Lanjutan): Lima Universal (Al-Kulliyyat al-Khams)",
+      "titleArabic": "الْمَقَالَةُ الثَّانِيَةُ: فِي الْكُلِّيَّاتِ الْخَمْسِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Menguraikan konsep esensial (dhati) dan aksidental ('aradi), hubungan rasio antara dua kulli (tasawi, 'umum wa khusus mutlaq, 'umum wa khusus min wajh, dan tabayun), serta perincian lima universal (Isagoge): Jins (genus), Fasl (differentia), Naw' (species), 'Arad Khass/Khassah (proprium), dan 'Arad 'Amm (accident)."
+    },
+    {
+      "title": "Bagian Pertama (Lanjutan): Definisi dan Penjelasan (Al-Qawl al-Sharih / Al-Ta'rifat)",
+      "titleArabic": "الْمَقَالَةُ الثَّالِثَةُ: فِي الْقَوْلِ الشَّارِحِ وَالتَّعْرِيفَاتِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Membahas metode merumuskan definisi guna mencapai tasawwur yang tepat, meliputi Hadd Tamm (definisi esensial lengkap), Hadd Naqis, Rasm Tamm, dan Rasm Naqis, disertai syarat-syarat sahnya definisi serta kekeliruan yang harus dihindari seperti definisi sirkular (dawr) atau menggunakan lafaz yang lebih samar."
+    },
+    {
+      "title": "Bagian Kedua (Al-Taraf al-Thani): Proposisi (Al-Qadaya) dan Pembagiannya",
+      "titleArabic": "الطَّرَفُ الثَّانِي: فِي الْقَضَايَا وَأَحْكَامِهَا - فِي أَقْسَامِ الْقَضَايَا",
+      "arabic": null,
+      "translation": "Ringkasan isi: Membahas definisi qadiyyah (proposisi) sebagai ucapan yang mengandung kemungkinan benar atau salah, pembagiannya menjadi qadiyyah hamliyyah (kategoris) dan shartiyyah (hipotetis: muttasilah dan munfasilah), unsur-unsur hamliyyah (mawdu', mahmul, nisbah/rabitah), kuantifikasi (sor: kulli, juz'i, muhmalah, shakhsiyyah, tabi'iyyah), serta pembahasan modalitas proposisi (muwajjahat)."
+    },
+    {
+      "title": "Bagian Kedua (Lanjutan): Hukum-Hukum Proposisi (Tanaqud dan 'Aks)",
+      "titleArabic": "فِي أَحْكَامِ الْقَضَايَا: التَّنَاقُضُ وَالْعَكْسُ الْمُسْتَوِي وَعَكْسُ النَّقِيضِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Membahas relasi antarproposisi dalam penyimpulan langsung, mencakup Tanaqud (kontradiksi) beserta delapan syarat kesatuan yang dituntutinya, 'Aks Mustawi (konversi) pada proposisi hamliyyah dan shartiyyah beserta hukum modalitasnya, serta 'Aks Naqid (kontraposisi)."
+    },
+    {
+      "title": "Bagian Ketiga (Al-Taraf al-Thalith): Silogisme (Al-Qiyas) dan Empat Figur",
+      "titleArabic": "الطَّرَفُ الثَّالِثُ: فِي الْقِيَاسِ وَلَوَاحِقِهِ - فِي الْقِيَاسِ الِاقْتِرَانِيِّ وَأَشْكَالِهِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Membahas definisi qiyas sebagai argumen deduktif yang tersusun dari premis-premis, pembagiannya menjadi qiyas iqtirani dan istithna'i, istilah muqaddamah sughra, kubra, dan hadd awsat, serta analisis rinci empat figur silogisme kategoris (al-ashkal al-arba'ah), syarat produktivitas (intaj), dan modus-modus yang sah (al-durub al-muntijah), termasuk silogisme bermodalitas (al-mukhtalatat)."
+    },
+    {
+      "title": "Bagian Ketiga (Lanjutan): Silogisme Hipotetis, Induksi, Analogi, dan Lima Seni Penalaran",
+      "titleArabic": "فِي الْقِيَاسِ الِاسْتِثْنَائِيِّ وَلَوَاحِقِ الْقِيَاسِ وَالصِّنَاعَاتِ الْخَمْسِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Membahas qiyas iqtirani sharti dan qiyas istithna'i, qiyas murakkab (sorites), qiyas al-khulf (reductio ad absurdum), istiqra' (induksi), dan tamthil (analogi). Ditutup dengan pembahasan materi argumen dalam lima seni penalaran (al-sina'at al-khams): Burhan (demonstrasi ilmiah beserta jenis-jenis premis yaqiniyyat), Jadal (dialektika), Khitabah (retorika), Shi'r (puitika), dan Safsatah/Mughalatah (sofistika/kesesatan berpikir)."
+    }
+  ]
+}
