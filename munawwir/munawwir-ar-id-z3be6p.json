@@ -1,0 +1,93 @@
+{
+  "arabic": "ارجلسك (غَيْرُ مَوْجُودٍ / تَصْحِيفٌ مُحْتَمَلٌ)",
+  "arabicHarokat": "لَمْ يُعْثَرْ عَلَيْهِ فِي الْمُعْجَمِ (الأَقْرَبُ: أَجْلَسَكَ أَوْ أَرْجُلُكَ)",
+  "latin": "Arjalasak / Irjilsak (tidak baku; kemungkinan salah ketik dari ajlasaka atau arjuluka)",
+  "wordType": "tarkib",
+  "wordTypeIndo": "Bukan kata baku bahasa Arab (kemungkinan besar salah ketik dari tarkib Fi'il Muta'addi + Dhamir: أَجْلَسَكَ, atau Isim Jamak Taksir + Dhamir: أَرْجُلُكَ)",
+  "root": "Tidak ditemukan secara langsung (kemungkinan akar ج - ل - س atau ر - ج - ل)",
+  "wazan": "Tidak berwazan baku (jika أَجْلَسَكَ maka أَفْعَلَ + كَ; jika أَرْجُلُكَ maka أَفْعُلُ + كَ)",
+  "page": "Tidak tercantum (entri pembanding جَلَسَ dan رِجْلٌ terdapat pada bab huruf Jim dan Ra)",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "أَجْلَسَ (untuk rujukan koreksi ج-ل-س) / tidak ada untuk ارجلسك",
+    "mudhari": "يُجْلِسُ (untuk rujukan koreksi ج-ل-س) / tidak ada untuk ارجلسك",
+    "mashdar": "إِجْلَاسًا (untuk rujukan koreksi ج-ل-س) / tidak ada untuk ارجلسك",
+    "fail": "مُجْلِسٌ (untuk rujukan koreksi ج-ل-س) / tidak ada untuk ارجلسك",
+    "maful": "مُجْلَسٌ (untuk rujukan koreksi ج-ل-س) / tidak ada untuk ارجلسك",
+    "amr": "أَجْلِسْ (untuk rujukan koreksi ج-ل-س) / tidak ada untuk ارجلسك",
+    "nahyi": "لَا تُجْلِسْ (untuk rujukan koreksi ج-ل-س) / tidak ada untuk ارجلسك"
+  },
+  "singular": "رِجْلٌ (jika yang dimaksud adalah أَرْجُلُكَ = kedua/banyak kakimu)",
+  "plural": "أَرْجُلٌ (jamak taksir dari رِجْلٌ; sedangkan ارجلسك sendiri tidak memiliki bentuk jamak)",
+  "gender": "mudzakkar",
+  "transitivity": "mutaaddi",
+  "meanings": [
+    "Kata \"ارجلسك\" tidak ditemukan sebagai lema maupun tarkib yang sah dalam bahasa Arab dan Kamus Al-Munawwir (kemungkinan besar terjadi kesalahan penulisan/tashif).",
+    "Kemungkinan koreksi 1 — أَجْلَسَكَ (dengan menghapus huruf ر): Dia (laki-laki) telah mendudukkanmu / mempersilakanmu duduk (dari fi'il أَجْلَسَ - يُجْلِسُ, akar ج-ل-س).",
+    "Kemungkinan koreksi 2 — أَجْلِسُكَ (dengan menghapus huruf ر): Aku mendudukkanmu / mempersilakanmu duduk.",
+    "Kemungkinan koreksi 3 — أَرْجُلُكَ (dengan menghapus huruf س): Kaki-kakimu (jamak taksir dari رِجْلٌ yang di-idhafah-kan kepada dhamir كَ)."
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "عَلَى (untuk kata pembanding أَجْلَسَ)",
+      "arabicPhrase": "أَجْلَسَكَ عَلَى الْكُرْسِيِّ",
+      "meaning": "Dia mendudukkanmu di atas kursi"
+    },
+    {
+      "preposition": "فِي (untuk kata pembanding أَجْلَسَ)",
+      "arabicPhrase": "أَجْلَسَكَ فِي الْمَجْلِسِ",
+      "meaning": "Dia menempatkanmu / mendudukkanmu di dalam majelis"
+    },
+    {
+      "preposition": "بِـ (untuk kata pembanding أَرْجُلُكَ)",
+      "arabicPhrase": "مَشَيْتَ بِأَرْجُلِكَ",
+      "meaning": "Engkau berjalan dengan kaki-kakimu (bentuk jamak untuk pengagungan atau banyak kaki)"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "أَجْلَسَكَ الْأُسْتَاذُ فِي صَدْرِ الْمَجْلِسِ تَكْرِيمًا لَكَ",
+      "latin": "Ajlasakal-ustadzu fi shadril-majlisi takriman laka",
+      "translation": "Ustaz mendudukkanmu di bagian depan majelis sebagai bentuk penghormatan kepadamu (contoh untuk koreksi أَجْلَسَكَ).",
+      "context": "Contoh kalimat bahasa Arab fusha untuk lema pembanding أَجْلَسَ"
+    },
+    {
+      "arabic": "اغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ",
+      "latin": "Ighsilu wujuhakum wa aydiyakum ilal-marafiqi wamsahu biru'usikum wa arjulakum ilal-ka'bain",
+      "translation": "Basuhlah wajahmu dan tanganmu sampai dengan siku, dan sapulah kepalamu dan (basuh) kakimu sampai dengan kedua mata kaki (contoh bentuk أَرْجُلَ dari akar ر-ج-ل).",
+      "context": "Al-Qur'an Surah Al-Ma'idah ayat 6 (menggunakan dhamir كُمْ pada أَرْجُلَكُمْ)"
+    }
+  ],
+  "synonyms": [
+    "أَقْعَدَكَ (mendudukkanmu - sinonim koreksi أَجْلَسَكَ)",
+    "أَقْدَامُكَ (telapak/kaki-kakimu - sinonim koreksi أَرْجُلُكَ)"
+  ],
+  "antonyms": [
+    "أَقَامَكَ (membangkitkanmu/menegakkanmu - antonim koreksi أَجْلَسَكَ)",
+    "أَيْدِيكَ (tangan-tanganmu - pasangan/lawan fungsi koreksi أَرْجُلُكَ)"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "مَجْلِسٌ (ج مَجَالِسُ)",
+      "meaning": "Tempat duduk, majelis, dewan, pertemuan (dari akar ج-ل-س)",
+      "type": "Isim Makan"
+    },
+    {
+      "arabic": "جُلُوسٌ",
+      "meaning": "Duduk (dari akar ج-ل-س)",
+      "type": "Isim Mashdar Tsulatsi Mujarrad"
+    },
+    {
+      "arabic": "رَجُلٌ (ج رِجَالٌ)",
+      "meaning": "Laki-laki dewasa (dari akar ر-ج-ل)",
+      "type": "Isim Jamid / Shifah"
+    },
+    {
+      "arabic": "رَاجِلٌ",
+      "meaning": "Pejalan kaki (dari akar ر-ج-ل)",
+      "type": "Isim Fa'il"
+    }
+  ],
+  "notes": "Secara kaidah Shorof dan Nahwu, susunan huruf ا-ر-ج-ل-س-ك (6 huruf) tidak membentuk akar kata (jadzr) tsulatsi maupun ruba'i yang sah dalam bahasa Arab, serta tidak memenuhi pola penambahan huruf ziyadah (سَأَلْتُمُونِيهَا) atau tarkib idhafi/fi'li yang valid. Dalam kajian teks kitab maupun input digital, kasus seperti ini umum terjadi akibat salah ketik (tashif/typo): (1) kelebihan huruf ر dari bentuk أَجْلَسَكَ / أَجْلِسُكَ (fi'il muta'addi bil-hamzah dari جَلَسَ + dhamir muttashil كَ), atau (2) kelebihan huruf س dari bentuk أَرْجُلُكَ (jamak taksir dari رِجْلٌ + dhamir كَ). Silakan periksa kembali naskah asli atau harakat kata yang dimaksud."
+}
