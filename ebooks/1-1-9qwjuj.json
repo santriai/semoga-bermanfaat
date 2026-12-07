@@ -1,0 +1,44 @@
+{
+  "profile": {
+    "name": "Tafsir Al-Majmu' 'ala Syarh Al-Minhaj (Bab Thaharah)",
+    "originalTitle": "تَفْسِيرُ المَجْمُوعِ عَلى شَرْحِ المِنهاجِ (بَابُ الطَّهَارَةِ)",
+    "author": "Imam An-Nawawi (يحيى بن شرف النووي)",
+    "field": "Fiqih (Hanafiyah/Shafi'iyyah - Konteks Kitab Kuning Pesantren)",
+    "about": "Teks yang diberikan adalah bagian dari syarah (penjelasan) terhadap matan fiqih, kemungkinan besar dari kitab 'Al-Majmu' Syarh Al-Muhadzdzab' karya Imam An-Nawawi atau 'Al-Minhaj' yang disyarahi. Bagian ini membahas secara mendalam tentang hukum kesucian (thaharah), khususnya pengecualian (afw) terhadap najis-najis yang sedikit (al-aysir) dan banyak (al-katsir). Pembahasan mencakup definisi najis, kondisi di mana najis diabaikan (tidak sengaja, tidak bercampur, tidak melampaui batas), serta hukum hewan mati yang jatuh ke dalam air. Ini merupakan materi inti dalam studi kitab kuning untuk memahami detail fiqih ritual.",
+    "authorBorn": "Dilahirkan di Nawa, dekat Naisabur, Persia, pada tahun 631 H (1233 M).",
+    "authorDied": "Wafat di Damaskus, Suriah, pada tahun 676 H (1277 M).",
+    "authorCentury": "Abad ke-7 Hijriah / Abad ke-13 Masehi"
+  },
+  "chapters": [
+    {
+      "title": "Pengecualian Najis-Najis Secara Umum",
+      "titleArabic": "قَوْلُهُ وَلَا يُعْفَى عَنْ شَيْءٍ مِنَ النِّجَاسَاتِ",
+      "arabic": "قَوْلُهُ وَلَا يُعْفَى عَنْ شَيْءٍ مِنَ النِّجَاسَاتِ أَيْ مِنَ الأَعْيَانِ النَّجِسَةِ",
+      "translation": "Kata-kata (penulis/matannya) 'Dan tidak diabaikan (dimaafkan) sesuatu pun dari najis-najis' artinya dari zat-zat yang najis secara hakiki."
+    },
+    {
+      "title": "Definisi Najis Sedikit (Al-Aysir) dan Syarat Pengecualian",
+      "titleArabic": "قَوْلُهُ الأَيْسِيرُ",
+      "arabic": "قَوْلُهُ الأَيْسِيرُ الْخَ) أَيْ إِلَّا أَنْ كَانَ مِنْ مُغَلْظٍ فَلَا يُعْفَى عَنْهُ، وَخَرَجَ بِالْيَسِيرِ الْكَثِيرُ. فَإِنْ كَانَ مِنَ الشَّخْصِ نَفْسِهِ وَلَمْ يَكُنْ بِفِعْلِهِ وَلَمْ يَخْتَلِطْ بِأَجْنَبِيٍّ وَلَمْ يَجَاوِزْ مَحَلَّهُ عُفِيَ عَنْهُ، وَالْأَفْضَلُ. وَالضَّابِطُ فِي الْيَسِيرِ وَالْكَثِيرِ الْعُرْفُ.",
+      "translation": "Kata-kata 'yang sedikit (al-aysir)' artinya kecuali jika najis tersebut termasuk kategori najis berat (mughalladz), maka tidak diabaikan. Dengan menyebut 'sedikit', maka 'banyak' telah terkecuali. Jika najis itu berasal dari tubuh orang itu sendiri, dan bukan karena perbuatannya (sengaja), dan tidak bercampur dengan benda asing, dan tidak melampaui tempat asalnya, maka diabaikan. Yang lebih utama adalah membersihkan. Dan kaidah (pembatas) antara sedikit dan banyak adalah menurut kebiasaan (urf) masyarakat."
+    },
+    {
+      "title": "Contoh Najis: Darah, Nanah, dan Lainnya",
+      "titleArabic": "قَوْلُهُ مِنَ الدَّمِ وَالْقَيْحِ",
+      "arabic": "قَوْلُهُ مِنَ الدَّمِ وَالْقَيْحِ) وَمِثْلُهُمَا الصَّدِيدُ، وَمَا يَخْرُجُ مِنَ الْبَقَّاقِيقِ وَالدَّمَامِلِ وَالْجُرُوحِ، وَدَمِ الْبَرَاغِيثِ، وَنِيمِ الذُّبَابِ. وَقَوْلُهُ يُعْفَى عَنْهُمَا بَيَانٌ لِمَفَادِ الِاسْتِثْنَاءِ.",
+      "translation": "Kata-kata 'dari darah dan nanah' dan yang semisal dengan keduanya adalah nanah yang keluar dari bisul (bqaqaq), borok (damamil), luka, darah kutu, dan kotoran lalat. Kata-kata 'diabaikan keduanya' adalah penjelasan dari makna pengecualian (istitsna)."
+    },
+    {
+      "title": "Syarat Pengecualian pada Pakaian dan Tubuh",
+      "titleArabic": "قَوْلُهُ فِي ثَوْبٍ أَوْ بَدَنٍ",
+      "arabic": "قَوْلُهُ فِي ثَوْبٍ أَوْ بَدَنٍ) أَيْ مَا لَمْ يَكُنْ بِفِعْلِهِ، فَإِنْ لَطَّخَ نَفْسَهُ بِهِ لَمْ يُعْفَ عَنْهُ. وَمَحَلُّ الْعَفْوِ عَنْهُ فِي الثَّوْبِ أَنْ يَحْتَاجَ إِلَيْهَا وَلَوْ لِلتَّجَمُّلِ، وَكَانَ مَلْبُوسًا، بِخِلَافِ مَا لَوْ لَمْ يَحْتَاجْ إِلَيْهِ، وَمَا لَوْ فَرَشَهُ وَصَلَّى عَلَيْهِ، أَوْ جَمَلَهُ وَصَلَّى بِهِ، فَلَا يُعْفَى عَنْهُ.",
+      "translation": "Kata-kata 'di pakaian atau tubuh' artinya selama tidak karena perbuatannya sendiri. Jika ia menodai dirinya sendiri dengan najis tersebut, maka tidak diabaikan. Tempat pengecualian (afw) pada pakaian adalah jika ia membutuhkan pakaian itu, bahkan untuk berhias, dan pakaian itu sedang dipakai. Berbeda jika ia tidak membutuhkannya, atau jika ia membentangkannya dan shalat di atasnya, atau menjadikannya sebagai alas (jamel) dan shalat dengannya, maka tidak diabaikan."
+    },
+    {
+      "title": "Kesahihan Shalat dengan Najis Sedikit",
+      "titleArabic": "وَتَصِحُّ الصَّلَاةُ مَعَهُمَا",
+      "arabic": "قَوْلُهُ وَتَصِحُّ الصَّلَاةُ مَعَهُمَا) أَيْ مَعَ الدَّمِ وَالْقَيْحِ الْيَسِيرَيْنِ.",
+      "translation": "Kata-kata 'Dan shalat sah dengan keduanya' artinya shalat sah dengan adanya darah dan nanah yang sedikit."
+    }
+  ]
+}
