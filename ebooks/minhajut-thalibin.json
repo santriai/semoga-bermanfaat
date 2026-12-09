@@ -1,0 +1,83 @@
+{
+  "status": "incomplete_due_to_constraints",
+  "limitation": "Permintaan untuk menghasilkan seluruh teks matan asli kitab Minhajut Thalibin secara lengkap dengan harakat akurat dan terjemahan bahasa Indonesia dalam satu respons tidak dapat dipenuhi sepenuhnya karena dua keterbatasan utama: (1) Panjang teks asli kitab ini mencakup sekitar 70-an Kitab dan ratusan Bab/Fasl (ratusan halaman cetak), sehingga melampaui batas panjang keluaran dalam satu respons; (2) Untuk menjaga integritas teks turath agar tidak terjadi kekeliruan lafaz, perubahan redaksi, atau kesalahan harakat, seluruh matan kitab tidak dapat direkonstruksi secara verbatim dari memori tanpa rujukan teks sumber yang terverifikasi.",
+  "recommendation": "Silakan ajukan permintaan secara bertahap per satu bab atau fasl yang lebih ringkas, atau sertakan teks Arab matan yang ingin diberi harakat dan diterjemahkan.",
+  "profile": {
+    "name": "Minhajut Thalibin",
+    "originalTitle": "مِنْهَاجُ الطَّالِبِينَ وَعُمْدَةُ الْمُفْتِينَ",
+    "author": "Al-Imam Muhyiddin Abu Zakariya Yahya bin Syaraf an-Nawawi ad-Dimasyqi asy-Syafi'i",
+    "field": "Fiqih (Mazhab Syafi'i)",
+    "about": "Minhajut Thalibin wa 'Umdatul Muftin merupakan kitab induk fiqih mazhab Syafi'i yang disusun oleh Imam an-Nawawi sebagai ringkasan (mukhtashar) dari kitab al-Muharrar karya Imam ar-Rafi'i. Kitab ini dikenal karena ketelitian redaksinya, penggunaan istilah khusus untuk menunjukkan tingkat kekuatan pendapat (tarjih) dalam mazhab, serta sistematikanya yang padat. Ruang lingkup pembahasannya mencakup seluruh cabang fiqih klasik, mulai dari Ibadat (Thaharah, Shalat, Zakat, Puasa, Haji), Muamalat, Munakahat, Jinayat, hingga Qadha dan pembebasan budak. Karena kedudukannya yang sentral, kitab ini menjadi rujukan utama para ulama Syafi'iyyah muta'akhkhirin dan melahirkan banyak kitab syarah terkenal seperti Tuhfatul Muhtaj karya Ibnu Hajar al-Haitami, Nihayatul Muhtaj karya ar-Ramli, dan Mughnil Muhtaj karya al-Khatib asy-Syirbini. Di lingkungan pesantren dan akademisi turath, kitab ini dipelajari sebagai standar lanjutan untuk memahami pendapat muktamad dalam mazhab Syafi'i.",
+    "authorBorn": "631 H / 1233 M di Nawa, Suriah",
+    "authorDied": "676 H / 1277 M di Nawa, Suriah",
+    "authorCentury": "Abad ke-7 Hijriah / Abad ke-13 Masehi"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah (Pendahuluan Pengarang)",
+      "titleArabic": "الْمُقَدِّمَةُ",
+      "arabic": null,
+      "translation": "Teks matan lengkap tidak disertakan karena keterbatasan verifikasi verbatim dan panjang keluaran. Bagian ini memuat pujian kepada Allah, penjelasan latar belakang peringkasan kitab al-Muharrar, serta penjelasan metodologi istilah tarjih yang digunakan Imam an-Nawawi."
+    },
+    {
+      "title": "Kitab Thaharah (Bersuci)",
+      "titleArabic": "كِتَابُ الطَّهَارَةِ",
+      "arabic": null,
+      "translation": "Teks matan lengkap tidak disertakan karena keterbatasan panjang keluaran dan demi menjaga akurasi teks asli. Mencakup pembahasan air, najis, wudhu, mengusap khuf, mandi wajib, tayamum, dan haid."
+    },
+    {
+      "title": "Kitab Shalat",
+      "titleArabic": "كِتَابُ الصَّلَاةِ",
+      "arabic": null,
+      "translation": "Teks matan lengkap tidak disertakan karena keterbatasan panjang keluaran dan demi menjaga akurasi teks asli. Mencakup waktu shalat, syarat, rukun, sunnah, pembatal shalat, sujud sahwi/tilawah/syukur, shalat berjamaah, shalat musafir, shalat Jumat, hari raya, gerhana, dan istisqa."
+    },
+    {
+      "title": "Kitab Jenazah",
+      "titleArabic": "كِتَابُ الْجَنَائِزِ",
+      "arabic": null,
+      "translation": "Teks matan lengkap tidak disertakan karena keterbatasan panjang keluaran dan demi menjaga akurasi teks asli. Mencakup pengurusan jenazah mulai dari memandikan, mengafani, menyalati, hingga memakamkan."
+    },
+    {
+      "title": "Kitab Zakat",
+      "titleArabic": "كِتَابُ الزَّكَاةِ",
+      "arabic": null,
+      "translation": "Teks matan lengkap tidak disertakan karena keterbatasan panjang keluaran dan demi menjaga akurasi teks asli. Mencakup zakat hewan ternak, tanaman, emas dan perak, harta perniagaan, rikaz, zakat fitrah, serta mustahik zakat."
+    },
+    {
+      "title": "Kitab Puasa",
+      "titleArabic": "كِتَابُ الصِّيَامِ",
+      "arabic": null,
+      "translation": "Teks matan lengkap tidak disertakan karena keterbatasan panjang keluaran dan demi menjaga akurasi teks asli. Mencakup penetapan awal Ramadhan, syarat, rukun, pembatal puasa, qadha, fidyah, serta puasa sunnah dan yang diharamkan."
+    },
+    {
+      "title": "Kitab I'tikaf",
+      "titleArabic": "كِتَابُ الِاعْتِكَافِ",
+      "arabic": null,
+      "translation": "Teks matan lengkap tidak disertakan karena keterbatasan panjang keluaran dan demi menjaga akurasi teks asli. Mencakup hukum, rukun, syarat, serta hal-hal yang membatalkan i'tikaf."
+    },
+    {
+      "title": "Kitab Haji",
+      "titleArabic": "كِتَابُ الْحَجِّ",
+      "arabic": null,
+      "translation": "Teks matan lengkap tidak disertakan karena keterbatasan panjang keluaran dan demi menjaga akurasi teks asli. Mencakup syarat wajib haji dan umrah, ihram, miqat, rukun dan wajib haji, larangan ihram, dam, serta tahallul."
+    },
+    {
+      "title": "Rubu' Muamalat (Jual Beli hingga Wasiat dan Ghanimah)",
+      "titleArabic": "رُبْعُ الْمُعَامَلَاتِ",
+      "arabic": null,
+      "translation": "Bagian ini terdiri atas puluhan kitab tersendiri dalam Minhajut Thalibin (antara lain Kitab al-Bay', Riba, Salam, Rahn, Taflis, Shulh, Hawalah, Dhaman, Syirkah, Wakalah, Iqrar, 'Ariyah, Ghashb, Syuf'ah, Qiradh, Musaqah, Ijarah, Ihya' al-Mawat, Waqf, Hibah, Luqathah, Laqith, Ji'alah, Fara'idh, Washaya, Wadi'ah, serta Qism al-Fay' wal-Ghanimah wal-Shadaqat). Seluruh matan tidak dapat dimuat dalam satu respons."
+    },
+    {
+      "title": "Rubu' Munakahat (Nikah hingga Nafkah)",
+      "titleArabic": "رُبْعُ الْمُنَاكَحَاتِ",
+      "arabic": null,
+      "translation": "Bagian ini mencakup sejumlah kitab seperti an-Nikah, ash-Shadaq, al-Walimah, al-Qasm wan-Nusyuz, al-Khul', ath-Thalaq, ar-Raj'ah, al-Ila', azh-Zhihar, al-Kaffarah, al-Li'an, al-'Idad, ar-Radha', dan an-Nafaqat. Seluruh matan tidak dapat dimuat dalam satu respons."
+    },
+    {
+      "title": "Rubu' Jinayat, Hudud, Jihad, Qadha, dan Pembebasan Budak",
+      "titleArabic": "رُبْعُ الْجِنَايَاتِ وَالْقَضَاءِ وَالْعِتْقِ",
+      "arabic": null,
+      "translation": "Bagian penutup ini mencakup sejumlah kitab seperti al-Jirah/al-Jinayat, ad-Diyat, ad-Da'wa wal-Qasamah, al-Bughah, ar-Riddah, al-Hudud, as-Siyar, ash-Shayd wadz-Dzaba'ih, al-Udhiyah, al-Ath'imah, al-Ayman, an-Nudzur, al-Qadha', asy-Syahadat, dan diakhiri dengan Kitab al-'Itq beserta pembahasannya. Seluruh matan tidak dapat dimuat dalam satu respons."
+    }
+  ]
+}
