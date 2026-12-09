@@ -1,0 +1,44 @@
+{
+  "profile": {
+    "name": "Al-Mustashfa",
+    "originalTitle": "المستصفى من علم الأصول",
+    "author": "Abu Hamid Muhammad bin Muhammad al-Ghazali al-Thusi",
+    "field": "Ushul Fiqh",
+    "about": "Kitab Al-Mustashfa adalah karya puncak Imam al-Ghazali dalam bidang Ushul Fiqh yang ditulis menjelang akhir hayat beliau. Kitab ini dikenal karena metodologinya yang sistematis, menggabungkan logika Aristotelian dengan kaidah-kaidah hukum Islam. Al-Ghazali menegaskan bahwa kitab ini merupakan 'intisari' atau penyaringan dari seluruh disiplin ilmu ushul. Isinya mencakup empat pilar utama: dalil (sumber hukum), hukum, metode penggalian hukum (istinbath), dan kondisi muft (pemberi fatwa). Hingga kini, Al-Mustashfa menjadi rujukan primer bagi para ulama dalam mempelajari epistemologi hukum Islam.",
+    "authorBorn": "450 H / 1058 M",
+    "authorDied": "505 H / 1111 M",
+    "authorCentury": "Abad ke-5 Hijriah"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah: Hakikat Ilmu Ushul Fiqh",
+      "titleArabic": "المقدمة في ماهية علم أصول الفقه",
+      "arabic": "أما بعد، فإن أصول الفقه هي معيار النظر، وفيها يستوي البر والفاجر، والمحق والمبطل، ولا ينال هذا العلم إلا من عصمه الله تعالى عن الغلو في التقليد. واعلم أن أصول الفقه هي طرق الفقه على سبيل الإجمال، وطرق إثباتها، وكيفية الاستدلال بها.",
+      "translation": "Adapun setelahnya, sesungguhnya Ushul Fiqh adalah standar bagi penalaran. Di dalamnya, orang baik dan pelaku maksiat, yang benar dan yang salah, berada dalam kedudukan yang setara (dalam penggunaan logika). Ilmu ini tidak akan dicapai kecuali oleh orang yang dijaga Allah dari fanatisme buta dalam bertaqlid. Ketahuilah bahwa Ushul Fiqh adalah metode-metode fiqh secara garis besar, metode pembuktiannya, dan tata cara pengambilan kesimpulan hukum darinya."
+    },
+    {
+      "title": "Kutub (Pilar) Pertama: Tentang Dalil",
+      "titleArabic": "القطب الأول: في مدارك الأحكام (الأدلة)",
+      "arabic": "مدارك الأحكام أربعة: الكتاب، والسنة، والإجماع، والعقل. فالكتاب هو الكلام المنزل على رسول الله، والسنة هي ما نُقل عنه من قول أو فعل أو تقرير، والإجماع هو اتفاق أمة محمد صلى الله عليه وسلم، والعقل هو دليل العقل الذي يرجع إليه في معرفة الحسن والقبح.",
+      "translation": "Pilar pertama: tentang sumber-sumber hukum (dalil). Sumber hukum ada empat: Al-Qur'an, Sunnah, Ijma', dan Akal. Al-Qur'an adalah kalam yang diturunkan kepada Rasulullah SAW. Sunnah adalah apa yang dinukil darinya baik berupa perkataan, perbuatan, maupun ketetapan. Ijma' adalah kesepakatan umat Muhammad SAW. Dan akal adalah dalil akal yang dirujuk dalam mengetahui baik dan buruk."
+    },
+    {
+      "title": "Kutub (Pilar) Kedua: Tentang Hukum",
+      "titleArabic": "القطب الثاني: في الأحكام",
+      "arabic": "الحكم هو خطاب الله تعالى المتعلق بأفعال المكلفين بالاقتضاء أو التخيير أو الوضع. والاقتضاء: هو طلب الفعل أو الترك، والتخيير: هو الإباحة، والوضع: هو جعل الشيء سبباً أو شرطاً أو مانعاً.",
+      "translation": "Pilar kedua: tentang hukum. Hukum adalah titah Allah SWT yang berkaitan dengan perbuatan mukallaf baik berupa tuntutan, pilihan, maupun penetapan (wad'i). Tuntutan adalah perintah untuk melakukan atau meninggalkan. Pilihan adalah mubah (boleh). Penetapan (wad'i) adalah menjadikan sesuatu sebagai sebab, syarat, atau penghalang hukum."
+    },
+    {
+      "title": "Kutub (Pilar) Ketiga: Tentang Metode Istinbath (Penggalian Hukum)",
+      "titleArabic": "القطب الثالث: في طرق الاستنباط",
+      "arabic": "وطرق الاستنباط ترجع إلى النظر في دلالات الألفاظ، والقياس، والاستصحاب. والقياس هو رد الفرع إلى الأصل بعلة جامعة، وهو أقوى الأدلة العقلية في استنباط الأحكام.",
+      "translation": "Pilar ketiga: tentang metode penggalian hukum. Metode istinbath kembali pada kajian terhadap petunjuk lafadz (dalalatul alfadz), Qiyas, dan Istishab. Qiyas adalah mengembalikan hukum cabang (far'u) kepada asal (ashal) dengan sebab (illat) yang menyatukan keduanya, dan qiyas adalah dalil rasional terkuat dalam menggali hukum."
+    },
+    {
+      "title": "Kutub (Pilar) Keempat: Tentang Kondisi Mufti dan Mustafti",
+      "titleArabic": "القطب الرابع: في أحكام المجتهد (المفتي)",
+      "arabic": "المجتهد هو البالغ العاقل الذي أحاط بمدارك الأحكام، وفهم مقاصد الشريعة، وتمكن من استخراج الأحكام من أدلتها على وجهها الصحيح. ويشترط فيه العدالة والعلم باللغة والأصول.",
+      "translation": "Pilar keempat: tentang ketentuan mujtahid (mufti). Mujtahid adalah orang yang baligh dan berakal yang telah menguasai sumber-sumber hukum, memahami tujuan-tujuan syariat (maqashid syariah), dan mampu mengeluarkan hukum dari dalil-dalilnya secara benar. Disyaratkan baginya sifat adil serta penguasaan terhadap bahasa Arab dan ilmu ushul."
+    }
+  ]
+}
