@@ -1,0 +1,16 @@
+{
+  "status": "cannot_fulfill_verbatim_full_text",
+  "limitations": "Permintaan untuk menghasilkan seluruh teks matan Arab asli kitab Fathul Mu'in secara lengkap dengan harakat yang akurat beserta terjemahan penuh tanpa ringkasan tidak dapat dipenuhi karena dua kendala utama: (1) Fathul Mu'in merupakan kitab syarah fiqih berukuran ratusan halaman dengan puluhan bab dan ratusan sub-pembahasan rinci yang jauh melampaui kapasitas panjang output dalam satu respons; (2) Tanpa akses ke naskah atau teks digital terverifikasi saat ini, mereproduksi keseluruhan teks Arab asli secara kata demi kata (verbatim) beserta harakat/syakal lengkap dari ingatan tidak dapat dijamin keakuratannya dan berisiko menimbulkan kesalahan redaksi. Bagian 'chapters' sengaja dikosongkan agar tidak menyalahi standar akurasi teks asli dan larangan meringkas.",
+  "profile": {
+    "name": "Fathul Mu'in",
+    "originalTitle": "فَتْحُ الْمُعِيْنِ بِشَرْحِ قُرَّةِ الْعَيْنِ بِمُهِمَّاتِ الدِّيْنِ",
+    "author": "Syekh Zainuddin Ahmad bin Abdul Aziz bin Zainuddin al-Ma'bari al-Malibari al-Fannani al-Syafi'i",
+    "field": "Fiqih (Mazhab Syafi'i)",
+    "about": "Fathul Mu'in adalah kitab fiqih klasik dalam Mazhab Syafi'i yang sangat berpengaruh dan menjadi rujukan utama di lingkungan pesantren di Nusantara serta berbagai kawasan dunia Islam. Kitab ini merupakan syarah (penjelasan) yang ditulis langsung oleh Syekh Zainuddin al-Malibari atas karya ringkas beliau sendiri yang berjudul Qurrat al-'Ayn bi Muhimmat al-Din. Pembahasannya mencakup persoalan penting dalam bidang ibadah, muamalah, munakahat, jinayat, hingga peradilan berdasarkan pendapat muktamad Mazhab Syafi'i, dengan banyak merujuk kepada karya gurunya seperti Imam Ibnu Hajar al-Haitami. Karena redaksinya yang padat, kitab ini kemudian diberi hasyiyah yang sangat terkenal berjudul I'anat al-Thalibin oleh Sayyid Abu Bakar Syatha. Secara sistematika, kitab ini memiliki kekhasan karena tidak dibuka dengan Bab Thaharah secara tersendiri, melainkan langsung dimulai dengan Bab Shalat yang di dalamnya memuat pembahasan bersuci sebagai syarat sahnya shalat.",
+    "authorBorn": "Lahir di wilayah Malabar (Kerala, India) pada awal abad ke-10 H / ke-16 M (tahun kelahiran pasti tidak tercatat secara seragam dalam literatur biografi klasik).",
+    "authorDied": "Sekitar tahun 987 H / 1579 M (di Ponnani, Malabar, India).",
+    "authorCentury": "Abad ke-10 Hijriah / Abad ke-16 Masehi"
+  },
+  "chapters": [],
+  "suggestedNextStep": "Apabila Anda ingin menerjemahkan, memberi syakal, atau menganalisis bagian tertentu dari Fathul Mu'in secara akurat, Anda dapat menyertakan teks Arab dari bab atau fasal tertentu yang ingin dibahas, atau meminta ringkasan sistematika serta pokok-pokok bahasan dari bab tertentu."
+}
