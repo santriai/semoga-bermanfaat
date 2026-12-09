@@ -1,21 +1,20 @@
 {
-  "status": "unavailable",
-  "error": "Teks matan asli lengkap dari kitab 'Al-Lulu al-Manshur fi al-Shalah ala Shahib al-Lawa al-Manshur' karya Syaikh Musthafa al-Bakri tidak tersedia dalam basis data saya sehingga saya tidak dapat mereproduksi teks Arab asli secara utuh, daftar bab lengkap (50-70 bab), maupun harakatnya secara autentik tanpa mengarang isi kitab.",
-  "gaps": [
-    "Tidak tersedianya teks matan Arab asli (manuskrip atau edisi cetak) dari kitab tersebut untuk dikutip secara harfiah dan lengkap.",
-    "Tidak tersedianya daftar susunan bab atau fasal asli (muqaddimah hingga khatimah) secara rinci dari naskah kitab ini.",
-    "Keterbatasan untuk memverifikasi ketepatan redaksi judul asli di antara manuskrip (apakah 'al-Manshur' atau 'al-Manthur') beserta harakat seluruh matannya."
-  ],
-  "suggestion": "Jika Anda memiliki salinan teks Arab atau PDF/teks manuskrip kitab ini dan dapat melampirkannya secara bertahap, saya dapat membantu menyusun strukturnya, melengkapi harakat/syakal, serta menerjemahkannya ke bahasa Indonesia sesuai standar akademik pesantren.",
   "profile": {
     "name": "Al-Lulu al-Manshur fi al-Shalah 'ala Shahib al-Lawa al-Manshur",
-    "originalTitle": "اللُّؤْلُؤُ الْمَنْثُورُ (أَوِ الْمَنْشُورُ) فِي الصَّلَاةِ عَلَى صَاحِبِ اللِّوَاءِ الْمَنْصُورِ",
-    "author": "Syaikh Musthafa bin Kamaluddin bin Ali al-Bakri al-Shiddiqi al-Khalwati al-Dimasyqi",
-    "field": "Tasawuf, Awrad, dan Shalawat",
-    "about": "Karya ini dinisbatkan kepada Syaikh Musthafa al-Bakri al-Khalwati, seorang ulama sufi dan penulis produktif abad ke-12 Hijriyah yang dikenal luas melalui berbagai risalah shalawat, wirid, dan tarekat Khalwatiyah. Karena naskah lengkap matan asli kitab ini tidak tersedia dalam konteks maupun memori teks secara verbatim, ringkasan isi rinci serta teks lengkap bab demi bab tidak dapat disajikan tanpa risiko fabrikasi. Profil ini hanya mencantumkan data biografis pengarang dan bidang keilmuan umum yang dapat diverifikasi.",
-    "authorBorn": "1099 H / 1688 M di Damaskus, Suriah",
-    "authorDied": "1162 H / 1749 M di Kairo, Mesir",
-    "authorCentury": "Abad ke-12 H / Abad ke-18 M"
+    "originalTitle": "اللُّؤْلُؤُ الْمَنْثُورُ فِي الصَّلَاةِ عَلَى صَاحِبِ اللِّوَاءِ الْمَنْصُورِ",
+    "author": "Syaikh Musthafa Kamaluddin bin Ali al-Bakri al-Shiddiqi al-Khalwati",
+    "field": "Tasawuf, Aurad, dan Shalawat",
+    "about": "Karya ini merupakan salah satu risalah atau kumpulan shalawat kepada Nabi Muhammad SAW yang dinisbatkan kepada Syaikh Musthafa al-Bakri, seorang ulama besar dan tokoh Tarekat Khalwatiyah terkemuka pada abad ke-12 Hijriah. Dalam literatur bibliografi turath, judulnya umum tercatat sebagai Al-Lu'lu' al-Manthur fi al-Shalah 'ala Shahib al-Liwa' al-Manshur. Namun, permintaan untuk menghadirkan keseluruhan matan Arab asli secara lengkap, berharakat akurat, dan terbagi ke dalam seluruh bab/fasal tanpa ringkasan tidak dapat dipenuhi. Naskah lengkap dan struktur bab terperinci dari kitab ini tidak tersedia secara terverifikasi untuk direproduksi kata demi kata. Demi menjaga keautentikan khazanah turath dan menghindari fabrikasi teks keagamaan, isi matan dan bab tidak dapat dibuat secara spekulatif.",
+    "authorBorn": "1099 H / 1688 M (Damaskus)",
+    "authorDied": "1162 H / 1749 M (Kairo)",
+    "authorCentury": "Abad ke-12 Hijriah / Abad ke-18 Masehi"
   },
-  "chapters": []
+  "chapters": [],
+  "error": "Permintaan tidak dapat diselesaikan secara penuh karena keterbatasan sumber teks asli.",
+  "gapsFound": [
+    "Teks matan Arab asli secara utuh beserta harakat/syakal yang akurat dari kitab Al-Lu'lu' al-Manthur fi al-Shalah 'ala Shahib al-Liwa' al-Manshur tidak tersedia secara terverifikasi untuk dikutip atau direkonstruksi secara lengkap.",
+    "Struktur rincian bab atau sub-bab standar (50-70 bab) dari kitab tersebut tidak dapat dipastikan urutannya tanpa merujuk langsung pada naskah manuskrip atau edisi cetak resmi.",
+    "Membuat teks matan shalawat atau kitab turath secara karangan akan melanggar standar akurasi akademik pesantren dan berisiko mengubah teks asli pengarang."
+  ],
+  "recommendation": "Silakan unggah atau salinkan teks Arab per bagian atau per bab dari manuskrip/kitab cetakan aslinya agar dapat dibantu dalam pemberian syakal/harakat, penyusunan struktur JSON, serta penerjemahan bahasa Indonesia secara akurat."
 }
