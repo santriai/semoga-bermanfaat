@@ -1,0 +1,50 @@
+{
+  "profile": {
+    "name": "Asy-Syafiyah fi Ilmayit Tashrif wal Khath",
+    "originalTitle": "الشَّافِيَةُ فِي عِلْمَيِ التَّصْرِيفِ وَالْخَطِّ",
+    "author": "Jamaluddin Abu 'Amr 'Utsman bin 'Umar bin Abi Bakr al-Kurdi al-Maliki, dikenal sebagai Ibnu al-Hajib",
+    "field": "Ilmu Sharaf (Morfologi Bahasa Arab) dan Khat (Ortografi)",
+    "about": "Kitab Asy-Syafiyah merupakan salah satu karya paling monumental dan mendalam dalam disiplin ilmu Sharaf (morfologi Arab). Ditulis oleh Ibnu al-Hajib, kitab ini menjadi rujukan utama bagi para penuntut ilmu di dunia pesantren dan universitas Islam dalam memahami perubahan bentuk kata (tasrif). Kitab ini sangat komprehensif, mencakup pembahasan dari kaidah dasar pembentukan kata hingga analisis mendalam mengenai 'ilal (perubahan huruf 'illat). Gaya bahasanya yang ringkas namun padat menjadikannya standar baku bagi para pelajar tingkat lanjut atau Mutawassith. Selain membahas tasrif, kitab ini juga memuat bagian penting mengenai kaidah penulisan (khat) dalam bahasa Arab.",
+    "authorBorn": "570 H / 1174 M di Isna, Mesir",
+    "authorDied": "646 H / 1249 M di Damaskus",
+    "authorCentury": "Abad ke-7 Hijriah"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah",
+      "titleArabic": "مُقَدِّمَةٌ",
+      "arabic": "بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ. الْحَمْدُ للهِ حَمْدًا كَثِيرًا، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِهِ مُحَمَّدٍ وَآلِهِ. هَذِهِ أُصُولُ التَّصْرِيفِ.",
+      "translation": "Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah dengan pujian yang banyak, serta selawat dan salam bagi Rasul-Nya, Muhammad, beserta keluarganya. Inilah kaidah-kaidah dasar ilmu Tashrif."
+    },
+    {
+      "title": "Pembagian Kalimat dan Dasar-dasar Kata",
+      "titleArabic": "فَصْلٌ فِي أَقْسَامِ الْكَلِمَةِ وَأُصُولِ الْبِنَاءِ",
+      "arabic": "الْكَلِمَةُ إِمَّا فِعْلٌ أَوْ اسْمٌ أَوْ حَرْفٌ. وَأُصُولُ الْأَبْنِيَةِ إِمَّا ثُلَاثِيَّةٌ أَوْ رُبَاعِيَّةٌ أَوْ خُمَاسِيَّةٌ. وَلَا يَكُونُ أَقَلُّ مِنْ ثَلَاثَةٍ إِلَّا فِي الْحُرُوفِ.",
+      "translation": "Kalimat (kata) terbagi menjadi fi'il (kata kerja), isim (kata benda), atau harf (huruf). Asal bentuk kata (binya') terdiri dari tiga huruf (tsulatsi), empat huruf (ruba'i), atau lima huruf (khumasi). Tidak ada kata yang kurang dari tiga huruf kecuali pada kategori huruf (harf)."
+    },
+    {
+      "title": "Fi'il Tsulatsi Mujarrad",
+      "titleArabic": "فَصْلٌ فِي الْفِعْلِ الثُّلَاثِيِّ الْمُجَرَّدِ",
+      "arabic": "الثُّلَاثِيُّ الْمُجَرَّدُ لَهُ ثَلَاثَةُ أَبْوَابٍ بِاعْتِبَارِ عَيْنِ الْفِعْلِ فِي الْمَاضِي وَالْمُضَارِعِ. فَعَلَ يَفْعَلُ، فَعَلَ يَفْعِلُ، فَعَلَ يَفْعُلُ.",
+      "translation": "Fi'il tsulatsi mujarrad memiliki tiga bab berdasarkan keadaan 'ain fi'il (huruf kedua) dalam bentuk lampau (madhi) dan sekarang (mudhari'): Fa'ala-Yaf'alu, Fa'ala-Yaf'ilu, dan Fa'ala-Yaf'ulu."
+    },
+    {
+      "title": "Ziyadah (Penambahan Huruf) pada Fi'il",
+      "titleArabic": "فَصْلٌ فِي زِيَادَةِ الْفِعْلِ",
+      "arabic": "يُزَادُ عَلَى الثُّلَاثِيِّ حَرْفٌ أَوْ حَرْفَانِ أَوْ ثَلَاثَةٌ. فَالْأَوَّلُ مِثْلُ أَفْعَلَ وَفَعَّلَ وَفَاعَلَ.",
+      "translation": "Pada fi'il tsulatsi dapat ditambahkan satu, dua, atau tiga huruf. Penambahan satu huruf contohnya adalah bentuk Af'ala, Fa'ala, dan Fa'ala."
+    },
+    {
+      "title": "Tentang I'lal (Perubahan Huruf 'Illat)",
+      "titleArabic": "فَصْلٌ فِي الْإِعْلَالِ",
+      "arabic": "الْإِعْلَالُ تَغْيِيرُ حَرْفِ الْعِلَّةِ بِالْقَلْبِ أَوْ النَّقْلِ أَوْ الْحَذْفِ.",
+      "translation": "I'lal adalah perubahan huruf 'illat (huruf penyakit: alif, wawu, ya') baik dengan cara ditukar (qalbu), dipindah (naqlu), atau dibuang (hadzfu)."
+    },
+    {
+      "title": "Khat (Penulisan)",
+      "titleArabic": "فَصْلٌ فِي الْخَطِّ",
+      "arabic": "الْخَطُّ تَصْوِيرُ اللَّفْظِ بِحُرُوفٍ هِجَائِيَّةٍ. وَيَجِبُ مُرَاعَاةُ الْأَصْلِ فِي الرَّسْمِ.",
+      "translation": "Khat adalah penggambaran lafaz dengan huruf-huruf hijaiyah. Wajib memperhatikan kaidah asal (ushul) dalam penulisan."
+    }
+  ]
+}
