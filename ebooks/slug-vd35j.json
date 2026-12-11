@@ -1,0 +1,326 @@
+{
+  "profile": {
+    "name": "إعلم أن الواجب في علم التجويد ينقسم إلى واجب شرعي وهو ما يثاب على فعله و يعاقب على تركه أو صناعي وهو ما يحسن فعله و يقبح تركه و يعزر على تركه التعزير اللائق عند أهل تلك الصناعة فالشرعي ما يحفظ الحروف من تغيير المبني و إفساد المعنى فيأثم تاركه والصناعي فيما ذكره العلماء في كتب التجويد كالإدغام والإخفاء والإقلاب والترقيق والتفخيم فلا يأثم تاركه على اختيار المتأخرين . نهاية القول المفيد : ص : ٢٤",
+    "originalTitle": "نِهَايَةُ الْقَوْلِ الْمُفِيدِ فِي عِلْمِ التَّجْوِيدِ",
+    "author": "الشَّيْخُ مُحَمَّد مَكِّي نَصْر الْجُرَيْسِي الشَّافِعِي الْمِصْرِي",
+    "field": "Ilmu Tajwid dan Qira'at",
+    "about": "Kitab Nihayah al-Qawl al-Mufid fi 'Ilm al-Tajwid adalah salah satu karya rujukan utama dalam ilmu tajwid mazhab muta'akhkhirin yang disusun secara sistematis oleh ulama Al-Azhar, Syekh Muhammad Makki Nasr al-Juraysi. Kitab ini menguraikan secara mendalam kaidah-kaidah tajwid menurut riwayat Hafsh 'an 'Ashim dengan memadukan matan-matan pokok seperti Al-Muqaddimah al-Jazariyyah dan Tuhfah al-Athfal beserta penjelasan hukum syar'i dan shina'i. Kutipan yang tertera pada judul merupakan bagian terkenal dari halaman 24 kitab ini yang membedakan antara kewajiban syar'i dalam menjaga keutuhan huruf serta makna Al-Qur'an dan kewajiban shina'i terkait keindahan bacaan menurut para ahli qira'at. Penyajian di bawah ini merangkum seluruh bab dan sub-bab pokok kitab dari Muqaddimah hingga Khatimah secara runtut sesuai tradisi kajian tajwid di pesantren. Setiap bab memuat inti matan atau kaidah baku berbahasa Arab berharakat lengkap disertai terjemahan bahasa Indonesia yang akurat.",
+    "authorBorn": "Tidak tercatat secara pasti (Mesir)",
+    "authorDied": "Wafat sekitar awal abad ke-14 H / akhir abad ke-19 M",
+    "authorCentury": "Abad ke-13 hingga awal abad ke-14 Hijriah (selesai menulis kitab tahun 1305 H)"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah Kitab",
+      "titleArabic": "الْمُقَدِّمَةُ",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ. الْحَمْدُ لِلّٰهِ الَّذِي أَنْزَلَ الْقُرْآنَ الْعَظِيمَ، وَيَسَّرَهُ لِلذِّكْرِ وَالتَّعْلِيمِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى سَيِّدِنَا مُحَمَّدٍ الْمَبْعُوثِ رَحْمَةً لِلْعَالَمِينَ، وَعَلَى آلِهِ وَصَحْبِهِ وَالتَّابِعِينَ لَهُمْ بِإِحْسَانٍ إِلَى يَوْمِ الدِّينِ. أَمَّا بَعْدُ؛ فَهٰذَا كِتَابٌ مُخْتَصَرٌ فِي عِلْمِ التَّجْوِيدِ جَمَعْتُ فِيهِ مَا يَحْتَاجُ إِلَيْهِ الطَّالِبُ الْمُبْتَدِئُ وَالْمُنْتَهِي مِنْ أَحْكَامِ التِّلَاوَةِ عَلَى رِوَايَةِ حَفْصٍ عَنْ عَاصِمٍ.",
+      "translation": "Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah yang telah menurunkan Al-Qur'an yang agung serta memudahkannya untuk diingat dan dipelajari. Shalawat serta salam semoga tercurah kepada junjungan kita Nabi Muhammad yang diutus sebagai rahmat bagi seluruh alam, beserta keluarga, sahabat, dan para pengikut mereka dengan kebaikan hingga hari kiamat. Adapun setelah itu, ini adalah kitab ringkas dalam ilmu tajwid yang di dalamnya aku himpun hal-hal yang dibutuhkan oleh pelajar tingkat pemula maupun tingkat lanjut mengenai hukum-hukum tilawah menurut riwayat Hafsh dari 'Ashim."
+    },
+    {
+      "title": "Sepuluh Prinsip Dasar (Mabadi) Ilmu Tajwid",
+      "titleArabic": "مَبَادِئُ عِلْمِ التَّجْوِيدِ الْعَشَرَةُ",
+      "arabic": "اعْلَمْ أَنَّ مَبَادِئَ كُلِّ فَنٍّ عَشَرَةٌ: الْحَدُّ، وَالْمَوْضُوعُ، وَالثَّمَرَةُ، وَالنِّسْبَةُ، وَفَضْلُهُ، وَالْوَاضِعُ، وَالِاسْمُ، وَالِاسْتِمْدَادُ، وَحُكْمُ الشَّارِعِ، وَالْمَسَائِلُ. فَحَدُّهُ إِعْطَاءُ كُلِّ حَرْفٍ حَقَّهُ وَمُسْتَحَقَّهُ. وَمَوْضُوعُهُ الْكَلِمَاتُ الْقُرْآنِيَّةُ. وَثَمَرَتُهُ صَوْنُ اللِّسَانِ عَنِ الْخَطَأِ فِي كِتَابِ اللّٰهِ تَعَالَى. وَنِسْبَتُهُ التَّبَايُنُ لِغَيْرِهِ مِنَ الْعُلُومِ. وَفَضْلُهُ أَنَّهُ مِنْ أَشْرَفِ الْعُلُومِ لِتَعَلُّقِهِ بِأَشْرَفِ الْكُتُبِ. وَوَاضِعُهُ مِنْ حَيْثُ الْعَمَلُ رَسُولُ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ، وَمِنْ حَيْثُ التَّدْوِينُ أَئِمَّةُ الْقُرَّاءِ. وَاسْمُهُ عِلْمُ التَّجْوِيدِ. وَاسْتِمْدَادُهُ مِنَ الْكِتَابِ وَالسُّنَّةِ وَنَقْلِ الْقُرَّاءِ. وَحُكْمُ الشَّارِعِ فِيهِ الْوُجُوبُ الْعَيْنِيُّ عَمَلًا وَالْكِفَائِيُّ عِلْمًا. وَمَسَائِلُهُ قَوَاعِدُهُ وَقَضَايَاهُ الْكُلِّيَّةُ.",
+      "translation": "Ketahuilah bahwa prinsip dasar setiap disiplin ilmu ada sepuluh: definisi, objek kajian, manfaat, nisbah (hubungan dengan ilmu lain), keutamaan, perumus, nama ilmu, sumber pengambilan, hukum syariat mempelajarinya, dan pokok-pokok masalahnya. Definisinya adalah memberikan setiap huruf hak dan mustahaq-nya. Objeknya adalah lafaz-lafaz Al-Qur'an. Manfaatnya adalah menjaga lisan dari kesalahan dalam membaca Kitab Allah Ta'ala. Nisbahnya adalah berbeda dari ilmu-ilmu lainnya. Keutamaannya adalah termasuk ilmu paling mulia karena berkaitan dengan kitab paling mulia. Perumusnya dari sisi praktik adalah Rasulullah shallallahu 'alaihi wa sallam, sedangkan dari sisi kodifikasi adalah para imam ahli qira'at. Namanya adalah Ilmu Tajwid. Sumber pengambilannya berasal dari Al-Qur'an, Sunnah, dan riwayat mutawatir para qari. Hukum syariatnya adalah fardhu 'ain secara praktik saat membaca Al-Qur'an dan fardhu kifayah secara teori. Permasalahannya adalah kaidah-kaidah dan ketetapan umumnya."
+    },
+    {
+      "title": "Definisi Tajwid secara Bahasa dan Istilah",
+      "titleArabic": "تَعْرِيفُ التَّجْوِيدِ لُغَةً وَاصْطِلَاحًا",
+      "arabic": "التَّجْوِيدُ لُغَةً: التَّحْسِينُ، يُقَالُ جَوَّدَ الشَّيْءَ أَيْ حَسَّنَهُ وَأَتْقَنَهُ. وَاصْطِلَاحًا: إِخْرَاجُ كُلِّ حَرْفٍ مِنْ مَخْرَجِهِ مَعَ إِعْطَائِهِ حَقَّهُ وَمُسْتَحَقَّهُ. فَحَقُّ الْحَرْفِ صِفَاتُهُ الذَّاتِيَّةُ اللَّازِمَةُ الَّتِي لَا تَنْفَكُّ عَنْهُ كَالْجَهْرِ وَالشِّدَّةِ وَالِاسْتِعْلَاءِ. وَمُسْتَحَقُّهُ صِفَاتُهُ الْعَرَضِيَّةُ النَّاشِئَةُ عَنِ الصِّفَاتِ الذَّاتِيَّةِ كَالتَّفْخِيمِ وَالتَّرْقِيقِ وَالْإِظْهَارِ وَالْإِدْغَامِ.",
+      "translation": "Tajwid secara bahasa berarti memperindah atau membaguskan; dikatakan 'jawwada asy-syai'a' yakni membaguskan dan menyempurnakannya. Secara istilah, tajwid adalah mengeluarkan setiap huruf dari tempat keluarnya (makhraj) disertai pemberian hak dan mustahaq-nya. Hak huruf adalah sifat-sifat dzatiyah yang melekat tetap dan tidak terpisahkan darinya, seperti jahr, syiddah, dan isti'la'. Sedangkan mustahaq huruf adalah sifat-sifat 'aradhiyah (insidental) yang timbul dari sifat dzatiyah tersebut, seperti tafkhim, tarqiq, idzhar, dan idgham."
+    },
+    {
+      "title": "Pembagian Wajib dalam Ilmu Tajwid: Syar'i dan Shina'i",
+      "titleArabic": "تَقْسِيمُ الْوَاجِبِ فِي عِلْمِ التَّجْوِيدِ إِلَى شَرْعِيٍّ وَصِنَاعِيٍّ",
+      "arabic": "اعْلَمْ أَنَّ الْوَاجِبَ فِي عِلْمِ التَّجْوِيدِ يَنْقَسِمُ إِلَى وَاجِبٍ شَرْعِيٍّ، وَهُوَ مَا يُثَابُ عَلَى فِعْلِهِ وَيُعَاقَبُ عَلَى تَرْكِهِ، أَوْ صِنَاعِيٍّ، وَهُوَ مَا يَحْسُنُ فِعْلُهُ وَيَقْبُحُ تَرْكُهُ وَيُعَزَّرُ عَلَى تَرْكِهِ التَّعْزِيرَ اللَّائِقَ عِنْدَ أَهْلِ تِلْكَ الصِّنَاعَةِ؛ فَالشَّرْعِيُّ مَا يَحْفَظُ الْحُرُوفَ مِنْ تَغْيِيرِ الْمَبْنَى وَإِفْسَادِ الْمَعْنَى فَيَأْثَمُ تَارِكُهُ، وَالصِّنَاعِيُّ فِيمَا ذَكَرَهُ الْعُلَمَاءُ فِي كُتُبِ التَّجْوِيدِ كَالْإِدْغَامِ وَالْإِخْفَاءِ وَالْإِقْلَابِ وَالتَّرْقِيقِ وَالتَّفْخِيمِ فَلَا يَأْثَمُ تَارِكُهُ عَلَى اخْتِيَارِ الْمُتَأَخِّرِينَ.",
+      "translation": "Ketahuilah bahwa kewajiban dalam ilmu tajwid terbagi menjadi wajib syar'i—yaitu perkara yang diberi pahala apabila dikerjakan dan disiksa (berdosa) apabila ditinggalkan—dan wajib shina'i—yaitu perkara yang baik dilakukan, tercela apabila ditinggalkan, serta diberi teguran (ta'zir) yang pantas menurut ahli disiplin ilmu tersebut. Wajib syar'i adalah menjaga huruf-huruf dari perubahan struktur kata (mabna) dan kerusakan makna sehingga pelanggarnya berdosa. Adapun wajib shina'i adalah ketentuan yang disebutkan para ulama dalam kitab-kitab tajwid seperti idgham, ikhfa', iqlab, tarqiq, dan tafkhim, maka tidak berdosa orang yang meninggalkannya menurut pendapat pilihan ulama muta'akhkhirin."
+    },
+    {
+      "title": "Keutamaan Membaca Al-Qur'an dan Adabnya",
+      "titleArabic": "فَضْلُ تِلَاوَةِ الْقُرْآنِ وَآدَابُهَا",
+      "arabic": "تِلَاوَةُ الْقُرْآنِ مِنْ أَفْضَلِ الْقُرُبَاتِ، قَالَ تَعَالَى: ﴿إِنَّ الَّذِينَ يَتْلُونَ كِتَابَ اللّٰهِ وَأَقَامُوا الصَّلَاةَ﴾، وَقَالَ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ: «خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ». وَمِنْ آدَابِ التِّلَاوَةِ: الطَّهَارَةُ مِنَ الْحَدَثِ وَالْخَبَثِ، وَالسِّوَاكُ، وَاسْتِقْبَالُ الْقِبْلَةِ، وَالتَّدَبُّرُ وَالْخُشُوعُ، وَالْبُكَاءُ أَوِ التَّبَاكِي، وَتَرْتِيلُهُ بِتَأَنٍّ وَتَجْوِيدٍ.",
+      "translation": "Membaca Al-Qur'an termasuk ibadah pendekatan diri kepada Allah yang paling utama. Allah Ta'ala berfirman: 'Sesungguhnya orang-orang yang selalu membaca kitab Allah dan mendirikan shalat...' Dan Nabi shallallahu 'alaihi wa sallam bersabda: 'Sebaik-baik kalian adalah orang yang mempelajari Al-Qur'an dan mengajarkannya.' Di antara adab tilawah adalah bersuci dari hadas dan najis, bersiwak, menghadap kiblat, merenungi makna (tadabbur) disertai kekhusyukan, menangis atau berusaha menangis, serta membacanya secara tartil dengan tenang dan bertajwid."
+    },
+    {
+      "title": "Tingkatan Kecepatan Bacaan Al-Qur'an",
+      "titleArabic": "مَرَاتِبُ الْقِرَاءَةِ",
+      "arabic": "مَرَاتِبُ قِرَاءَةِ الْقُرْآنِ أَرْبَعٌ: التَّرْتِيلُ، وَالتَّحْقِيقُ، وَالتَّدْوِيرُ، وَالْحَدْرُ. فَالتَّرْتِيلُ هُوَ الْقِرَاءَةُ بِتُؤَدَةٍ وَاطْمِئْنَانٍ مَعَ التَّدَبُّرِ وَمُرَاعَاةِ الْأَحْكَامِ. وَالتَّحْقِيقُ مِثْلُهُ إِلَّا أَنَّهُ أَشَدُّ اطْمِئْنَانًا وَأَكْثَرُ تَمْكِينًا وَيُؤْخَذُ بِهِ فِي مَقَامِ التَّعْلِيمِ. وَالتَّدْوِيرُ هُوَ التَّوَسُّطُ بَيْنَ التَّحْقِيقِ وَالْحَدْرِ. وَالْحَدْرُ هُوَ الْإِسْرَاعُ فِي الْقِرَاءَةِ مَعَ مُرَاعَاةِ جَمِيعِ أَحْكَامِ التَّجْوِيدِ.",
+      "translation": "Tingkatan kecepatan membaca Al-Qur'an ada empat: tartil, tahqiq, tadwir, dan hadr. Tartil adalah membaca dengan perlahan dan tenang disertai perenungan makna serta menjaga hukum-hukum bacaan. Tahqiq serupa dengan tartil namun lebih tenang dan lebih mantap, biasanya digunakan dalam proses pengajaran. Tadwir adalah tingkatan pertengahan antara tahqiq dan hadr. Sedangkan hadr adalah membaca dengan cepat namun tetap menjaga seluruh hukum tajwid."
+    },
+    {
+      "title": "Pembagian Lahn: Lahn Jali dan Lahn Khafi",
+      "titleArabic": "أَقْسَامُ اللَّحْنِ: الْجَلِيُّ وَالْخَفِيُّ",
+      "arabic": "اللَّحْنُ فِي الْقِرَاءَةِ قِسْمَانِ: جَلِيٌّ وَخَفِيٌّ. فَاللَّحْنُ الْجَلِيُّ هُوَ خَطَأٌ يَطْرَأُ عَلَى الْأَلْفَاظِ فَيُخِلُّ بِالْعُرْفِ اللُّغَوِيِّ سَوَاءٌ أَخَلَّ بِالْمَعْنَى أَمْ لَا، كَتَبْدِيلِ حَرْفٍ بِحَرْفٍ أَوْ حَرَكَةٍ بِحَرَكَةٍ، وَحُكْمُهُ التَّحْرِيمُ إِجْمَاعًا. وَاللَّحْنُ الْخَفِيُّ هُوَ خَطَأٌ يَطْرَأُ عَلَى الْأَلْفَاظِ فَيُخِلُّ بِعُرْفِ الْقُرَّاءِ دُونَ الْإِخْلَالِ بِالْمَعْنَى وَلَا بِالْمَبْنَى، كَتَرْكِ الْغُنَّةِ وَالْإِخْفَاءِ وَقَصْرِ الْمَمْدُودِ، وَسُمِّيَ خَفِيًّا لِاخْتِصَاصِ أَهْلِ الْفَنِّ بِمَعْرِفَتِهِ.",
+      "translation": "Kesalahan (lahn) dalam membaca Al-Qur'an terbagi dua: lahn jali dan lahn khafi. Lahn jali adalah kesalahan yang menimpa lafaz sehingga merusak kaidah bahasa, baik merusak makna maupun tidak, seperti mengganti satu huruf dengan huruf lain atau mengganti satu harakat dengan harakat lain; hukumnya haram menurut ijmak ulama. Adapun lahn khafi adalah kesalahan yang menimpa lafaz sehingga menyalahi kaidah para ahli qira'at tanpa merusak makna maupun struktur kata, seperti meninggalkan ghunnah, ikhfa', atau memendekkan bacaan mad; dinamakan khafi karena hanya para ahli di bidang ini yang mengetahuinya."
+    },
+    {
+      "title": "Hukum Isti'adzah",
+      "titleArabic": "أَحْكَامُ الِاسْتِعَاذَةِ",
+      "arabic": "إِذَا أَرَادَ الْقَارِئُ تِلَاوَةَ الْقُرْآنِ اسْتَحَبَّ لَهُ أَنْ يَسْتَعِيذَ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ؛ لِقَوْلِهِ تَعَالَى: ﴿فَإِذَا قَرَأْتَ الْقُرْآنَ فَاسْتَعِذْ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ﴾. وَلَفْظُهَا الْمُخْتَارُ: «أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ». وَيُجْهَرُ بِهَا فِي مَوَاطِنِ الْجَهْرِ كَالْمَحَافِلِ وَالتَّعْلِيمِ، وَيُسَرُّ بِهَا فِي الصَّلَاةِ وَمَوَاطِنِ الِانْفِرَادِ.",
+      "translation": "Apabila seorang pembaca hendak membaca Al-Qur'an, disunnahkan baginya memohon perlindungan kepada Allah dari setan yang terkutuk berdasarkan firman Allah Ta'ala: 'Apabila kamu membaca Al-Qur'an hendaklah kamu meminta perlindungan kepada Allah dari setan yang terkutuk.' Lafaz yang terpilih adalah: 'A'udzu billahi minasy-syaithanir-rajim.' Bacaan ini dikeraskan pada tempat-tempat jahr seperti majelis atau pengajaran, dan dipelankan di dalam shalat serta saat membaca sendirian."
+    },
+    {
+      "title": "Hukum Basmalah",
+      "titleArabic": "أَحْكَامُ الْبَسْمَلَةِ",
+      "arabic": "تَتَأَكَّدُ الْبَسْمَلَةُ عِنْدَ ابْتِدَاءِ كُلِّ سُورَةٍ مِنَ الْقُرْآنِ إِلَّا سُورَةَ بَرَاءَةَ فَلَا بَسْمَلَةَ فِي أَوَّلِهَا إِجْمَاعًا؛ لِأَنَّهَا نَزَلَتْ بِالسَّيْفِ وَالْبَرَاءَةِ مِنَ الْمُشْرِكِينَ. أَمَّا فِي أَثْنَاءِ السُّوَرِ فَالْقَارِئُ مُخَيَّرٌ بَيْنَ الْإِتْيَانِ بِالْبَسْمَلَةِ وَتَرْكِهَا، حَتَّى فِي أَثْنَاءِ سُورَةِ بَرَاءَةَ عَلَى الصَّحِيحِ.",
+      "translation": "Membaca basmalah sangat ditekankan pada permulaan setiap surah Al-Qur'an kecuali Surah Bara'ah (At-Taubah), karena tidak ada basmalah di awalnya menurut ijmak ulama sebab surah tersebut turun dengan membawa perintah perang dan pemutusan perjanjian dengan kaum musyrikin. Adapun di pertengahan surah, pembaca boleh memilih antara membaca basmalah atau meninggalkannya, bahkan di pertengahan Surah At-Taubah sekalipun menurut pendapat yang shahih."
+    },
+    {
+      "title": "Cara Menyambung Isti'adzah, Basmalah, dan Awal Surah",
+      "titleArabic": "أَوْجُهُ الْجَمْعِ بَيْنَ الِاسْتِعَاذَةِ وَالْبَسْمَلَةِ وَأَوَّلِ السُّورَةِ",
+      "arabic": "يَجُوزُ عِنْدَ الْجَمْعِ بَيْنَ الِاسْتِعَاذَةِ وَالْبَسْمَلَةِ وَأَوَّلِ السُّورَةِ أَرْبَعَةُ أَوْجُهٍ: الْأَوَّلُ قَطْعُ الْجَمِيعِ، وَالثَّانِي وَصْلُ الْجَمِيعِ، وَالثَّالِثُ قَطْعُ الِاسْتِعَاذَةِ وَوَصْلُ الْبَسْمَلَةِ بِأَوَّلِ السُّورَةِ، وَالرَّابِعُ وَصْلُ الِاسْتِعَاذَةِ بِالْبَسْمَلَةِ وَقَطْعُهَا عَنْ أَوَّلِ السُّورَةِ.",
+      "translation": "Dalam menggabungkan isti'adzah, basmalah, dan awal surah dibolehkan empat cara: pertama, memutus ketiganya (berhenti pada masing-masing); kedua, menyambung ketiganya sekaligus; ketiga, memutus isti'adzah lalu menyambung basmalah dengan awal surah; keempat, menyambung isti'adzah dengan basmalah lalu memutusnya dari awal surah."
+    },
+    {
+      "title": "Cara Menyambung Dua Surah dengan Basmalah",
+      "titleArabic": "أَوْجُهُ الْوَصْلِ بَيْنَ السُّورَتَيْنِ",
+      "arabic": "إِذَا وَصَلَ الْقَارِئُ آخِرَ سُورَةٍ بِأَوَّلِ السُّورَةِ الَّتِي بَعْدَهَا جَازَ لَهُ ثَلَاثَةُ أَوْجُهٍ: قَطْعُ الْجَمِيعِ، وَوَصْلُ الْجَمِيعِ، وَقَطْعُ آخِرِ السُّورَةِ ثُمَّ وَصْلُ الْبَسْمَلَةِ بِأَوَّلِ السُّورَةِ التَّالِيَةِ. وَيَمْتَنِعُ وَجْهٌ رَابِعٌ وَهُوَ وَصْلُ آخِرِ السُّورَةِ بِالْبَسْمَلَةِ ثُمَّ الْوَقْفُ عَلَيْهَا؛ لِئَلَّا يُتَوَهَّمَ أَنَّ الْبَسْمَلَةَ لِآخِرِ السُّورَةِ السَّابِقَةِ.",
+      "translation": "Apabila pembaca menyambung akhir suatu surah dengan awal surah berikutnya, dibolehkan tiga cara: memutus ketiganya, menyambung ketiganya, serta berhenti di akhir surah lalu menyambung basmalah dengan awal surah berikutnya. Adapun cara keempat dilarang, yaitu menyambung akhir surah dengan basmalah lalu berhenti pada basmalah, agar tidak disangka bahwa basmalah merupakan bagian dari akhir surah sebelumnya."
+    },
+    {
+      "title": "Pengertian Makharij al-Huruf dan Jumlahnya",
+      "titleArabic": "مَخَارِجُ الْحُرُوفِ وَعَدَدُهَا",
+      "arabic": "الْمَخْرَجُ هُوَ مَحَلُّ خُرُوجِ الْحَرْفِ وَانْقِطَاعِ الصَّوْتِ عِنْدَهُ فَيَتَمَيَّزُ بِهِ عَنْ غَيْرِهِ. وَمَخَارِجُ الْحُرُوفِ سَبْعَةَ عَشَرَ مَخْرَجًا عَلَى الْمُخْتَارِ عِنْدَ ابْنِ الْجَزَرِيِّ وَالْخَلِيلِ بْنِ أَحْمَدَ، تَنْحَصِرُ فِي خَمْسَةِ مَخَارِجَ عَامَّةٍ وَهِيَ: الْجَوْفُ، وَالْحَلْقُ، وَاللِّسَانُ، وَالشَّفَتَانِ، وَالْخَيْشُومُ.",
+      "translation": "Makhraj adalah tempat keluarnya huruf dan terputusnya suara padanya sehingga huruf tersebut terbedakan dari huruf lainnya. Jumlah makhraj huruf ada tujuh belas menurut pendapat terpilih Imam Ibn al-Jazari dan Al-Khalil bin Ahmad, yang terhimpun dalam lima makhraj umum yaitu: al-jauf (rongga mulut dan tenggorokan), al-halq (tenggorokan), al-lisan (lidah), asy-syafatan (dua bibir), dan al-khaisyum (pangkal hidung)."
+    },
+    {
+      "title": "Makhraj Al-Jauf",
+      "titleArabic": "مَخْرَجُ الْجَوْفِ",
+      "arabic": "الْجَوْفُ هُوَ الْخَلَاءُ الدَّاخِلُ فِي الْحَلْقِ وَالْفَمِ، وَفِيهِ مَخْرَجٌ وَاحِدٌ تَخْرُجُ مِنْهُ حُرُوفُ الْمَدِّ الثَّلَاثَةُ: الْأَلِفُ السَّاكِنَةُ الْمَفْتُوحُ مَا قَبْلَهَا، وَالْوَاوُ السَّاكِنَةُ الْمَضْمُومُ مَا قَبْلَهَا، وَالْيَاءُ السَّاكِنَةُ الْمَكْسُورُ مَا قَبْلَهَا، وَتُسَمَّى الْحُرُوفَ الْجَوْفِيَّةَ أَوِ الْهَوَائِيَّةَ.",
+      "translation": "Al-Jauf adalah ruang kosong yang berada di dalam tenggorokan dan rongga mulut. Padanya terdapat satu makhraj yang mengeluarkan tiga huruf mad, yaitu: alif sukun yang didahului harakat fathah, wawu sukun yang didahului harakat dhammah, dan ya' sukun yang didahului harakat kasrah. Ketiganya disebut huruf jaufiyyah atau hawa'iyyah."
+    },
+    {
+      "title": "Makhraj Al-Halq",
+      "titleArabic": "مَخْرَجُ الْحَلْقِ",
+      "arabic": "الْحَلْقُ فِيهِ ثَلَاثَةُ مَخَارِجَ لِسِتَّةِ أَحْرُفٍ: أَقْصَى الْحَلْقِ مِمَّا يَلِي الصَّدْرَ وَيَخْرُجُ مِنْهُ الْهَمْزَةُ وَالْهَاءُ، وَوَسَطُ الْحَلْقِ وَيَخْرُجُ مِنْهُ الْعَيْنُ وَالْحَاءُ الْمُهْمَلَتَانِ، وَأَدْنَى الْحَلْقِ مِمَّا يَلِي الْفَمَ وَيَخْرُجُ مِنْهُ الْغَيْنُ وَالْخَاءُ الْمُعْجَمَتَانِ، وَتُسَمَّى الْحُرُوفَ الْحَلْقِيَّةَ.",
+      "translation": "Tenggorokan (al-halq) memiliki tiga makhraj untuk enam huruf: tenggorokan bagian bawah (pangkal tenggorokan dekat dada) tempat keluarnya hamzah dan ha' (هـ); tenggorokan bagian tengah tempat keluarnya 'ain dan ha' (ح); serta tenggorokan bagian atas (dekat mulut) tempat keluarnya ghain dan kha'. Keenamnya dinamakan huruf halqiyyah."
+    },
+    {
+      "title": "Makhraj Al-Lisan: Pangkal Lidah",
+      "titleArabic": "مَخْرَجُ أَقْصَى اللِّسَانِ",
+      "arabic": "أَقْصَى اللِّسَانِ فِيهِ مَخْرَجَانِ لِحَرْفَيْنِ: الْأَوَّلُ أَقْصَى اللِّسَانِ مَعَ مَا يُحَاذِيهِ مِنَ الْحَنَكِ الْأَعْلَى وَيَخْرُجُ مِنْهُ الْقَافُ، وَالثَّانِي أَقْصَى اللِّسَانِ أَسْفَلَ مِنْ مَخْرَجِ الْقَافِ قَلِيلًا مَعَ مَا يُحَاذِيهِ مِنَ الْحَنَكِ الْأَعْلَى وَيَخْرُجُ مِنْهُ الْكَافُ، وَيُسَمَّيَانِ لَهَوِيَّيْنِ.",
+      "translation": "Pangkal lidah (aqsha al-lisan) memiliki dua makhraj untuk dua huruf: pertama, pangkal lidah bersama langit-langit atas yang sejajar dengannya sebagai tempat keluarnya huruf qaf (ق); kedua, pangkal lidah sedikit di bawah makhraj qaf bersama langit-langit atas yang sejajar dengannya sebagai tempat keluarnya huruf kaf (ك). Keduanya disebut huruf lahawiyyah."
+    },
+    {
+      "title": "Makhraj Al-Lisan: Tengah Lidah",
+      "titleArabic": "مَخْرَجُ وَسَطِ اللِّسَانِ",
+      "arabic": "وَسَطُ اللِّسَانِ فِيهِ مَخْرَجٌ وَاحِدٌ مَعَ مَا يُحَاذِيهِ مِنَ الْحَنَكِ الْأَعْلَى، وَتَخْرُجُ مِنْهُ ثَلَاثَةُ أَحْرُفٍ وَهِيَ: الْجِيمُ، وَالشِّينُ، وَالْيَاءُ غَيْرُ الْمَدِّيَّةِ، وَتُسَمَّى الْحُرُوفَ الشَّجْرِيَّةَ.",
+      "translation": "Tengah lidah (wasath al-lisan) memiliki satu makhraj bersama langit-langit atas yang sejajar dengannya. Dari makhraj ini keluar tiga huruf yaitu: jim (ج), syin (ش), dan ya' (ي) selain ya' mad. Ketiganya dinamakan huruf syajriyyah."
+    },
+    {
+      "title": "Makhraj Al-Lisan: Tepi Lidah",
+      "titleArabic": "مَخْرَجُ حَافَةِ اللِّسَانِ",
+      "arabic": "حَافَةُ اللِّسَانِ فِيهَا مَخْرَجَانِ: الْأَوَّلُ إِحْدَى حَافَتَيِ اللِّسَانِ أَوْ كِلْتَاهُمَا مَعَ مَا يُحَاذِيهَا مِنَ الْأَضْرَاسِ الْعُلْيَا وَيَخْرُجُ مِنْهُ الضَّادُ الْمُعْجَمَةُ، وَالثَّانِي أَدْنَى حَافَتَيِ اللِّسَانِ إِلَى مُنْتَهَى طَرَفِهِ مَعَ مَا يُحَاذِيهَا مِنَ اللِّثَةِ الْعُلْيَا وَيَخْرُجُ مِنْهُ اللَّامُ.",
+      "translation": "Tepi lidah (hafah al-lisan) memiliki dua makhraj: pertama, salah satu tepi lidah atau keduanya bersama geraham atas yang sejajar dengannya sebagai tempat keluarnya huruf dhad (ض); kedua, ujung tepi lidah hingga penghujung ujung lidah bersama gusi atas yang sejajar dengannya sebagai tempat keluarnya huruf lam (ل)."
+    },
+    {
+      "title": "Makhraj Ujung Lidah: Bagian Pertama",
+      "titleArabic": "مَخْرَجُ طَرَفِ اللِّسَانِ (النُّونُ وَالرَّاءُ وَالنِّطْعِيَّةُ)",
+      "arabic": "طَرَفُ اللِّسَانِ مَعَ لِثَةِ الثَّنَايَا الْعُلْيَا تَحْتَ مَخْرَجِ اللَّامِ قَلِيلًا يَخْرُجُ مِنْهُ النُّونُ. وَطَرَفُ اللِّسَانِ مَعَ مَيْلٍ إِلَى ظَهْرِهِ قَلِيلًا مَعَ مَا يُحَاذِيهِ مِنَ اللِّثَةِ يَخْرُجُ مِنْهُ الرَّاءُ. وَطَرَفُ اللِّسَانِ مَعَ أُصُولِ الثَّنَايَا الْعُلْيَا تَخْرُجُ مِنْهُ الطَّاءُ وَالدَّالُ وَالتَّاءُ، وَتُسَمَّى النِّطْعِيَّةَ.",
+      "translation": "Ujung lidah bersama gusi gigi seri atas sedikit di bawah makhraj lam mengeluarkan huruf nun (ن). Ujung lidah dengan sedikit condong ke punggung lidah bersama gusi yang sejajar dengannya mengeluarkan huruf ra' (ر). Adapun ujung lidah bersama pangkal gigi seri atas mengeluarkan huruf tha' (ط), dal (د), dan ta' (ت), yang dinamakan huruf nith'iyyah."
+    },
+    {
+      "title": "Makhraj Ujung Lidah: Bagian Kedua",
+      "titleArabic": "مَخْرَجُ طَرَفِ اللِّسَانِ (الْأَسَلِيَّةُ وَاللِّثَوِيَّةُ)",
+      "arabic": "طَرَفُ اللِّسَانِ مَعَ مَا فَوْقَ الثَّنَايَا السُّفْلَى وَبَيْنَهُمَا فُرْجَةٌ يَسِيرَةٌ تَخْرُجُ مِنْهُ الصَّادُ وَالزَّايُ وَالسِّينُ، وَتُسَمَّى الْأَسَلِيَّةَ. وَطَرَفُ اللِّسَانِ مَعَ أَطْرَافِ الثَّنَايَا الْعُلْيَا تَخْرُجُ مِنْهُ الظَّاءُ وَالذَّالُ وَالثَّاءُ، وَتُسَمَّى اللِّثَوِيَّةَ.",
+      "translation": "Ujung lidah bersama bagian atas gigi seri bawah dengan sedikit celah di antara keduanya mengeluarkan huruf shad (ص), zai (ز), dan sin (س), yang dinamakan huruf asaliyyah. Sedangkan ujung lidah bersama ujung gigi seri atas mengeluarkan huruf zha' (ظ), dzal (ذ), dan tsa' (ث), yang dinamakan huruf litsawiyyah."
+    },
+    {
+      "title": "Makhraj Al-Syafatan (Dua Bibir)",
+      "titleArabic": "مَخْرَجُ الشَّفَتَيْنِ",
+      "arabic": "الشَّفَتَانِ فِيهِمَا مَخْرَجَانِ لِأَرْبَعَةِ أَحْرُفٍ: الْأَوَّلُ بَطْنُ الشَّفَةِ السُّفْلَى مَعَ أَطْرَافِ الثَّنَايَا الْعُلْيَا وَيَخْرُجُ مِنْهُ الْفَاءُ. وَالثَّانِي الشَّفَتَانِ مَعًا وَتَخْرُجُ مِنْهُمَا الْبَاءُ وَالْمِيمُ بِانْطِبَاقِهِمَا، وَالْوَاوُ غَيْرُ الْمَدِّيَّةِ بِانْفِرَاجِهِمَا وَضَمِّهِمَا، وَتُسَمَّى الشَّفَهِيَّةَ.",
+      "translation": "Dua bibir (asy-syafatan) memiliki dua makhraj untuk empat huruf: pertama, perut bibir bawah bersama ujung gigi seri atas tempat keluarnya huruf fa' (ف); kedua, kedua bibir bersama-sama tempat keluarnya huruf ba' (ب) dan mim (م) dengan merapatkan keduanya, serta huruf wawu (و) selain wawu mad dengan merenggangkan dan memonyongkan keduanya. Keempatnya dinamakan huruf syafahiyyah."
+    },
+    {
+      "title": "Makhraj Al-Khaisyum (Pangkal Hidung)",
+      "titleArabic": "مَخْرَجُ الْخَيْشُومِ",
+      "arabic": "الْخَيْشُومُ هُوَ أَقْصَى الْأَنْفِ مِنْ دَاخِلِهِ، وَفِيهِ مَخْرَجٌ وَاحِدٌ تَخْرُجُ مِنْهُ الْغُنَّةُ الْمُرَكَّبَةُ فِي جِسْمِ النُّونِ وَالْمِيمِ الْمُشَدَّدَتَيْنِ وَالْمُدْغَمَتَيْنِ وَالْمُخْفَاتَيْنِ وَالنُّونِ الْمَقْلُوبَةِ.",
+      "translation": "Al-Khaisyum adalah pangkal rongga hidung bagian dalam. Padanya terdapat satu makhraj yang mengeluarkan suara dengung (ghunnah) yang melekat pada huruf nun dan mim yang bertasydid, yang di-idgham-kan, yang di-ikhfa'-kan, serta nun yang di-iqlab-kan."
+    },
+    {
+      "title": "Pengantar Sifat-Sifat Huruf",
+      "titleArabic": "مُقَدِّمَةُ صِفَاتِ الْحُرُوفِ",
+      "arabic": "الصِّفَةُ هِيَ الْكَيْفِيَّةُ الْعَارِضَةُ لِلْحَرْفِ عِنْدَ حُصُولِهِ فِي الْمَخْرَجِ، وَهِيَ بِمَنْزِلَةِ الْمِعْيَارِ لِتَمْيِيزِ الْحُرُوفِ الْمُشْتَرِكَةِ فِي الْمَخْرَجِ. وَالصِّفَاتُ اللَّازِمَةُ سَبْعَ عَشْرَةَ صِفَةً عَلَى الْمَشْهُورِ: عَشْرٌ لَهَا أَضْدَادٌ، وَسَبْعٌ لَا أَضْدَادَ لَهَا.",
+      "translation": "Sifat huruf adalah keadaan yang menyertai huruf ketika keluar dari makhrajnya, dan ia berfungsi sebagai tolok ukur untuk membedakan huruf-huruf yang memiliki makhraj sama. Sifat-sifat yang lazim (melekat) berjumlah tujuh belas menurut pendapat masyhur: sepuluh sifat memiliki lawan, dan tujuh sifat tidak memiliki lawan."
+    },
+    {
+      "title": "Sifat Al-Hams dan Al-Jahr",
+      "titleArabic": "صِفَةُ الْهَمْسِ وَالْجَهْرِ",
+      "arabic": "الْهَمْسُ هُوَ جَرَيَانُ النَّفَسِ عِنْدَ النُّطْقِ بِالْحَرْفِ لِضَعْفِ الِاعْتِمَادِ عَلَى الْمَخْرَجِ، وَحُرُوفُهُ عَشَرَةٌ يَجْمَعُهَا قَوْلُكَ: «فَحَثَّهُ شَخْصٌ سَكَتَ». وَالْجَهْرُ ضِدُّهُ، وَهُوَ انْحِبَاسُ جَرَيَانِ النَّفَسِ عِنْدَ النُّطْقِ بِالْحَرْفِ لِقُوَّةِ الِاعْتِمَادِ عَلَى الْمَخْرَجِ، وَحُرُوفُهُ تِسْعَةَ عَشَرَ حَرْفًا الْبَاقِيَةُ.",
+      "translation": "Al-Hams adalah mengalirnya napas saat mengucapkan huruf karena lemahnya tekanan pada makhraj; hurufnya ada sepuluh yang terhimpun dalam ungkapan 'Fahatstsahu syakhshun sakat' (ف، ح، ث، هـ، ش، خ، ص، س، ك، ت). Lawannya adalah Al-Jahr, yaitu tertahannya aliran napas saat mengucapkan huruf karena kuatnya tekanan pada makhraj; hurufnya adalah sembilan belas huruf sisanya."
+    },
+    {
+      "title": "Sifat Al-Syiddah, Al-Tawassuth, dan Al-Rakhawah",
+      "titleArabic": "صِفَةُ الشِّدَّةِ وَالتَّوَسُّطِ وَالرَّخَاوَةِ",
+      "arabic": "الشِّدَّةُ هِيَ انْحِبَاسُ جَرَيَانِ الصَّوْتِ عِنْدَ النُّطْقِ بِالْحَرْفِ لِكَمَالِ قُوَّةِ الِاعْتِمَادِ عَلَى الْمَخْرَجِ، وَحُرُوفُهَا ثَمَانِيَةٌ يَجْمَعُهَا قَوْلُكَ: «أَجِدْ قَطٍ بَكَتْ». وَالتَّوَسُّطُ بَيْنَ الشِّدَّةِ وَالرَّخَاوَةِ، وَحُرُوفُهُ خَمْسَةٌ: «لِنْ عُمَرْ». وَالرَّخَاوَةُ جَرَيَانُ الصَّوْتِ مَعَ الْحَرْفِ لِضَعْفِ الِاعْتِمَادِ عَلَى الْمَخْرَجِ، وَحُرُوفُهَا سِتَّةَ عَشَرَ حَرْفًا الْبَاقِيَةُ.",
+      "translation": "Asy-Syiddah adalah tertahannya aliran suara saat mengucapkan huruf karena kesempurnaan kuatnya tekanan pada makhraj; hurufnya ada delapan yang terhimpun dalam 'Ajid qathin bakat' (أ، ج، د، ق، ط، ب، ك، ت). At-Tawassuth berada di antara syiddah dan rakhawah; hurufnya ada lima yaitu 'Lin 'Umar' (ل، ن، ع، م، ر). Sedangkan Ar-Rakhawah adalah mengalirnya suara bersama huruf karena lemahnya tekanan pada makhraj; hurufnya adalah enam belas huruf sisanya."
+    },
+    {
+      "title": "Sifat Al-Isti'la' dan Al-Istifal",
+      "titleArabic": "صِفَةُ الِاسْتِعْلَاءِ وَالِاسْتِفَالِ",
+      "arabic": "الِاسْتِعْلَاءُ هُوَ ارْتِفَاعُ أَقْصَى اللِّسَانِ عِنْدَ النُّطْقِ بِالْحَرْفِ إِلَى الْحَنَكِ الْأَعْلَى، وَحُرُوفُهُ سَبْعَةٌ يَجْمَعُهَا قَوْلُكَ: «خُصَّ ضَغْطٍ قِظْ». وَالِاسْتِفَالُ ضِدُّهُ، وَهُوَ انْخِفَاضُ اللِّسَانِ عَنِ الْحَنَكِ الْأَعْلَى إِلَى قَاعِ الْفَمِ عِنْدَ النُّطْقِ بِالْحَرْفِ، وَحُرُوفُهُ اثْنَانِ وَعِشْرُونَ حَرْفًا الْبَاقِيَةُ.",
+      "translation": "Al-Isti'la' adalah terangkatnya pangkal lidah ke arah langit-langit atas saat mengucapkan huruf; hurufnya ada tujuh yang terhimpun dalam 'Khushsha dhaghthin qizh' (خ، ص، ض، غ، ط، ق، ظ). Lawannya adalah Al-Istifal, yaitu merendahnya lidah dari langit-langit atas menuju dasar mulut saat mengucapkan huruf; hurufnya adalah dua puluh dua huruf sisanya."
+    },
+    {
+      "title": "Sifat Al-Ithbaq dan Al-Infitah",
+      "titleArabic": "صِفَةُ الْإِطْبَاقِ وَالِانْفِتَاحِ",
+      "arabic": "الْإِطْبَاقُ هُوَ تَلَاصُقُ مَا يُحَاذِي اللِّسَانَ مِنَ الْحَنَكِ الْأَعْلَى بِاللِّسَانِ عِنْدَ النُّطْقِ بِالْحَرْفِ بِحَيْثُ يَنْحَصِرُ الصَّوْتُ بَيْنَهُمَا، وَحُرُوفُهُ أَرْبَعَةٌ: الصَّادُ وَالضَّادُ وَالطَّاءُ وَالظَّاءُ. وَالِانْفِتَاحُ ضِدُّهُ، وَهُوَ تَجَافِي اللِّسَانِ عَنِ الْحَنَكِ الْأَعْلَى فَلَا يَنْحَصِرُ الصَّوْتُ بَيْنَهُمَا، وَحُرُوفُهُ خَمْسَةٌ وَعِشْرُونَ حَرْفًا الْبَاقِيَةُ.",
+      "translation": "Al-Ithbaq adalah merapatnya bagian lidah ke langit-langit atas yang sejajar dengannya saat mengucapkan huruf sehingga suara terkurung di antara keduanya; hurufnya ada empat: shad (ص), dhad (ض), tha' (ط), dan zha' (ظ). Lawannya adalah Al-Infitah, yaitu terbukanya atau menjauhnya lidah dari langit-langit atas sehingga suara tidak terkurung di antara keduanya; hurufnya adalah dua puluh lima huruf sisanya."
+    },
+    {
+      "title": "Sifat Al-Idzlaq dan Al-Ishmat",
+      "titleArabic": "صِفَةُ الْإِذْلَاقِ وَالْإِصْمَاتِ",
+      "arabic": "الْإِذْلَاقُ هُوَ خِفَّةُ الْحَرْفِ وَسُرْعَةُ النُّطْقِ بِهِ لِخُرُوجِهِ مِنْ ذَلَقِ اللِّسَانِ أَوِ الشَّفَةِ، وَحُرُوفُهُ سِتَّةٌ يَجْمَعُهَا قَوْلُكَ: «فَرَّ مِنْ لُبٍّ». وَالْإِصْمَاتُ ضِدُّهُ، وَهُوَ ثِقَلُ الْحَرْفِ وَعَدَمُ سُرْعَةِ النُّطْقِ بِهِ وَامْتِنَاعُ انْفِرَادِهِ أَصْلًا فِي الْكَلِمَاتِ الرُّبَاعِيَّةِ أَوِ الْخُمَاسِيَّةِ، وَحُرُوفُهُ ثَلَاثَةٌ وَعِشْرُونَ حَرْفًا الْبَاقِيَةُ.",
+      "translation": "Al-Idzlaq adalah ringannya huruf dan cepatnya pengucapan karena keluar dari ujung lidah atau bibir; hurufnya ada enam yang terhimpun dalam 'Farra min lubbin' (ف، ر، م، ن، ل، ب). Lawannya adalah Al-Ishmat, yaitu beratnya pengucapan huruf dan tidak adanya huruf-huruf ini menyusun kata dasar empat atau lima huruf sendirian tanpa huruf idzlaq; hurufnya adalah dua puluh tiga huruf sisanya."
+    },
+    {
+      "title": "Sifat Tunggal: Al-Shafir, Al-Qalqalah, dan Al-Lin",
+      "titleArabic": "صِفَاتُ الصَّفِيرِ وَالْقَلْقَلَةِ وَاللِّينِ",
+      "arabic": "الصَّفِيرُ صَوْتٌ زَائِدٌ يَخْرُجُ مِنْ بَيْنِ الشَّفَتَيْنِ وَالثَّنَايَا يُشْبِهُ صَوْتَ الطَّائِرِ، وَحُرُوفُهُ الصَّادُ وَالزَّايُ وَالسِّينُ. وَالْقَلْقَلَةُ اضْطِرَابُ الْمَخْرَجِ عِنْدَ النُّطْقِ بِالْحَرْفِ سَاكِنًا حَتَّى يُسْمَعَ لَهُ نَبْرَةٌ قَوِيَّةٌ، وَحُرُوفُهَا خَمْسَةٌ: «قُطْبُ جَدٍّ». وَاللِّينُ إِخْرَاجُ الْحَرْفِ مِنْ مَخْرَجِهِ بِسُهُولَةٍ مِنْ غَيْرِ كُلْفَةٍ، وَحَرْفَاهُ الْوَاوُ وَالْيَاءُ السَّاكِنَتَانِ الْمَفْتُوحُ مَا قَبْلَهُمَا.",
+      "translation": "Ash-Shafir adalah suara tambahan menyerupai desisan atau kicauan burung yang keluar dari antara bibir dan gigi seri; hurufnya adalah shad (ص), zai (ز), dan sin (س). Al-Qalqalah adalah bergetarnya makhraj saat mengucapkan huruf yang berharakat sukun hingga terdengar pantulan suara yang kuat; hurufnya ada lima yaitu 'Quthbu jaddin' (ق، ط، ب، ج، د). Al-Lin adalah mengeluarkan huruf dari makhrajnya dengan mudah tanpa beban; hurufnya ada dua yaitu wawu dan ya' sukun yang didahului fathah."
+    },
+    {
+      "title": "Sifat Tunggal: Al-Inhiraf, Al-Takrir, Al-Tafasysyi, dan Al-Istithalah",
+      "titleArabic": "صِفَاتُ الِانْحِرَافِ وَالتَّكْرِيرِ وَالتَّفَشِّي وَالِاسْتِطَالَةِ",
+      "arabic": "الِانْحِرَافُ مَيْلُ الْحَرْفِ بَعْدَ خُرُوجِهِ إِلَى مَخْرَجٍ غَيْرِهِ، وَحَرْفَاهُ اللَّامُ وَالرَّاءُ. وَالتَّكْرِيرُ ارْتِعَادُ رَأْسِ اللِّسَانِ عِنْدَ النُّطْقِ بِالرَّاءِ وَيُجْتَنَبُ الْمُبَالَغَةُ فِيهِ. وَالتَّفَشِّي انْتِشَارُ الْهَوَاءِ فِي الْفَمِ عِنْدَ النُّطْقِ بِالشِّينِ. وَالِاسْتِطَالَةُ امْتِدَادُ الصَّوْتِ مِنْ أَوَّلِ حَافَةِ اللِّسَانِ إِلَى آخِرِهَا عِنْدَ النُّطْقِ بِالضَّادِ.",
+      "translation": "Al-Inhiraf adalah condongnya suara huruf setelah keluar menuju makhraj lain; hurufnya adalah lam dan ra'. At-Takrir adalah bergetarnya ujung lidah saat mengucapkan huruf ra', dan harus dihindari bergetar secara berlebihan. At-Tafasysyi adalah menyebarnya udara di dalam mulut saat mengucapkan huruf syin. Al-Istithalah adalah memanjangnya suara dari awal tepi lidah hingga akhirnya saat mengucapkan huruf dhad."
+    },
+    {
+      "title": "Hukum Nun Mati dan Tanwin: Idzhar Halqi",
+      "titleArabic": "أَحْكَامُ النُّونِ السَّاكِنَةِ وَالتَّنْوِينِ: الْإِظْهَارُ الْحَلْقِيُّ",
+      "arabic": "لِلنُّونِ السَّاكِنَةِ وَالتَّنْوِينِ أَرْبَعَةُ أَحْكَامٍ: الْإِظْهَارُ، وَالْإِدْغَامُ، وَالْإِقْلَابُ، وَالْإِخْفَاءُ. فَالْإِظْهَارُ إِخْرَاجُ كُلِّ حَرْفٍ مِنْ مَخْرَجِهِ مِنْ غَيْرِ غُنَّةٍ زَائِدَةٍ، وَيَقَعُ إِذَا أَتَى بَعْدَ النُّونِ السَّاكِنَةِ أَوِ التَّنْوِينِ أَحَدُ حُرُوفِ الْحَلْقِ السِّتَّةِ: الْهَمْزَةُ وَالْهَاءُ وَالْعَيْنُ وَالْحَاءُ وَالْغَيْنُ وَالْخَاءُ، فِي كِلْمَةٍ أَوْ كِلْمَتَيْنِ.",
+      "translation": "Nun sukun dan tanwin memiliki empat hukum: idzhar, idgham, iqlab, dan ikhfa'. Idzhar adalah mengeluarkan setiap huruf dari makhrajnya dengan jelas tanpa tambahan dengung. Hukum ini terjadi apabila setelah nun sukun atau tanwin terdapat salah satu dari enam huruf tenggorokan (halq): hamzah, ha' (هـ), 'ain, ha' (ح), ghain, dan kha', baik dalam satu kata maupun dua kata."
+    },
+    {
+      "title": "Hukum Idgham Bighunnah dan Bilaghunnah",
+      "titleArabic": "الْإِدْغَامُ بِغُنَّةٍ وَبِغَيْرِ غُنَّةٍ",
+      "arabic": "الْإِدْغَامُ إِدْخَالُ حَرْفٍ سَاكِنٍ فِي حَرْفٍ مُتَحَرِّكٍ بِحَيْثُ يَصِيرَانِ حَرْفًا وَاحِدًا مُشَدَّدًا، وَحُرُوفُهُ سِتَّةٌ مَجْمُوعَةٌ فِي «يَرْمَلُونَ»، وَيُشْتَرَطُ كَوْنُهُ مِنْ كِلْمَتَيْنِ؛ فَإِنْ كَانَا فِي كِلْمَةٍ وَجَبَ الْإِظْهَارُ الْمُطْلَقُ كَـ«دُنْيَا». وَيَنْقَسِمُ إِلَى إِدْغَامٍ بِغُنَّةٍ عِنْدَ «يَنْمُو»، وَإِدْغَامٍ بِغَيْرِ غُنَّةٍ عِنْدَ اللَّامِ وَالرَّاءِ.",
+      "translation": "Idgham adalah memasukkan huruf sukun ke dalam huruf berharakat sehingga keduanya menjadi satu huruf yang bertasydid. Hurufnya ada enam yang terhimpun dalam 'Yarmaluna' (ي، ر، م، ل، و، ن), dengan syarat pertemuan terjadi dalam dua kata; apabila dalam satu kata maka wajib dibaca idzhar mutlaq seperti kata 'dunya'. Idgham terbagi menjadi idgham bighunnah (dengan dengung) ketika bertemu huruf 'Yanmu' (ي، ن، م، و), dan idgham bilaghunnah (tanpa dengung) ketika bertemu huruf lam dan ra'."
+    },
+    {
+      "title": "Hukum Iqlab",
+      "titleArabic": "الْإِقْلَابُ",
+      "arabic": "الْإِقْلَابُ لُغَةً تَحْوِيلُ الشَّيْءِ عَنْ وَجْهِهِ، وَاصْطِلَاحًا قَلْبُ النُّونِ السَّاكِنَةِ أَوِ التَّنْوِينِ مِيمًا مُخْفَاةً عِنْدَ الْبَاءِ مَعَ مُرَاعَاةِ الْغُنَّةِ، وَحَرْفُهُ وَاحِدٌ وَهُوَ الْبَاءُ الْمُوَحَّدَةُ فِي كِلْمَةٍ أَوْ كِلْمَتَيْنِ، نَحْوُ: ﴿أَنْبِئْهُمْ﴾ وَ﴿سَمِيعٌ بَصِيرٌ﴾.",
+      "translation": "Iqlab secara bahasa adalah membalikkan sesuatu dari wujud asalnya. Secara istilah, iqlab adalah mengubah bunyi nun sukun atau tanwin menjadi mim yang disamarkan ketika bertemu huruf ba' disertai dengung (ghunnah). Hurufnya hanya satu yaitu ba' (ب), baik dalam satu kata maupun dua kata, seperti lafaz 'anbi'hum' dan 'sami'un bashir'."
+    },
+    {
+      "title": "Hukum Ikhfa' Haqiqi",
+      "titleArabic": "الْإِخْفَاءُ الْحَقِيقِيُّ",
+      "arabic": "الْإِخْفَاءُ هُوَ النُّطْقُ بِالْحَرْفِ بِحَالَةٍ بَيْنَ الْإِظْهَارِ وَالْإِدْغَامِ عَارِيًا عَنِ التَّشْدِيدِ مَعَ بَقَاءِ الْغُنَّةِ فِي الْحَرْفِ الْأَوَّلِ، وَيَقَعُ عِنْدَ الْحُرُوفِ الْخَمْسَةَ عَشَرَ الْبَاقِيَةِ الْمَجْمُوعَةِ فِي أَوَائِلِ كَلِمِ هٰذَا الْبَيْتِ: «صِفْ ذَا ثَنَا كَمْ جَادَ شَخْصٌ قَدْ سَمَا * دُمْ طَيِّبًا زِدْ فِي تُقًى ضَعْ ظَالِمَا».",
+      "translation": "Ikhfa' adalah mengucapkan huruf dalam keadaan antara idzhar dan idgham tanpa tasydid disertai tetapnya dengung pada huruf pertama. Hukum ini terjadi apabila nun sukun atau tanwin bertemu lima belas huruf sisa yang terhimpun pada awal kata bait syair berikut: 'Shif dza tsana kam jada syakhshun qad sama * dum thayyiban zid fi tuqan dha' zhalima' (ص، ذ، ث، ك، ج، ش، ق، س، د، ط، ز، ف، ت، ض، ظ)."
+    },
+    {
+      "title": "Hukum Mim dan Nun Bertasydid",
+      "titleArabic": "أَحْكَامُ الْمِيمِ وَالنُّونِ الْمُشَدَّدَتَيْنِ",
+      "arabic": "يَجِبُ إِظْهَارُ الْغُنَّةِ فِي الْمِيمِ وَالنُّونِ إِذَا كَانَتَا مُشَدَّدَتَيْنِ بِمِقْدَارِ حَرَكَتَيْنِ سَوَاءٌ أَكَانَتَا وَسَطًا أَمْ طَرَفًا فِي اسْمٍ أَوْ فِعْلٍ أَوْ حَرْفٍ، نَحْوُ: ﴿إِنَّ﴾ وَ﴿ثُمَّ﴾ وَ﴿مِنَ الْجِنَّةِ وَالنَّاسِ﴾، وَيُسَمَّى كُلٌّ مِنْهُمَا حَرْفَ غُنَّةٍ مُشَدَّدًا.",
+      "translation": "Wajib menampakkan suara dengung (ghunnah) pada huruf mim dan nun apabila keduanya bertasydid dengan kadar panjang dua harakat, baik berada di tengah maupun di akhir kata, dalam isim, fi'il, maupun huruf, seperti lafaz 'inna', 'tsumma', dan 'minal jinnati wan-nas'. Masing-masing dari keduanya dinamakan harf ghunnah musyaddad."
+    },
+    {
+      "title": "Hukum Mim Mati",
+      "titleArabic": "أَحْكَامُ الْمِيمِ السَّاكِنَةِ",
+      "arabic": "لِلْمِيمِ السَّاكِنَةِ قَبْلَ حُرُوفِ الْهِجَاءِ ثَلَاثَةُ أَحْكَامٍ: الْأَوَّلُ الْإِخْفَاءُ الشَّفَوِيُّ عِنْدَ الْبَاءِ مَعَ الْغُنَّةِ. وَالثَّانِي الْإِدْغَامُ الصَّغِيرُ أَوْ إِدْغَامُ الْمِثْلَيْنِ عِنْدَ الْمِيمِ مَعَ الْغُنَّةِ. وَالثَّالِثُ الْإِظْهَارُ الشَّفَوِيُّ عِنْدَ بَقِيَّةِ الْحُرُوفِ، وَيَتَأَكَّدُ عِنْدَ الْوَاوِ وَالْفَاءِ لِاتِّحَادِ الْمَخْرَجِ أَوْ قُرْبِهِ.",
+      "translation": "Mim sukun apabila bertemu huruf hijaiyah memiliki tiga hukum: pertama, ikhfa' syafawi apabila bertemu huruf ba' disertai ghunnah; kedua, idgham shaghir atau idgham mitslain apabila bertemu huruf mim disertai ghunnah; ketiga, idzhar syafawi apabila bertemu sisa huruf lainnya, dan penjelasannya lebih ditekankan ketika bertemu wawu dan fa' karena kesamaan atau kedekatan makhraj."
+    },
+    {
+      "title": "Hukum Lam Ta'rif (Qamariyyah dan Syamsiyyah)",
+      "titleArabic": "حُكْمُ لَامِ أَلِ التَّعْرِيفِ",
+      "arabic": "لِلَامِ أَلِ التَّعْرِيفِ حَالَتَانِ قَبْلَ الْحُرُوفِ: الْإِظْهَارُ الْقَمَرِيُّ عِنْدَ أَرْبَعَةَ عَشَرَ حَرْفًا يَجْمَعُهَا قَوْلُكَ: «ابْغِ حَجَّكَ وَخَفْ عَقِيمَهُ»، وَالْإِدْغَامُ الشَّمْسِيُّ عِنْدَ الْأَرْبَعَةَ عَشَرَ حَرْفًا الْبَاقِيَةِ الْمَجْمُوعَةِ فِي أَوَائِلِ كَلِمِ: «طِبْ ثُمَّ صِلْ رَحِمًا تَفُزْ ضِفْ ذَا نِعَمْ * دَعْ سُوءَ ظَنٍّ زُرْ شَرِيفًا لِلْكَرَمْ».",
+      "translation": "Lam ta'rif (alif lam) memiliki dua keadaan sebelum huruf hijaiyah: pertama, idzhar qamari apabila bertemu empat belas huruf yang terhimpun dalam 'Ibghi hajjaka wa khaf 'aqimahu'; kedua, idgham syamsi apabila bertemu empat belas huruf sisanya yang terhimpun dalam awal kata bait: 'Thib tsumma shil rahiman tafuz dhif dza ni'am * da' su'a zhannin zur syarifan lil-karam'."
+    },
+    {
+      "title": "Hukum Lam Fi'il, Lam Isim, Lam Harf, dan Lam Amr",
+      "titleArabic": "أَحْكَامُ لَامِ الْفِعْلِ وَالِاسْمِ وَالْحَرْفِ وَالْأَمْرِ",
+      "arabic": "لَامُ الْفِعْلِ السَّاكِنَةُ تُظْهَرُ مُطْلَقًا إِذَا وَقَعَتْ قَبْلَ غَيْرِ اللَّامِ وَالرَّاءِ نَحْوُ ﴿أَنْزَلْنَا﴾، وَتُدْغَمُ فِيهِمَا نَحْوُ ﴿قُلْ رَبِّ﴾ وَ﴿قُلْ لَكُمْ﴾. وَلَامُ الِاسْمِ تُظْهَرُ مُطْلَقًا نَحْوُ ﴿سُلْطَانٍ﴾. وَلَامُ الْحَرْفِ فِي «هَلْ» وَ«بَلْ» تُدْغَمُ فِي اللَّامِ وَالرَّاءِ وَتُظْهَرُ فِي غَيْرِهِمَا. وَلَامُ الْأَمْرِ تُظْهَرُ مُطْلَقًا نَحْوُ ﴿وَلْيَتَلَطَّفْ﴾.",
+      "translation": "Lam fi'il yang sukun dibaca idzhar secara mutlak apabila berada sebelum selain huruf lam dan ra' seperti 'anzalna', dan di-idgham-kan kepada keduanya seperti 'qur-rabbi' dan 'qul-lakum'. Lam isim dibaca idzhar secara mutlak seperti 'sulthanin'. Lam harf pada kata 'hal' dan 'bal' di-idgham-kan pada lam dan ra' serta di-idzhar-kan pada selainnya. Adapun lam amr dibaca idzhar secara mutlak seperti 'walyatalaththaf'."
+    },
+    {
+      "title": "Hukum Idgham Mutamatsilain, Mutajanisain, dan Mutaqaribain",
+      "titleArabic": "الْمُتَمَاثِلَانِ وَالْمُتَجَانِسَانِ وَالْمُتَقَارِبَانِ",
+      "arabic": "إِذَا التَقَى حَرْفَانِ سَاكِنٌ فَمُتَحَرِّكٌ: فَإِنِ اتَّفَقَا مَخْرَجًا وَصِفَةً فَهُمَا مِثْلَانِ وَيَجِبُ الْإِدْغَامُ فِيهِمَا إِلَّا حَرْفَ الْمَدِّ، نَحْوُ ﴿اضْرِبْ بِعَصَاكَ﴾. وَإِنِ اتَّفَقَا مَخْرَجًا وَاخْتَلَفَا صِفَةً فَهُمَا مُتَجَانِسَانِ وَتُدْغَمُ فِيهِ مَوَاضِعُ مَخْصُوصَةٌ نَحْوُ ﴿قَدْ تَبَيَّنَ﴾. وَإِنْ تَقَارَبَا مَخْرَجًا وَصِفَةً فَهُمَا مُتَقَارِبَانِ كَالْقَافِ فِي الْكَافِ نَحْوُ ﴿أَلَمْ نَخْلُقْكُمْ﴾.",
+      "translation": "Apabila bertemu dua huruf yang pertama sukun dan kedua berharakat: jika keduanya sama dalam makhraj dan sifat maka disebut mitslain (mutamatsilain) dan wajib di-idgham-kan kecuali huruf mad, seperti 'idhrib-bi'ashaka'. Jika keduanya sama dalam makhraj namun berbeda sifat maka disebut mutajanisain dan di-idgham-kan pada tempat tertentu seperti 'qat-tabayyana'. Jika keduanya berdekatan dalam makhraj dan sifat maka disebut mutaqaribain, seperti qaf masuk ke kaf dalam 'alam nakhluqkum'."
+    },
+    {
+      "title": "Hukum Tafkhim dan Tarqiq pada Alif dan Lam Lafzul Jalalah",
+      "titleArabic": "التَّفْخِيمُ وَالتَّرْقِيقُ فِي الْأَلِفِ وَلَامِ الْجَلَالَةِ",
+      "arabic": "الْأَلِفُ الْمَدِّيَّةُ تَتْبَعُ مَا قَبْلَهَا تَفْخِيمًا وَتَرْقِيقًا؛ فَتُفَخَّمُ بَعْدَ حُرُوفِ الِاسْتِعْلَاءِ، وَتُرَقَّقُ بَعْدَ حُرُوفِ الِاسْتِفَالِ. أَمَّا لَامُ لَفْظِ الْجَلَالَةِ «اللّٰهِ» فَتُفَخَّمُ إِذَا سُبِقَتْ بِفَتْحٍ أَوْ ضَمٍّ نَحْوُ ﴿قَالَ اللّٰهُ﴾ وَ﴿عَبْدُ اللّٰهِ﴾، وَتُرَقَّقُ إِذَا سُبِقَتْ بِكَسْرٍ عَارِضٍ أَوْ أَصْلِيٍّ نَحْوُ ﴿بِسْمِ اللّٰهِ﴾.",
+      "translation": "Alif mad mengikuti huruf sebelumnya dalam hal tafkhim (tebal) dan tarqiq (tipis); ia dibaca tebal setelah huruf isti'la' dan dibaca tipis setelah huruf istifal. Adapun lam pada lafzul jalalah 'Allah' dibaca tebal apabila didahului harakat fathah atau dhammah seperti 'qalallahu' dan ''abdullahi', serta dibaca tipis apabila didahului harakat kasrah asli maupun 'aridh seperti 'bismillahi'."
+    },
+    {
+      "title": "Hukum Tafkhim dan Tarqiq pada Huruf Ra'",
+      "titleArabic": "أَحْكَامُ الرَّاءِ تَفْخِيمًا وَتَرْقِيقًا",
+      "arabic": "تُفَخَّمُ الرَّاءُ إِذَا كَانَتْ مَفْتُوحَةً أَوْ مَضْمُومَةً أَوْ سَاكِنَةً قَبْلَهَا فَتْحٌ أَوْ ضَمٌّ، أَوْ سَاكِنَةً بَعْدَ كَسْرٍ عَارِضٍ أَوْ بَعْدَ كَسْرٍ أَصْلِيٍّ وَبَعْدَهَا حَرْفُ اسْتِعْلَاءٍ غَيْرُ مَكْسُورٍ فِي كِلْمَتِهَا. وَتُرَقَّقُ إِذَا كَانَتْ مَكْسُورَةً، أَوْ سَاكِنَةً بَعْدَ كَسْرٍ أَصْلِيٍّ وَلَيْسَ بَعْدَهَا حَرْفُ اسْتِعْلَاءٍ، أَوْ سَاكِنَةً لِلْوَقْفِ بَعْدَ يَاءٍ سَاكِنَةٍ. وَيَجُوزُ الْوَجْهَانِ فِي نَحْوِ ﴿فِرْقٍ﴾ وَ﴿مِصْرَ﴾ وَ﴿الْقِطْرِ﴾.",
+      "translation": "Huruf ra' dibaca tafkhim apabila berharakat fathah, dhammah, sukun setelah fathah atau dhammah, sukun setelah kasrah 'aridh, atau sukun setelah kasrah asli yang diikuti huruf isti'la' tidak berharakat kasrah dalam satu kata. Ra' dibaca tarqiq apabila berharakat kasrah, sukun setelah kasrah asli tanpa diikuti huruf isti'la', atau sukun karena waqaf setelah ya' sukun. Boleh dibaca tebal maupun tipis pada kata tertentu seperti 'firqin', 'mishra' (saat waqaf), dan 'al-qithr' (saat waqaf)."
+    },
+    {
+      "title": "Pengertian Mad dan Mad Asli (Thabi'i)",
+      "titleArabic": "الْمَدُّ الْأَصْلِيُّ وَالطَّبِيعِيُّ",
+      "arabic": "الْمَدُّ هُوَ إِطَالَةُ الصَّوْتِ بِحَرْفٍ مِنْ حُرُوفِ الْمَدِّ الثَّلَاثَةِ أَوِ اللِّينِ، وَالْقَصْرُ إِثْبَاتُ حَرْفِ الْمَدِّ مِنْ غَيْرِ زِيَادَةٍ فِيهِ. فَالْمَدُّ الْأَصْلِيُّ الطَّبِيعِيُّ هُوَ الَّذِي لَا تَقُومُ ذَاتُ الْحَرْفِ إِلَّا بِهِ وَلَا يَتَوَقَّفُ عَلَى سَبَبٍ مِنْ هَمْزٍ أَوْ سُكُونٍ، وَيُمَدُّ بِمِقْدَارِ حَرَكَتَيْنِ وُجُوبًا، نَحْوُ: ﴿قَالَ﴾ وَ﴿يَقُولُ﴾ وَ﴿قِيلَ﴾.",
+      "translation": "Mad adalah memanjangkan suara pada salah satu dari tiga huruf mad atau huruf lin, sedangkan qashr adalah menetapkan huruf mad tanpa tambahan panjang. Mad asli (thabi'i) adalah mad yang dzat hurufnya tidak dapat tegak tanpanya dan tidak bergantung pada sebab hamzah atau sukun; panjangnya wajib dua harakat, seperti lafaz 'qala', 'yaqulu', dan 'qila'."
+    },
+    {
+      "title": "Mad Wajib Muttashil dan Mad Jaiz Munfashil",
+      "titleArabic": "الْمَدُّ الْوَاجِبُ الْمُتَّصِلُ وَالْمَدُّ الْجَائِزُ الْمُنْفَصِلُ",
+      "arabic": "الْمَدُّ الْفَرْعِيُّ هُوَ الْمَدُّ الزَّائِدُ عَلَى الْمَدِّ الطَّبِيعِيِّ بِسَبَبِ هَمْزٍ أَوْ سُكُونٍ. فَالْوَاجِبُ الْمُتَّصِلُ أَنْ يَقَعَ حَرْفُ الْمَدِّ وَالْهَمْزُ بَعْدَهُ فِي كِلْمَةٍ وَاحِدَةٍ، نَحْوُ ﴿جَاءَ﴾ وَ﴿السَّمَاءِ﴾، وَيُمَدُّ أَرْبَعَ أَوْ خَمْسَ حَرَكَاتٍ. وَالْجَائِزُ الْمُنْفَصِلُ أَنْ يَكُونَ حَرْفُ الْمَدِّ فِي آخِرِ كِلْمَةٍ وَالْهَمْزُ فِي أَوَّلِ الْكِلْمَةِ الَّتِي تَلِيهَا، نَحْوُ ﴿بِمَا أُنْزِلَ﴾، وَيُمَدُّ أَرْبَعَ أَوْ خَمْسَ حَرَكَاتٍ مِنْ طَرِيقِ الشَّاطِبِيَّةِ.",
+      "translation": "Mad far'i adalah mad yang melebihi ukuran mad thabi'i karena adanya sebab hamzah atau sukun. Mad wajib muttashil terjadi apabila huruf mad dan hamzah sesudahnya berada dalam satu kata, seperti 'ja'a' dan 'as-sama'i', dengan panjang empat atau lima harakat. Mad jaiz munfashil terjadi apabila huruf mad berada di akhir kata dan hamzah berada di awal kata berikutnya, seperti 'bima unzila', dengan panjang empat atau lima harakat menurut jalur Asy-Syathibiyyah."
+    },
+    {
+      "title": "Mad Badal dan Mad Shilah",
+      "titleArabic": "مَدُّ الْبَدَلِ وَمَدُّ الصِّلَةِ",
+      "arabic": "مَدُّ الْبَدَلِ هُوَ أَنْ يَتَقَدَّمَ الْهَمْزُ عَلَى حَرْفِ الْمَدِّ وَلَيْسَ بَعْدَهُ هَمْزٌ وَلَا سُكُونٌ، نَحْوُ ﴿آمَنُوا﴾ وَ﴿أُوتُوا﴾ وَ﴿إِيمَانًا﴾، وَمِقْدَارُهُ حَرَكَتَانِ. وَمَدُّ الصِّلَةِ يَكُونُ فِي هَاءِ الضَّمِيرِ الْمُفْرَدِ الْمُذَكَّرِ الْغَائِبِ الْوَاقِعَةِ بَيْنَ مُتَحَرِّكَيْنِ؛ فَإِنْ لَمْ يَكُنْ بَعْدَهَا هَمْزٌ فَصِلَةٌ صُغْرَى بِحَرَكَتَيْنِ، وَإِنْ كَانَ بَعْدَهَا هَمْزٌ فَصِلَةٌ كُبْرَى بِأَرْبَعِ أَوْ خَمْسِ حَرَكَاتٍ.",
+      "translation": "Mad badal adalah apabila hamzah mendahului huruf mad dan tidak ada hamzah maupun sukun sesudahnya, seperti 'amanu', 'utu', dan 'imanan'; kadarnya dua harakat. Mad shilah terjadi pada ha' dhamir tunggal maskulin orang ketiga yang diapit dua huruf berharakat; jika tidak diikuti hamzah maka disebut shilah shughra sepanjang dua harakat, dan jika diikuti hamzah maka disebut shilah kubra sepanjang empat atau lima harakat."
+    },
+    {
+      "title": "Mad 'Aridh Lissukun dan Mad Lin",
+      "titleArabic": "الْمَدُّ الْعَارِضُ لِلسُّكُونِ وَمَدُّ اللِّينِ",
+      "arabic": "الْمَدُّ الْعَارِضُ لِلسُّكُونِ هُوَ أَنْ يَقَعَ بَعْدَ حَرْفِ الْمَدِّ سُكُونٌ عَارِضٌ لِأَجْلِ الْوَقْفِ نَحْوُ ﴿الْعَالَمِينَ﴾ وَ﴿تَعْلَمُونَ﴾، وَيَجُوزُ فِيهِ الْقَصْرُ حَرَكَتَانِ وَالتَّوَسُّطُ أَرْبَعٌ وَالْإِشْبَاعُ سِتٌّ. وَمَدُّ اللِّينِ أَنْ يَقَعَ السُّكُونُ الْعَارِضُ بَعْدَ الْوَاوِ أَوِ الْيَاءِ السَّاكِنَتَيْنِ الْمَفْتُوحِ مَا قَبْلَهُمَا نَحْوُ ﴿خَوْفٍ﴾ وَ﴿الْبَيْتِ﴾، وَيَجُوزُ فِيهِ الْأَوْجُهُ الثَّلَاثَةُ كَالْعَارِضِ.",
+      "translation": "Mad 'aridh lissukun adalah apabila setelah huruf mad terdapat sukun yang bersifat sementara karena waqaf, seperti 'al-'alamin' dan 'ta'lamun'; padanya boleh dibaca qashr (dua harakat), tawassuth (empat harakat), dan isyba' (enam harakat). Mad lin adalah apabila sukun karena waqaf jatuh setelah huruf wawu atau ya' sukun yang didahului harakat fathah, seperti 'khauf' dan 'al-bait', yang juga boleh dibaca dengan tiga pilihan panjang sebagaimana mad 'aridh."
+    },
+    {
+      "title": "Mad Lazim Kilmi Mutsaqqal dan Mukhaffaf",
+      "titleArabic": "الْمَدُّ اللَّازِمُ الْكَلِمِيُّ الْمُثَقَّلُ وَالْمُخَفَّفُ",
+      "arabic": "الْمَدُّ اللَّازِمُ الْكَلِمِيُّ هُوَ أَنْ يَقَعَ بَعْدَ حَرْفِ الْمَدِّ حَرْفٌ سَاكِنٌ سُكُونًا أَصْلِيًّا فِي كِلْمَةٍ وَاحِدَةٍ؛ فَإِنْ أُدْغِمَ مَا بَعْدَهُ فَمُثَقَّلٌ نَحْوُ ﴿وَلَا الضَّالِّينَ﴾ وَ﴿الطَّامَّةُ﴾، وَإِنْ لَمْ يُدْغَمْ فَمُخَفَّفٌ نَحْوُ ﴿آلْآنَ﴾، وَيُمَدُّ سِتَّ حَرَكَاتٍ لُزُومًا فِي الْحَالَتَيْنِ.",
+      "translation": "Mad lazim kilmi terjadi apabila setelah huruf mad terdapat huruf sukun asli dalam satu kata; jika huruf sukun tersebut di-idgham-kan (bertasydid) maka disebut mutsaqqal seperti 'waladh-dhallin' dan 'ath-thammah', sedangkan jika tidak di-idgham-kan maka disebut mukhaffaf seperti 'al-ana'. Keduanya wajib dipanjangkan enam harakat."
+    },
+    {
+      "title": "Mad Lazim Harfi Mutsaqqal dan Mukhaffaf",
+      "titleArabic": "الْمَدُّ اللَّازِمُ الْحَرْفِيُّ الْمُثَقَّفُ وَالْمُخَفَّفُ",
+      "arabic": "الْمَدُّ اللَّازِمُ الْحَرْفِيُّ يَقَعُ فِي فَوَاتِحِ السُّوَرِ فِي الْحُرُوفِ الَّتِي هِجَاؤُهَا عَلَى ثَلَاثَةِ أَحْرُفٍ أَوْسَطُهَا حَرْفُ مَدٍّ، وَتَجْمَعُهَا عِبَارَةُ «كَمْ عَسَلْ نَقَصَ»؛ فَإِنْ أُدْغِمَ آخِرُهُ فِيمَا بَعْدَهُ فَمُثَقَّلٌ نَحْوُ الَّلامِ فِي ﴿الم﴾، وَإِنْ لَمْ يُدْغَمْ فَمُخَفَّفٌ نَحْوُ ﴿ص﴾ وَ﴿ق﴾، وَمِقْدَارُهُ سِتُّ حَرَكَاتٍ إِلَّا الْعَيْنَ فَفِيهَا الْإِشْبَاعُ وَالتَّوَسُّطُ.",
+      "translation": "Mad lazim harfi terdapat pada pembuka surah (fawatih as-suwar) pada huruf-huruf yang ejaannya terdiri atas tiga huruf dengan huruf tengah berupa huruf mad, yang terhimpun dalam ungkapan 'Kam 'asal naqasha' (ك، م، ع، س، ل، ن، ق، ص); jika huruf akhirnya di-idgham-kan kepada huruf sesudahnya maka disebut mutsaqqal seperti lam pada 'Alif Lam Mim', dan jika tidak di-idgham-kan maka disebut mukhaffaf seperti 'Shad' dan 'Qaf'. Panjangnya enam harakat, kecuali huruf 'ain yang boleh dibaca enam atau empat harakat."
+    },
+    {
+      "title": "Mad 'Iwadh, Mad Tamkin, dan Mad Farq",
+      "titleArabic": "مَدُّ الْعِوَضِ وَمَدُّ التَّمْكِينِ وَمَدُّ الْفَرْقِ",
+      "arabic": "مَدُّ الْعِوَضِ هُوَ الْوَقْفُ عَلَى تَنْوِينِ النَّصْبِ بِأَلِفٍ عِوَضًا عَنِ التَّنْوِينِ بِقَدْرِ حَرَكَتَيْنِ نَحْوُ ﴿عَلِيمًا حَكِيمًا﴾، بِخِلَافِ تَاءِ التَّأْنِيثِ الْمَرْبُوطَةِ فَيُوقَفُ عَلَيْهَا بِالْهَاءِ. وَمَدُّ التَّمْكِينِ نَحْوُ ﴿حُيِّيتُمْ﴾ وَ﴿الَّذِي يُوَسْوِسُ﴾ بِمِقْدَارِ حَرَكَتَيْنِ. وَمَدُّ الْفَرْقِ هُوَ مَدُّ هَمْزَةِ الِاسْتِفْهَامِ الدَّاخِلَةِ عَلَى هَمْزَةِ الْوَصْلِ لِلتَّفْرِقَةِ بَيْنَ الِاسْتِفْهَامِ وَالْخَبَرِ نَحْوُ ﴿آللّٰهُ أَذِنَ لَكُمْ﴾، وَيُمَدُّ سِتَّ حَرَكَاتٍ إِبْدَالًا أَوْ يُسَهَّلُ.",
+      "translation": "Mad 'iwadh adalah berhenti pada tanwin fathah dengan menggantinya menjadi alif sepanjang dua harakat seperti 'aliman hakima', berbeda dengan ta' marbuthah yang diwaqafkan menjadi ha' sukun. Mad tamkin terjadi pada pertemuan dua ya' atau dua wawu seperti 'huyyitum' dan 'alladzi yuwaswisu' dengan panjang dua harakat. Sedangkan mad farq adalah pemanjangan hamzah istifham yang masuk pada hamzah washal untuk membedakan kalimat tanya dan berita seperti 'allahu adzina lakum', dengan panjang enam harakat (ibdal) atau dibaca tashil."
+    },
+    {
+      "title": "Pengertian Waqf dan Ibtida' serta Pembagian Waqf",
+      "titleArabic": "الْوَقْفُ وَالِابْتِدَاءُ وَأَقْسَامُ الْوَقْفِ",
+      "arabic": "الْوَقْفُ قَطْعُ الصَّوْتِ عَلَى الْكَلِمَةِ زَمَنًا يَتَنَفَّسُ فِيهِ عَادَةً بِنِيَّةِ اسْتِئْنَافِ الْقِرَاءَةِ. وَيَنْقَسِمُ الْوَقْفُ الِاخْتِيَارِيُّ إِلَى أَرْبَعَةِ أَقْسَامٍ: تَامٍّ، وَكَافٍ، وَحَسَنٍ، وَقَبِيحٍ. فَالْوَقْفُ التَّامُّ مَا تَمَّ لَفْظُهُ وَمَعْنَاهُ وَلَمْ يَتَعَلَّقْ بِمَا بَعْدَهُ. وَالْكَافِي مَا تَمَّ لَفْظُهُ وَتَعَلَّقَ مَعْنًى. وَالْحَسَنُ مَا تَمَّ لَفْظًا وَلَهُ تَعَلُّقٌ لَفْظِيٌّ وَمَعْنَوِيٌّ. وَالْقَبِيحُ مَا لَمْ يَتِمَّ كَلَامُهُ أَوْ أَوْهَمَ مَعْنًى فَاسِدًا وَلَا يَجُوزُ تَعَمُّدُهُ إِلَّا لِضَرُورَةٍ.",
+      "translation": "Waqaf adalah memutus suara pada suatu kata selama waktu bernapas secara wajar dengan niat melanjutkan bacaan. Waqaf ikhtiyari terbagi menjadi empat: tam, kafi, hasan, dan qabih. Waqaf tam adalah berhenti pada kata yang sempurna lafaz dan maknanya serta tidak memiliki kaitan dengan ayat sesudahnya. Waqaf kafi adalah sempurna lafaznya namun masih terkait maknanya dengan kata sesudahnya. Waqaf hasan adalah berhenti pada ungkapan yang dapat dipahami maknanya namun masih terkait lafaz dan makna dengan sesudahnya. Waqaf qabih adalah berhenti pada tempat yang belum sempurna susunan kalimatnya atau menimbulkan makna yang rusak, sehingga tidak boleh disengaja kecuali karena darurat."
+    },
+    {
+      "title": "Hukum Saktah, Isymam, dan Raum",
+      "titleArabic": "السَّكْتُ وَالْإِشْمَامُ وَالرَّوْمُ",
+      "arabic": "السَّكْتُ هُوَ قَطْعُ الصَّوْتِ زَمَنًا يَسِيرًا دُونَ زَمَنِ الْوَقْفِ مِنْ غَيْرِ تَنَفُّسٍ، وَثَبَتَ لِحَفْصٍ مِنْ طَرِيقِ الشَّاطِبِيَّةِ فِي أَرْبَعَةِ مَوَاضِعَ وَاجِبَةٍ: ﴿عِوَجَا * قَيِّمًا﴾، وَ﴿مَرْقَدِنَا * هٰذَا﴾، وَ﴿مَنْ * رَاقٍ﴾، وَ﴿بَلْ * رَانَ﴾. وَالرَّوْمُ الْإِتْيَانُ بِبَعْضِ الْحَرَكَةِ بِصَوْتٍ خَفِيٍّ عِنْدَ الْوَقْفِ فِي الْمَضْمُومِ وَالْمَكْسُورِ. وَالْإِشْمَامُ ضَمُّ الشَّفَتَيْنِ بَعْدَ الْإِسْكَانِ إِشَارَةً إِلَى الضَّمِّ مِنْ غَيْرِ صَوْتٍ، وَوَقَعَ فِي وَسَطِ الْقُرْآنِ فِي ﴿لَا تَأْمَنَّا﴾.",
+      "translation": "Saktah adalah memutus suara sejenak lebih singkat dari waktu waqaf tanpa mengambil napas; dalam riwayat Hafsh jalur Asy-Syathibiyyah terdapat empat tempat wajib saktah yaitu: ''iwaja * qayyiman', 'marqadina * hadza', 'man * raq', dan 'bal * rana'. Raum adalah menyuarakan sebagian harakat dengan suara lirih saat waqaf pada huruf berharakat dhammah dan kasrah. Sedangkan isymam adalah memonyongkan dua bibir setelah mensukunkan huruf sebagai isyarat harakat dhammah tanpa suara, dan terjadi di tengah kata pada lafaz 'la ta'manna'."
+    },
+    {
+      "title": "Hukum Al-Maqthu' wa Al-Mawshul serta Ta' Ta'nits",
+      "titleArabic": "الْمَقْطُوعُ وَالْمَوْصُولُ وَتَاءُ التَّأْنِيثِ",
+      "arabic": "يَجِبُ عَلَى الْقَارِئِ مَعْرِفَةُ مَا رُسِمَ فِي الْمَصَاحِفِ الْعُثْمَانِيَّةِ مَقْطُوعًا أَوْ مَوْصُولًا، نَحْوُ «أَنْ لَا» وَ«أَلَّا» وَ«فِي مَا» وَ«فِيمَا»؛ لِأَنَّ الْوَقْفَ يَتْبَعُ الرَّسْمَ عِنْدَ الِاضْطِرَارِ أَوِ الِاخْتِبَارِ. وَكَذٰلِكَ تَاءُ التَّأْنِيثِ الَّتِي رُسِمَتْ تَاءً مَبْسُوطَةً (ت) فِي نَحْوِ «رَحْمَت» وَ«نِعْمَت» وَ«سُنَّت» يُوقَفُ عَلَيْهَا بِالتَّاءِ تَبَعًا لِلرَّسْمِ، بِخِلَافِ الْمَرْبُوطَةِ (ة) فَيُوقَفُ عَلَيْهَا بِالْهَاءِ.",
+      "translation": "Pembaca wajib mengetahui lafaz-lafaz dalam mushaf Utsmani yang ditulis terpisah (maqthu') atau bersambung (mawshul), seperti 'an la' dan 'alla', serta 'fi ma' dan 'fima', karena cara waqaf mengikuti rasm mushaf saat darurat atau ujian bacaan. Demikian pula ta' ta'nits yang ditulis dengan ta' terbuka (ت) pada kata tertentu seperti 'rahmat', 'ni'mat', dan 'sunnat' diwaqafkan dengan bunyi ta' mengikuti rasm, berbeda dengan ta' marbuthah (ة) yang diwaqafkan dengan bunyi ha'."
+    },
+    {
+      "title": "Hukum Hamzah Washal dan Hamzah Qatha'",
+      "titleArabic": "هَمْزَةُ الْوَصْلِ وَهَمْزَةُ الْقَطْعِ",
+      "arabic": "هَمْزَةُ الْوَصْلِ هِيَ الَّتِي تَثْبُتُ فِي الِابْتِدَاءِ وَتَسْقُطُ فِي الدَّرْجِ، وَتُحَرَّكُ عِنْدَ الِابْتِدَاءِ بِهَا فِي «أَلْ» بِالْفَتْحِ، وَفِي الْأَسْمَاءِ السَّمَاعِيَّةِ وَالْمَصَادِرِ بِالْكَسْرِ، وَفِي الْأَفْعَالِ بِالضَّمِّ إِنْ كَانَ ثَالِثُ الْفِعْلِ مَضْمُومًا ضَمًّا لَازِمًا وَبِالْكَسْرِ إِنْ كَانَ مَفْتُوحًا أَوْ مَكْسُورًا أَوْ مَضْمُومًا ضَمًّا عَارِضًا. أَمَّا هَمْزَةُ الْقَطْعِ فَتَثْبُتُ فِي الِابْتِدَاءِ وَالْوَصْلِ مُطْلَقًا.",
+      "translation": "Hamzah washal adalah hamzah yang dibaca ketika memulai bacaan dan gugur ketika disambung dengan kata sebelumnya. Saat memulai bacaan dengannya, pada 'al' berharakat fathah, pada isim-isim sima'i dan mashdar berharakat kasrah, dan pada fi'il berharakat dhammah jika huruf ketiganya berharakat dhammah asli, serta berharakat kasrah jika huruf ketiganya berharakat fathah, kasrah, atau dhammah 'aridh. Adapun hamzah qatha' tetap terbaca baik di awal maupun di tengah sambungan secara mutlak."
+    },
+    {
+      "title": "Khatimah Kitab",
+      "titleArabic": "الْخَاتِمَةُ",
+      "arabic": "هٰذَا آخِرُ مَا يَسَّرَ اللّٰهُ تَعَالَى جَمْعَهُ فِي هٰذَا الْكِتَابِ مِنْ أَحْكَامِ التَّجْوِيدِ وَقَوَاعِدِ الْأَدَاءِ. نَسْأَلُ اللّٰهَ الْكَرِيمَ أَنْ يَنْفَعَ بِهِ طَلَبَةَ الْعِلْمِ وَقُرَّاءَ الْقُرْآنِ الْعَظِيمِ، وَأَنْ يَجْعَلَهُ خَالِصًا لِوَجْهِهِ الْكَرِيمِ، وَصَلَّى اللّٰهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ، وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِينَ.",
+      "translation": "Inilah akhir dari apa yang dimudahkan oleh Allah Ta'ala untuk dihimpun dalam kitab ini berupa hukum-hukum tajwid dan kaidah-kaidah pengucapan Al-Qur'an. Kami memohon kepada Allah Yang Maha Pemurah agar menjadikan kitab ini bermanfaat bagi para penuntut ilmu dan pembaca Al-Qur'an al-'Azhim, serta menjadikannya ikhlas karena wajah-Nya Yang Mulia. Semoga shalawat Allah senantiasa tercurah kepada junjungan kita Nabi Muhammad, keluarga, dan seluruh sahabatnya. Segala puji bagi Allah Tuhan semesta alam."
+    }
+  ]
+}
