@@ -1,0 +1,326 @@
+{
+  "profile": {
+    "name": "I'anat al-Talibin 'ala Hall Alfaz Fath al-Mu'in (Syarah Fathul Mu'in)",
+    "originalTitle": "إعانة الطالبين على حل ألفاظ فتح المعين",
+    "author": "Al-Sayyid Abu Bakr (Bakri) 'Utsman bin Muhammad Syatha al-Dimyathi al-Syafi'i (Pensyarah) atas Matan Syekh Zayn al-Din Ahmad bin 'Abd al-'Aziz al-Malibari",
+    "field": "Fiqih (Madzhab Syafi'i)",
+    "about": "Kitab I'anat al-Talibin adalah salah satu kitab hasyiyah (komentar mendalam) paling otoritatif dalam madzhab Syafi'i yang menguraikan makna lafaz-lafaz dan hukum fiqih dalam kitab Fath al-Mu'in karya Syekh Zayn al-Din al-Malibari. Petikan naskah yang disertakan berasal dari bagian Bab Shalat al-Jama'ah, khususnya pembahasan hukum bermakmum kepada imam yang makruh seperti orang fasiq, ahli bid'ah, atau anak zina, perbandingan tarjih antara Imam al-Subki dan Imam Ibn Hajar al-Haytami, serta pasal Tatimmah tentang udzur-udzur yang memperbolehkan meninggalkan jama'ah dan Jum'at seperti hujan yang membasahi pakaian dan lumpur yang parah. Kitab ini merangkum pendapat mu'tamad madzhab Syafi'i dengan menukil ulama muta'akhkhirin seperti al-Ramli, Ibn Hajar al-Haytami, al-Khatib al-Syarbini, al-Kurdi, dan al-Syarqawi. Di lingkungan pesantren Nusantara, kitab ini menjadi rujukan utama tingkat menengah atas dalam kajian fiqih ibadah, mu'amalah, munakahat, dan jinayat. Sebagaimana ciri khas Fath al-Mu'in, sistematikanya dimulai dari Bab Shalat yang memuat Thaharah di dalam syarat sah shalat, kemudian Zakat, Puasa, Mu'amalah, Nikah, hingga Peradilan dan Kemerdekaan Budak.",
+    "authorBorn": "1266 H / 1850 M di Mekkah al-Mukarramah (Sayyid Bakri Syatha)",
+    "authorDied": "1310 H / 1893 M di Mekkah al-Mukarramah (Sayyid Bakri Syatha; pengarang matan al-Malibari wafat 987 H / 1579 M)",
+    "authorCentury": "Abad ke-13/14 H (Pensyarah) dan Abad ke-10 H (Pengarang Matan)"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah Pengarang",
+      "titleArabic": "مُقَدِّمَةُ الْمُؤَلِّفِ",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ. اَلْحَمْدُ لِلّٰهِ الَّذِيْ هَدَانَا لِهٰذَا وَمَا كُنَّا لِنَهْتَدِيَ لَوْلَا أَنْ هَدَانَا اللّٰهُ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى سَيِّدِنَا مُحَمَّدٍ رَسُوْلِ اللّٰهِ، وَعَلَى آلِهِ وَصَحْبِهِ وَمَنْ وَالَاهُ. وَبَعْدُ: فَهٰذَا شَرْحٌ مُفِيْدٌ عَلَى كِتَابِي الْمُسَمَّى بِـ«قُرَّةِ الْعَيْنِ بِمُهِمَّاتِ الدِّيْنِ» يُبَيِّنُ الْمُرَادَ وَيُتَمِّمُ الْمُفَادَ وَيُحَصِّلُ الْمَقَاصِدَ وَيُبْرِزُ الْفَوَائِدَ، وَسَمَّيْتُهُ بِـ«فَتْحِ الْمُعِيْنِ بِشَرْحِ قُرَّةِ الْعَيْنِ بِمُهِمَّاتِ الدِّيْنِ».",
+      "translation": "Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah yang telah memberi petunjuk kepada kami menuju jalan ini, dan tidaklah kami akan mendapat petunjuk sekiranya Allah tidak memberi petunjuk kepada kami. Shalawat dan salam semoga tercurah kepada junjungan kita Nabi Muhammad utusan Allah, beserta keluarga, sahabat, dan orang-orang yang mengikutinya. Amma ba'du: Inilah syarah yang bermanfaat atas kitabku yang berjudul Qurrat al-'Ayn bi-Muhimmat al-Din, yang menjelaskan maksudnya, menyempurnakan faedahnya, menghasilkan tujuannya, dan menampakkan mutiara ilmunya; dan aku menamainya Fath al-Mu'in bi-Syarh Qurrat al-'Ayn bi-Muhimmat al-Din."
+    },
+    {
+      "title": "Bab Shalat: Definisi dan Hukum Meninggalkan Shalat",
+      "titleArabic": "بَابُ الصَّلَاةِ وَحُكْمُ تَارِكِهَا",
+      "arabic": "اَلصَّلَاةُ شَرْعًا أَقْوَالٌ وَأَفْعَالٌ مَخْصُوْصَةٌ مُفْتَتَحَةٌ بِالتَّكْبِيْرِ مُخْتَتَمَةٌ بِالتَّسْلِيْمِ. وَيَجِبُ عَلَى وَلِيِّ الصَّبِيِّ الْمُمَيِّزِ أَنْ يَأْمُرَهُ بِالصَّلَاةِ لِسَبْعِ سِنِيْنَ وَيَضْرِبَهُ عَلَى تَرْكِهَا لِعَشْرٍ. وَمَنْ تَرَكَ صَلَاةً مَكْتُوْبَةً عَمْدًا بِلَا عُذْرٍ جَاحِدًا لِوُجُوْبِهَا كَفَرَ، وَإِنْ تَرَكَهَا كَسَلًا قُتِلَ حَدًّا إِنْ لَمْ يَتُبْ وَلَمْ يُحْكَمْ بِكُفْرِهِ.",
+      "translation": "Shalat menurut syara' adalah ucapan-ucapan dan perbuatan-perbuatan tertentu yang dimulai dengan takbir dan diakhiri dengan salam. Wajib bagi wali anak yang sudah mumayyiz untuk memerintahkannya shalat pada usia tujuh tahun dan memukulnya jika meninggalkannya pada usia sepuluh tahun. Barangsiapa meninggalkan shalat fardhu dengan sengaja tanpa udzur karena mengingkari kewajibannya maka ia kafir; namun jika ia meninggalkannya karena malas maka ia dijatuhi hukuman mati sebagai had jika tidak bertaubat, dan ia tidak dihukumi kafir."
+    },
+    {
+      "title": "Pasal: Syarat Wajib Shalat",
+      "titleArabic": "فَصْلٌ فِيْ شُرُوْطِ وُجُوْبِ الصَّلَاةِ",
+      "arabic": "إِنَّمَا تَجِبُ الصَّلَاةُ الْمَكْتُوْبَةُ عَلَى كُلِّ مُسْلِمٍ مُكَلَّفٍ أَيْ بَالِغٍ عَاقِلٍ طَاهِرٍ مِنْ حَيْضٍ وَنِفَاسٍ. فَلَا تَجِبُ عَلَى كَافِرٍ أَصْلِيٍّ وَلَا صَبِيٍّ وَلَا مَجْنُوْنٍ وَلَا مُغْمًى عَلَيْهِ وَلَا حَائِضٍ وَلَا نُفَسَاءَ، وَلَا قَضَاءَ عَلَيْهِمْ إِذَا زَالَتِ الْمَوَانِعُ إِلَّا الْمُرْتَدَّ وَالْمُتَعَدِّيَ بِسُكْرٍ.",
+      "translation": "Shalat fardhu hanyalah diwajibkan atas setiap Muslim yang mukallaf, yaitu baligh, berakal sehat, serta suci dari haid dan nifas. Maka shalat tidak wajib atas kafir asli, anak kecil, orang gila, orang pingsan, wanita haid, dan wanita nifas; dan tidak ada kewajiban qadha' bagi mereka apabila penghalang-penghalang tersebut telah hilang, kecuali orang yang murtad dan orang yang mabuk secara sengaja."
+    },
+    {
+      "title": "Pasal: Waktu-Waktu Shalat Fardhu",
+      "titleArabic": "فَصْلٌ فِيْ أَوْقَاتِ الصَّلَاةِ الْمَكْتُوْبَةِ",
+      "arabic": "أَوَّلُ وَقْتِ الظُّهْرِ زَوَالُ الشَّمْسِ وَآخِرُهُ مَصِيْرُ ظِلِّ كُلِّ شَيْءٍ مِثْلَهُ غَيْرَ ظِلِّ الِاسْتِوَاءِ. وَأَوَّلُ الْعَصْرِ الزِّيَادَةُ عَلَى الْمِثْلِ وَآخِرُهُ غُرُوْبُ الشَّمْسِ. وَوَقْتُ الْمَغْرِبِ مِنَ الْغُرُوْبِ إِلَى مَغِيْبِ الشَّفَقِ الْأَحْمَرِ. وَوَقْتُ الْعِشَاءِ مِنْ مَغِيْبِهِ إِلَى طُلُوْعِ الْفَجْرِ الصَّادِقِ. وَوَقْتُ الصُّبْحِ مِنْ طُلُوْعِهِ إِلَى طُلُوْعِ الشَّمْسِ.",
+      "translation": "Awal waktu Dzuhur adalah tergelincirnya matahari dan akhirnya ketika bayangan setiap benda sama panjangnya selain bayangan istiwa'. Awal waktu Ashar adalah bertambahnya bayangan melebihi panjang bendanya dan akhirnya saat terbenamnya matahari. Waktu Maghrib dimulai sejak terbenam matahari hingga hilangnya mega merah. Waktu Isya' dimulai sejak hilangnya mega merah hingga terbitnya fajar shadiq. Dan waktu Subuh dimulai sejak terbitnya fajar shadiq hingga terbitnya matahari."
+    },
+    {
+      "title": "Pasal: Waktu-Waktu yang Diharamkan Shalat",
+      "titleArabic": "فَصْلٌ فِي الْأَوْقَاتِ الَّتِيْ تَحْرُمُ فِيْهَا الصَّلَاةُ",
+      "arabic": "وَتَحْرُمُ الصَّلَاةُ الَّتِيْ لَا سَبَبَ لَهَا مُتَقَدِّمٌ وَلَا مُقَارِنٌ فِيْ خَمْسَةِ أَوْقَاتٍ: عِنْدَ طُلُوْعِ الشَّمْسِ حَتَّى تَرْتَفِعَ كَرُمْحٍ، وَعِنْدَ الِاسْتِوَاءِ فِيْ غَيْرِ يَوْمِ الْجُمُعَةِ حَتَّى تَزُوْلَ، وَعِنْدَ الِاصْفِرَارِ حَتَّى تَغْرُبَ، وَبَعْدَ صَلَاةِ الصُّبْحِ حَتَّى تَطْلُعَ الشَّمْسُ، وَبَعْدَ صَلَاةِ الْعَصْرِ حَتَّى تَغْرُبَ.",
+      "translation": "Haram hukumnya mengerjakan shalat yang tidak memiliki sebab terdahulu maupun sebab yang menyertai pada lima waktu: saat matahari terbit hingga naik setinggi tombak, saat matahari tepat di atas kepala (istiwa') selain hari Jum'at hingga tergelincir, saat matahari menguning hingga terbenam, setelah shalat Subuh hingga terbit matahari, dan setelah shalat Ashar hingga terbenam matahari."
+    },
+    {
+      "title": "Pasal: Qadha' Shalat yang Terlewat",
+      "titleArabic": "فَصْلٌ فِيْ قَضَاءِ الْفَوَائِتِ",
+      "arabic": "مَنْ فَاتَتْهُ صَلَاةٌ مَكْتُوْبَةٌ وَجَبَ عَلَيْهِ قَضَاؤُهَا فَوْرًا إِنْ فَاتَتْ بِغَيْرِ عُذْرٍ، وَيُبَادِرُ بِهَا قَدْرَ طَاقَتِهِ، وَإِنْ فَاتَتْ بِعُذْرٍ كَنَوْمٍ وَنِسْيَانٍ اسْتُحِبَّ قَضَاؤُهَا فَوْرًا وَتَقْدِيْمُهَا عَلَى الْحَاضِرَةِ إِنْ لَمْ يَخَفْ فَوْتَهَا.",
+      "translation": "Barangsiapa terlewat melaksanakan shalat fardhu, maka ia wajib segera mengqadha'nya jika terlewat tanpa udzur dan bersegera mengerjakannya sesuai kemampuannya. Apabila terlewat karena udzur seperti tertidur atau lupa, maka disunnahkan segera mengqadha'nya dan mendahulukannya atas shalat yang hadir waktunya selama tidak khawatir kehabisan waktu shalat yang hadir tersebut."
+    },
+    {
+      "title": "Pasal: Syarat Sah Shalat dan Thaharah",
+      "titleArabic": "فَصْلٌ فِيْ شُرُوْطِ صِحَّةِ الصَّلَاةِ وَالطَّهَارَةِ",
+      "arabic": "يُشْتَرَطُ لِصِحَّةِ الصَّلَاةِ ثَمَانِيَةُ شُرُوْطٍ: الطَّهَارَةُ عَنِ الْحَدَثَيْنِ، وَالطَّهَارَةُ عَنِ النَّجَاسَةِ فِي الثَّوْبِ وَالْبَدَنِ وَالْمَكَانِ، وَسَتْرُ الْعَوْرَةِ، وَاسْتِقْبَالُ الْقِبْلَةِ، وَدُخُوْلُ الْوَقْتِ، وَالْعِلْمُ بِفَرْضِيَّتِهَا، وَأَنْ لَا يَعْتَقِدَ فَرْضًا مِنْ فُرُوْضِهَا سُنَّةً، وَاجْتِنَابُ الْمُبْطِلَاتِ.",
+      "translation": "Disyaratkan bagi sahnya shalat delapan syarat: suci dari dua hadats (kecil dan besar), suci dari najis pada pakaian, badan, dan tempat, menutup aurat, menghadap kiblat, masuknya waktu shalat, mengetahui kefardhuannya, tidak meyakini salah satu fardhunya sebagai sunnah, serta menjauhi hal-hal yang membatalkan shalat."
+    },
+    {
+      "title": "Pasal: Hukum Air dan Pembagiannya",
+      "titleArabic": "فَصْلٌ فِيْ أَحْكَامِ الْمِيَاهِ",
+      "arabic": "لَا تَصِحُّ الطَّهَارَةُ عَنِ الْحَدَثِ وَالْخَبَثِ إِلَّا بِالْمَاءِ الْمُطْلَقِ، وَهُوَ مَا يَقَعُ عَلَيْهِ اسْمُ مَاءٍ بِلَا قَيْدٍ لَازِمٍ. وَيَنْقَسِمُ الْمَاءُ إِلَى طَهُوْرٍ وَطَاهِرٍ غَيْرِ مُطَهِّرٍ كَالْمُسْتَعْمَلِ وَالْمُتَغَيِّرِ بِمَا يُخَالِطُهُ مِنَ الطَّاهِرَاتِ تَغَيُّرًا يَمْنَعُ إِطْلَاقَ اسْمِ الْمَاءِ، وَإِلَى نَجِسٍ وَهُوَ مَا حَلَّتْ فِيْهِ نَجَاسَةٌ وَهُوَ دُوْنَ الْقُلَّتَيْنِ أَوْ بَلَغَهُمَا وَتَغَيَّرَ.",
+      "translation": "Tidak sah bersuci dari hadats dan najis kecuali dengan air mutlak, yaitu air yang disebut air secara mutlak tanpa ikatan sifat yang tetap. Air terbagi menjadi air suci lagi menyucikan (thahur), air suci namun tidak menyucikan (thahir) seperti air musta'mal dan air yang berubah karena tercampur benda suci hingga tidak lagi disebut air mutlak, serta air najis yaitu air yang kemasukan najis dalam ukuran kurang dari dua qullah atau mencapai dua qullah namun berubah sifatnya."
+    },
+    {
+      "title": "Pasal: Fardhu dan Syarat Wudhu",
+      "titleArabic": "فَصْلٌ فِيْ فُرُوْضِ الْوُضُوْءِ وَشُرُوْطِهِ",
+      "arabic": "فُرُوْضُ الْوُضُوْءِ سِتَّةٌ: النِّيَّةُ عِنْدَ غَسْلِ أَوَّلِ جُزْءٍ مِنَ الْوَجْهِ، وَغَسْلُ جَمِيْعِ الْوَجْهِ، وَغَسْلُ الْيَدَيْنِ مَعَ الْمِرْفَقَيْنِ، وَمَسْحُ بَعْضِ الرَّأْسِ، وَغَسْلُ الرِّجْلَيْنِ مَعَ الْكَعْبَيْنِ، وَالتَّرْتِيْبُ هٰكَذَا. وَشُرُوْطُهُ: الْإِسْلَامُ، وَالتَّمْيِيْزُ، وَعَدَمُ الْمَانِعِ مِنْ وُصُوْلِ الْمَاءِ إِلَى الْبَشَرَةِ، وَجَرْيُ الْمَاءِ، وَدُخُوْلُ الْوَقْتِ لِدَائِمِ الْحَدَثِ.",
+      "translation": "Fardhu wudhu ada enam: niat ketika membasuh bagian awal dari wajah, membasuh seluruh wajah, membasuh kedua tangan beserta kedua siku, mengusap sebagian kepala, membasuh kedua kaki beserta kedua mata kaki, dan tertib sesuai urutan tersebut. Adapun syarat wudhu adalah Islam, tamyiz, tidak adanya penghalang sampainya air ke kulit, mengalirkan air, dan masuknya waktu shalat bagi orang yang terus-menerus berhadats."
+    },
+    {
+      "title": "Pasal: Sunnah-Sunnah Wudhu",
+      "titleArabic": "فَصْلٌ فِيْ سُنَنِ الْوُضُوْءِ",
+      "arabic": "سُنَنُ الْوُضُوْءِ كَثِيْرَةٌ مِنْهَا: التَّسْمِيَةُ أَوَّلَهُ، وَغَسْلُ الْكَفَّيْنِ، وَالسِّوَاكُ، وَالْمَضْمَضَةُ، وَالِاسْتِنْشَاقُ، وَمَسْحُ جَمِيْعِ الرَّأْسِ، وَمَسْحُ الْأُذُنَيْنِ، وَتَخْلِيْلُ اللِّحْيَةِ الْكَثَّةِ وَالْأَصَابِعِ، وَالتَّثْلِيْثُ، وَالتَّيَامُنُ، وَالدَّلْكُ، وَالْمُوَالَاةُ، وَالذِّكْرُ بَعْدَهُ.",
+      "translation": "Sunnah-sunnah wudhu sangat banyak, di antaranya: membaca basmalah di permulaannya, membasuh kedua telapak tangan, bersiwak, berkumur, menghirup air ke hidung, mengusap seluruh kepala, mengusap kedua telinga, menyela-nyela jenggot yang tebal dan jari-jemari, mengulangi tiga kali, mendahulukan bagian kanan, menggosok anggota wudhu, berkesinambungan (muwalah), dan membaca doa setelah wudhu."
+    },
+    {
+      "title": "Pasal: Pembatal-Pembatal Wudhu",
+      "titleArabic": "فَصْلٌ فِيْ نَوَاقِضِ الْوُضُوْءِ",
+      "arabic": "نَوَاقِضُ الْوُضُوْءِ أَرْبَعَةٌ: الْخَارِجُ مِنْ أَحَدِ السَّبِيْلَيْنِ قُبُلٍ أَوْ دُبُرٍ غَيْرَ مَنِيِّهِ، وَزَوَالُ الْعَقْلِ بِنَوْمٍ أَوْ غَيْرِهِ إِلَّا نَوْمَ قَاعِدٍ مُمَكِّنٍ مَقْعَدَهُ مِنَ الْأَرْضِ، وَالْتِقَاءُ بَشَرَتَيْ رَجُلٍ وَامْرَأَةٍ كَبِيْرَيْنِ أَجْنَبِيَّيْنِ بِلَا حَائِلٍ، وَمَسُّ قُبُلِ الْآدَمِيِّ أَوْ حَلْقَةِ دُبُرِهِ بِبَاطِنِ الْكَفِّ.",
+      "translation": "Pembatal-pembatal wudhu ada empat: sesuatu yang keluar dari salah satu dua jalan (qubul atau dubur) selain sperma dirinya sendiri, hilangnya akal sebab tidur atau lainnya kecuali tidur dalam keadaan duduk yang menetapkan pantatnya di tempat duduk, bersentuhannya kulit laki-laki dan perempuan dewasa yang bukan mahram tanpa penghalang, dan menyentuh kemaluan manusia atau lingkaran duburnya dengan telapak tangan bagian dalam."
+    },
+    {
+      "title": "Pasal: Adab Buang Hajat dan Istinja'",
+      "titleArabic": "فَصْلٌ فِي الِاسْتِنْجَاءِ وَآدَابِ قَضَاءِ الْحَاجَةِ",
+      "arabic": "يَجِبُ الِاسْتِنْجَاءُ مِنْ كُلِّ خَارِجٍ نَجِسٍ مُلَوِّثٍ مِنَ السَّبِيْلَيْنِ بِالْمَاءِ أَوْ بِثَلَاثَةِ أَحْجَارٍ قَالِعَةٍ طَاهِرَةٍ غَيْرِ مُحْتَرَمَةٍ، وَالْأَفْضَلُ الْجَمْعُ بَيْنَهُمَا. وَيُكْرَهُ اسْتِقْبَالُ الْقِبْلَةِ وَاسْتِدْبَارُهَا فِي الْبُنْيَانِ غَيْرِ الْمُعَدِّ وَيَحْرُمَانِ فِي الصَّحْرَاءِ بِلَا سَاتِرٍ.",
+      "translation": "Wajib beristinja' dari setiap benda najis yang mengotori yang keluar dari dua jalan dengan menggunakan air atau tiga buah batu yang dapat membersihkan, suci, dan tidak dimuliakan; dan yang paling utama adalah menggabungkan keduanya. Dimakruhkan menghadap atau membelakangi kiblat di dalam bangunan yang tidak disiapkan khusus untuk buang hajat, dan diharamkan di tempat terbuka tanpa penutup."
+    },
+    {
+      "title": "Pasal: Mandi Wajib (al-Ghusl)",
+      "titleArabic": "فَصْلٌ فِي الْغُسْلِ وَمُوْجِبَاتِهِ وَفُرُوْضِهِ",
+      "arabic": "مُوْجِبَاتُ الْغُسْلِ سِتَّةٌ: إِيْلَاجُ الْحَشَفَةِ فِيْ فَرْجٍ، وَخُرُوْجُ الْمَنِيِّ، وَالْمَوْتُ، وَالْحَيْضُ، وَالنِّفَاسُ، وَالْوِلَادَةُ. وَفُرُوْضُهُ اثْنَانِ: النِّيَّةُ عِنْدَ أَوَّلِ مَغْسُوْلٍ، وَتَعْمِيْمُ جَمِيْعِ الْبَدَنِ ظَاهِرًا وَبَاطِنًا مِنَ الشَّعْرِ وَالْبَشَرَةِ بِالْمَاءِ.",
+      "translation": "Hal-hal yang mewajibkan mandi besar ada enam: masuknya kepala dzakar ke dalam farji, keluarnya air mani, kematian, haid, nifas, dan melahirkan. Adapun fardhu mandi besar ada dua: niat ketika membasuh bagian tubuh yang pertama, dan meratakan air ke seluruh badan bagian luar maupun dalam, baik rambut maupun kulit."
+    },
+    {
+      "title": "Pasal: Tayammum",
+      "titleArabic": "فَصْلٌ فِي التَّيَمُّمِ",
+      "arabic": "يَجُوْزُ التَّيَمُّمُ لِلْحَدَثَيْنِ بِتُرَابٍ طَهُوْرٍ لَهُ غُبَارٌ عِنْدَ فَقْدِ الْمَاءِ أَوِ الْخَوْفِ مِنْ اسْتِعْمَالِهِ أَوِ الْحَاجَةِ إِلَيْهِ، بَعْدَ دُخُوْلِ الْوَقْتِ وَطَلَبِ الْمَاءِ. وَأَرْكَانُهُ: نَقْلُ التُّرَابِ، وَالنِّيَّةُ لِاسْتِبَاحَةِ الصَّلَاةِ، وَمَسْحُ الْوَجْهِ، وَمَسْحُ الْيَدَيْنِ إِلَى الْمِرْفَقَيْنِ، وَالتَّرْتِيْبُ.",
+      "translation": "Diperbolehkan bertayammum untuk menghilangkan dua hadats dengan debu yang suci lagi menyucikan saat tidak ada air, atau khawatir bahaya jika memakai air, atau membutuhkan air tersebut untuk keperluan yang lebih mendesak, setelah masuk waktu shalat dan berusaha mencari air. Rukun tayammum adalah memindahkan debu, niat agar diperbolehkan shalat, mengusap wajah, mengusap kedua tangan sampai siku, dan tertib."
+    },
+    {
+      "title": "Pasal: Haid, Nifas, dan Istihadhah",
+      "titleArabic": "فَصْلٌ فِي الْحَيْضِ وَالنِّفَاسِ وَالِاسْتِحَاضَةِ",
+      "arabic": "أَقَلُّ الْحَيْضِ يَوْمٌ وَلَيْلَةٌ وَغَالِبُهُ سِتٌّ أَوْ سَبْعٌ وَأَكْثَرُهُ خَمْسَةَ عَشَرَ يَوْمًا. وَأَقَلُّ الطُّهْرِ بَيْنَ الْحَيْضَتَيْنِ خَمْسَةَ عَشَرَ يَوْمًا. وَأَقَلُّ النِّفَاسِ لَحْظَةٌ وَغَالِبُهُ أَرْبَعُوْنَ وَأَكْثَرُهُ سِتُّوْنَ يَوْمًا. وَيَحْرُمُ بِهِمَا الصَّلَاةُ وَالصَّوْمُ وَالْوُطْءُ وَمَسُّ الْمُصْحَفِ. وَالْمُسْتَحَاضَةُ تَغْسِلُ فَرْجَهَا وَتَعْصِبُهُ وَتَتَوَضَّأُ لِكُلِّ فَرْضٍ بَعْدَ دُخُوْلِ وَقْتِهِ.",
+      "translation": "Masa minimal haid adalah sehari semalam, umumnya enam atau tujuh hari, dan maksimalnya lima belas hari. Masa minimal suci di antara dua haid adalah lima belas hari. Masa minimal nifas adalah sekejap, umumnya empat puluh hari, dan maksimalnya enam puluh hari. Dengan sebab haid dan nifas diharamkan shalat, puasa, hubungan suami-istri, dan menyentuh mushaf. Adapun wanita istihadhah wajib membasuh farjinya, membalutnya, dan berwudhu untuk setiap shalat fardhu setelah masuk waktunya."
+    },
+    {
+      "title": "Pasal: Najis-Najis dan Cara Menyucikannya",
+      "titleArabic": "فَصْلٌ فِي النَّجَاسَاتِ وَإِزَالَتِهَا",
+      "arabic": "النَّجَاسَاتُ ثَلَاثَةُ أَقْسَامٍ: مُغَلَّظَةٌ وَهِيَ نَجَاسَةُ الْكَلْبِ وَالْخِنْزِيْرِ وَتَطْهُرُ بِغَسْلِهَا سَبْعًا إِحْدَاهُنَّ بِالتُّرَابِ، وَمُخَفَّفَةٌ وَهِيَ بَوْلُ الصَّبِيِّ الَّذِيْ لَمْ يَطْعَمْ غَيْرَ اللَّبَنِ وَلَمْ يَبْلُغِ الْحَوْلَيْنِ وَتَطْهُرُ بِالرَّشِّ، وَمُتَوَسِّطَةٌ كَسَائِرِ النَّجَاسَاتِ وَتَطْهُرُ بِإِزَالَةِ عَيْنِهَا وَأَوْصَافِهَا وَجَرْيِ الْمَاءِ عَلَيْهَا.",
+      "translation": "Najis terbagi menjadi tiga macam: najis mughallazhah (berat), yaitu najis anjing dan babi yang disucikan dengan membasuhnya tujuh kali, salah satunya dicampur dengan tanah; najis mukhaffafah (ringan), yaitu air kencing bayi laki-laki yang belum makan selain ASI dan belum berusia dua tahun yang disucikan dengan memercikkan air; dan najis mutawassithah (sedang), seperti najis-najis lainnya yang disucikan dengan menghilangkan wujud serta sifat-sifatnya lalu mengalirkan air di atasnya."
+    },
+    {
+      "title": "Pasal: Menutup Aurat dan Menghadap Kiblat",
+      "titleArabic": "فَصْلٌ فِيْ سَتْرِ الْعَوْرَةِ وَاسْتِقْبَالِ الْقِبْلَةِ",
+      "arabic": "يَجِبُ سَتْرُ الْعَوْرَةِ فِي الصَّلَاةِ وَغَيْرِهَا. وَعَوْرَةُ الرَّجُلِ وَالْأَمَةِ مَا بَيْنَ السُّرَّةِ وَالرُّكْبَةِ، وَعَوْرَةُ الْحُرَّةِ فِي الصَّلَاةِ جَمِيْعُ بَدَنِهَا إِلَّا الْوَجْهَ وَالْكَفَّيْنِ. وَيَجِبُ اسْتِقْبَالُ عَيْنِ الْكَعْبَةِ فِي الصَّلَاةِ إِلَّا فِيْ شِدَّةِ الْخَوْفِ وَالنَّفْلِ فِي السَّفَرِ عَلَى الرَّاحِلَةِ وَغَيْرِهَا.",
+      "translation": "Wajib menutup aurat baik di dalam shalat maupun di luar shalat. Aurat laki-laki dan budak perempuan adalah antara pusar dan lutut, sedangkan aurat perempuan merdeka di dalam shalat adalah seluruh tubuhnya selain wajah dan kedua telapak tangan. Wajib pula menghadap fisik Ka'bah dalam shalat, kecuali dalam kondisi sangat ketakutan (khauf) dan ketika mengerjakan shalat sunnah di perjalanan di atas kendaraan."
+    },
+    {
+      "title": "Pasal: Adzan dan Iqamah",
+      "titleArabic": "فَصْلٌ فِي الْأَذَانِ وَالْإِقَامَةِ",
+      "arabic": "يُسَنُّ الْأَذَانُ وَالْإِقَامَةُ لِلصَّلَاةِ الْمَكْتُوْبَةِ، وَتُكْرَهُ صَلَاةُ الْفَرْضِ بِدُوْنِهِمَا. وَيُسَنُّ التَّرْتِيْلُ فِي الْأَذَانِ وَالْحَدْرُ فِي الْإِقَامَةِ وَالْتِفَاتُ الْمُؤَذِّنِ فِي الْحَيْعَلَتَيْنِ وَإِجَابَتُهُ لِلسَّامِعِ، ثُمَّ الصَّلَاةُ عَلَى النَّبِيِّ ﷺ وَالدُّعَاءُ الْمَأْثُوْرُ.",
+      "translation": "Disunnahkan mengumandangkan adzan dan iqamah untuk shalat fardhu, dan makruh mengerjakan shalat fardhu tanpa keduanya. Disunnahkan membaca adzan dengan pelan (tartil), membaca iqamah dengan cepat (hadr), menoleh ke kanan dan kiri saat mengucapkan hayya 'ala al-shalah dan hayya 'ala al-falah, serta menjawab adzan bagi pendengarnya kemudian bershalawat kepada Nabi ﷺ dan membaca doa yang ma'tsur."
+    },
+    {
+      "title": "Pasal: Rukun Shalat (Niat, Takbiratul Ihram, dan Berdiri)",
+      "titleArabic": "فَصْلٌ فِيْ أَرْكَانِ الصَّلَاةِ: النِّيَّةُ وَالتَّكْبِيْرُ وَالْقِيَامُ",
+      "arabic": "أَرْكَانُ الصَّلَاةِ ثَلَاثَةَ عَشَرَ أَوْ أَرْبَعَةَ عَشَرَ بِجَعْلِ الطُّمَأْنِيْنَةِ رُكْنًا مُسْتَقِلًّا: الْأَوَّلُ النِّيَّةُ بِالْقَلْبِ وَتَجِبُ مُقَارَنَتُهَا لِلتَّكْبِيْرِ، الثَّانِيْ تَكْبِيْرَةُ الْإِحْرَامِ بِلَفْظِ «اللّٰهُ أَكْبَرُ»، الثَّالِثُ الْقِيَامُ فِي الْفَرْضِ لِلْقَادِرِ عَلَيْهِ.",
+      "translation": "Rukun-rukun shalat ada tiga belas, atau empat belas dengan menjadikan thuma'ninah sebagai rukun tersendiri: pertama, niat di dalam hati yang wajib berbarengan dengan takbiratul ihram; kedua, takbiratul ihram dengan lafaz Allahu Akbar; ketiga, berdiri dalam shalat fardhu bagi yang mampu melakukannya."
+    },
+    {
+      "title": "Pasal: Rukun Shalat (Membaca Al-Fatihah dan Tasydidnya)",
+      "titleArabic": "فَصْلٌ فِيْ قِرَاءَةِ الْفَاتِحَةِ وَأَحْكَامِهَا",
+      "arabic": "الرُّكْنُ الرَّابِعُ: قِرَاءَةُ الْفَاتِحَةِ فِيْ كُلِّ رَكْعَةٍ لِإِمَامٍ وَمُنْفَرِدٍ وَمَأْمُوْمٍ غَيْرِ مَسْبُوْقٍ، وَالْبَسْمَلَةُ آيَةٌ مِنْهَا. وَيَجِبُ رِعَايَةُ حُرُوْفِهَا وَتَشْدِيْدَاتِهَا الْأَرْبَعَ عَشْرَةَ وَالْمُوَالَاةُ فِيْهَا وَالتَّرْتِيْبُ وَأَنْ يُسْمِعَ نَفْسَهُ إِنْ كَانَ سَلِيْمَ السَّمْعِ.",
+      "translation": "Rukun keempat adalah membaca surah Al-Fatihah pada setiap rakaat bagi imam, orang yang shalat sendirian, maupun makmum selain makmum masbuq, dan basmalah termasuk satu ayat darinya. Wajib menjaga seluruh hurufnya dan empat belas tasydidnya, kesinambungan bacaannya (muwalah), ketertiban ayatnya, serta memperdengarkan bacaan kepada dirinya sendiri jika pendengarannya sehat."
+    },
+    {
+      "title": "Pasal: Rukun Shalat (Ruku', I'tidal, Sujud, dan Duduk)",
+      "titleArabic": "فَصْلٌ فِي الرُّكُوْعِ وَالِاعْتِدَالِ وَالسُّجُوْدِ وَالْجُلُوْسِ",
+      "arabic": "الرُّكْنُ الْخَامِسُ: الرُّكُوْعُ بِأَنْ يَنْحَنِيَ حَتَّى تَنَالَ رَاحَتَاهُ رُكْبَتَيْهِ. السَّادِسُ: الِاعْتِدَالُ. السَّابِعُ: السُّجُوْدُ مَرَّتَيْنِ عَلَى الْأَعْضَاءِ السَّبْعَةِ وَهِيَ الْجَبْهَةُ مَكْشُوْفَةً وَالْكَفَّانِ وَالرُّكْبَتَانِ وَأَطْرَافُ الْقَدَمَيْنِ. الثَّامِنُ: الْجُلُوْسُ بَيْنَ السَّجْدَتَيْنِ مَعَ الطُّمَأْنِيْنَةِ فِيْ جَمِيْعِهَا.",
+      "translation": "Rukun kelima adalah ruku' dengan membungkuk hingga kedua telapak tangannya mencapai kedua lututnya. Keenam, i'tidal (berdiri tegak kembali). Ketujuh, sujud dua kali di atas tujuh anggota sujud, yaitu dahi dalam keadaan terbuka, kedua telapak tangan, kedua lutut, dan ujung jari-jari kedua kaki. Kedelapan, duduk di antara dua sujud, disertai thuma'ninah pada seluruh gerakan tersebut."
+    },
+    {
+      "title": "Pasal: Rukun Shalat (Tasyahhud Akhir, Shalawat, Salam, dan Tartib)",
+      "titleArabic": "فَصْلٌ فِي التَّشَهُّدِ الْأَخِيْرِ وَالصَّلَاةِ وَالسَّلَامِ وَالتَّرْتِيْبِ",
+      "arabic": "التَّاسِعُ: الْجُلُوْسُ الْأَخِيْرُ. الْعَاشِرُ: التَّشَهُّدُ فِيْهِ. الْحَادِيَ عَشَرَ: الصَّلَاةُ عَلَى النَّبِيِّ ﷺ فِيْهِ. الثَّانِيَ عَشَرَ: التَّسْلِيْمَةُ الْأُوْلَى بِلَفْظِ «السَّلَامُ عَلَيْكُمْ». الثَّالِثَ عَشَرَ: التَّرْتِيْبُ بَيْنَ الْأَرْكَانِ كَمَا ذُكِرَ.",
+      "translation": "Rukun kesembilan adalah duduk tasyahhud akhir. Kesepuluh, membaca tasyahhud akhir pada duduk tersebut. Kesebelas, membaca shalawat kepada Nabi ﷺ setelahnya. Kedua belas, mengucapkan salam yang pertama dengan lafaz Assalamu 'alaikum. Ketiga belas, tertib di antara seluruh rukun sebagaimana yang telah disebutkan."
+    },
+    {
+      "title": "Pasal: Sunnah Ab'adh dan Hai'at dalam Shalat",
+      "titleArabic": "فَصْلٌ فِيْ أَبْعَاضِ الصَّلَاةِ وَهَيْئَاتِهَا",
+      "arabic": "أَبْعَاضُ الصَّلَاةِ الَّتِيْ تُجْبَرُ بِسُجُوْدِ السَّهْوِ سَبْعَةٌ: التَّشَهُّدُ الْأَوَّلُ، وَقُعُوْدُهُ، وَالصَّلَاةُ عَلَى النَّبِيِّ ﷺ فِيْهِ، وَالصَّلَاةُ عَلَى الْآلِ فِي الْأَخِيْرِ، وَالْقُنُوْتُ فِي اعْتِدَالِ ثَانِيَةِ الصُّبْحِ وَوِتْرِ النِّصْفِ الثَّانِيْ مِنْ رَمَضَانَ، وَقِيَامُهُ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى النَّبِيِّ ﷺ وَآلِهِ وَصَحْبِهِ فِيْهِ. وَمَا سِوَاهَا كَدُعَاءِ الِافْتِتَاحِ وَالتَّسْبِيْحَاتِ هَيْئَاتٌ.",
+      "translation": "Sunnah ab'adh shalat yang ditambal dengan sujud sahwi bila tertinggal ada tujuh: tasyahhud awal, duduk tasyahhud awal, shalawat kepada Nabi ﷺ di dalamnya, shalawat kepada keluarga Nabi pada tasyahhud akhir, doa qunut pada i'tidal rakaat kedua shalat Subuh dan witir paruh kedua Ramadhan, berdiri untuk qunut, serta membaca shalawat dan salam atas Nabi ﷺ, keluarga, dan sahabatnya di dalam qunut. Adapun selain itu, seperti doa iftitah dan bacaan tasbih, termasuk sunnah hai'at."
+    },
+    {
+      "title": "Pasal: Pembatal-Pembatal Shalat",
+      "titleArabic": "فَصْلٌ فِيْ مُبْطِلَاتِ الصَّلَاةِ",
+      "arabic": "تَبْطُلُ الصَّلَاةُ بِأَرْبَعَةَ عَشَرَ أَمْرًا مِنْهَا: الْكَلَامُ الْعَمْدُ، وَالْحَدَثُ، وَوُقُوْعُ نَجَاسَةٍ غَيْرِ مَعْفُوٍّ عَنْهَا لَمْ تُلْقَ حَالًا، وَانْكِشَافُ الْعَوْرَةِ عَمْدًا، وَتَغْيِيْرُ النِّيَّةِ، وَالْحَرَكَةُ الْكَثِيْرَةُ الْمُتَوَالِيَةُ ثَلَاثًا، وَالْأَكْلُ وَالشُّرْبُ، وَالْقَهْقَهَةُ، وَزِيَادَةُ رُكْنٍ فِعْلِيٍّ عَمْدًا.",
+      "translation": "Shalat menjadi batal disebabkan empat belas perkara, di antaranya: berbicara dengan sengaja, berhadats, terkena najis yang tidak dimaafkan jika tidak segera dibuang seketika, terbukanya aurat dengan sengaja, mengubah niat, gerakan banyak yang berturut-turut sebanyak tiga kali, makan dan minum, tertawa terbahak-bahak, dan menambah rukun fi'li dengan sengaja."
+    },
+    {
+      "title": "Pasal: Sujud Sahwi, Tilawah, dan Syukur",
+      "titleArabic": "فَصْلٌ فِيْ سُجُوْدِ السَّهْوِ وَالتِّلَاوَةِ وَالشُّكْرِ",
+      "arabic": "يُسَنُّ سُجُوْدُ السَّهْوِ لِتَرْكِ بَعْضٍ مِنَ الْأَبْعَاضِ أَوْ نَقْلِ رُكْنٍ قَوْلِيٍّ أَوْ فِعْلِ مَا يُبْطِلُ عَمْدُهُ سَهْوًا أَوِ الشَّكِّ فِيْ عَدَدِ الرَّكَعَاتِ، وَمَحَلُّهُ قَبْلَ السَّلَامِ. وَيُسَنُّ سُجُوْدُ التِّلَاوَةِ عِنْدَ قِرَاءَةِ آيَةِ سَجْدَةٍ، وَسُجُوْدُ الشُّكْرِ عِنْدَ هُجُوْمِ نِعْمَةٍ أَوِ انْدِفَاعِ نِقْمَةٍ خَارِجَ الصَّلَاةِ.",
+      "translation": "Disunnahkan sujud sahwi karena meninggalkan salah satu sunnah ab'adh, memindahkan rukun qauli bukan pada tempatnya, melakukan hal yang membatalkan bila sengaja namun dilakukan karena lupa, atau ragu dalam jumlah rakaat; dan tempatnya adalah sebelum salam. Disunnahkan pula sujud tilawah ketika membaca ayat sajdah, serta sujud syukur ketika datang nikmat atau tertolaknya musibah di luar shalat."
+    },
+    {
+      "title": "Pasal: Shalat-Shalat Sunnah (al-Nawaafil)",
+      "titleArabic": "فَصْلٌ فِيْ صَلَاةِ النَّفْلِ",
+      "arabic": "أَفْضَلُ النَّوَافِلِ مَا تُسَنُّ لَهُ الْجَمَاعَةُ كَالْعِيْدَيْنِ وَالْكُسُوْفَيْنِ وَالِاسْتِسْقَاءِ، ثُمَّ الرَّوَاتِبُ التَّابِعَةُ لِلْفَرَائِضِ وَالْمُؤَكَّدُ مِنْهَا عَشْرُ رَكَعَاتٍ، ثُمَّ الْوِتْرُ وَأَقَلُّهُ رَكْعَةٌ وَأَدْنَى الْكَمَالِ ثَلَاثٌ وَأَكْثَرُهُ إِحْدَى عَشْرَةَ، وَصَلَاةُ الضُّحَى وَالتَّرَاوِيْحِ وَالتَّهَجُّدِ.",
+      "translation": "Shalat sunnah yang paling utama adalah shalat yang disunnahkan berjamaah seperti dua shalat Id, dua shalat gerhana, dan shalat istisqa'; kemudian shalat sunnah rawatib yang mengiringi shalat fardhu di mana yang mu'akkad berjumlah sepuluh rakaat; kemudian shalat witir yang minimalnya satu rakaat, kesempurnaan terendahnya tiga rakaat, dan maksimalnya sebelas rakaat; serta shalat Dhuha, Tarawih, dan Tahajjud."
+    },
+    {
+      "title": "Pasal: Shalat Berjamaah dan Hukumnya",
+      "titleArabic": "فَصْلٌ فِيْ صَلَاةِ الْجَمَاعَةِ",
+      "arabic": "تَجِبُ الْجَمَاعَةُ كِفَايَةً فِي الْمَكْتُوْبَاتِ غَيْرَ الْجُمُعَةِ عَلَى الرِّجَالِ الْأَحْرَارِ الْمُقِيْمِيْنَ فِي الْقُرَى وَالْمُدُنِ بِحَيْثُ يَظْهَرُ الشِّعَارُ، وَهِيَ سُنَّةٌ مُؤَكَّدَةٌ عَيْنًا، وَتُدْرَكُ بِهَا فَضِيْلَتُهَا مَا لَمْ يُسَلِّمِ الْإِمَامُ التَّسْلِيْمَةَ الْأُوْلَى. وَيُتَأَكَّدُ حُضُوْرُهَا فِي الْمَسْجِدِ.",
+      "translation": "Shalat berjamaah hukumnya fardhu kifayah pada shalat-shalat wajib selain Jum'at bagi kaum laki-laki yang merdeka dan bermukim di desa maupun kota sekira syiar Islam tampak, dan merupakan sunnah mu'akkadah secara individu (ain). Keutamaan berjamaah masih dapat diraih selama imam belum mengucapkan salam yang pertama, dan sangat dianjurkan menghadirinya di masjid."
+    },
+    {
+      "title": "Pasal: Hukum Bermakmum kepada Imam yang Makruh dan Tarjih Ulama",
+      "titleArabic": "فَصْلٌ فِي الْاِقْتِدَاءِ بِمَنْ يُكْرَهُ الْاِقْتِدَاءُ بِهِ",
+      "arabic": "وَيُكْرَهُ الِاقْتِدَاءُ بِالْفَاسِقِ وَالْمُبْتَدِعِ وَوَلَدِ الزِّنَا وَمِثْلِهِ وَلَدُ الْمُلَاعَنَةِ وَاللَّقِيْطُ. وَلَوْ تَعَذَّرَتِ الْجَمَاعَةُ إِلَّا خَلْفَ مَنْ يُكْرَهُ الِاقْتِدَاءُ بِهِ فَهِيَ أَفْضَلُ مِنَ الِانْفِرَادِ. وَاخْتَارَ السُّبْكِيُّ وَمَنْ تَبِعَهُ انْتِفَاءَ الْكَرَاهَةِ إِذَا تَعَذَّرَتِ الْجَمَاعَةُ إِلَّا خَلْفَ مَنْ تُكْرَهُ خَلْفَهُ بَلْ هِيَ أَفْضَلُ، وَجَزَمَ شَيْخُنَا بِأَنَّهَا لَا تَزُوْلُ حِيْنَئِذٍ.",
+      "translation": "Dimakruhkan bermakmum di belakang orang fasiq, ahli bid'ah, anak zina serta yang semisalnya seperti anak mula'anah dan anak pungut (laqith) — namun bagi sesamanya atau bagi orang yang mendapatinya sudah bertakbiratul ihram maka tidak mengapa, dan itu hanya menyalahi yang utama (khilaf al-aula). Apabila shalat berjamaah sulit ditegakkan kecuali di belakang imam yang makruh diikuti tersebut, maka berjamaah di belakangnya tetap lebih utama daripada shalat sendirian. Imam al-Subki dan para pengikutnya berpendapat hilangnya kemakruhan dalam kondisi demikian bahkan lebih utama, sedangkan guru kami (Syaikhuna Ibn Hajar al-Haytami) menegaskan bahwa kemakruhan tersebut tidak hilang pada saat itu sekalipun shalat berjamaah di belakangnya tetap lebih baik daripada shalat sendirian."
+    },
+    {
+      "title": "Tatimmah: Udzur-Udzur Meninggalkan Jamaah dan Jum'at",
+      "titleArabic": "تَتِمَّةٌ فِي الْأَعْذَارِ الْمُرَخِّصَةِ لِتَرْكِ الْجَمَاعَةِ وَالْجُمُعَةِ",
+      "arabic": "تَتِمَّةٌ: وَعُذْرُ الْجَمَاعَةِ كَالْجُمُعَةِ مَطَرٌ يَبُلُّ ثَوْبَهُ لِلْخَبَرِ الصَّحِيْحِ بِخِلَافِ مَا لَا يَبُلُّهُ، نَعَمْ قَطْرُ الْمَاءِ مِنْ سُقُوْفِ الطَّرِيْقِ وَوَحْلٌ شَدِيْدٌ لَمْ يَأْمَنْ مَعَهُ التَّلْوِيْثَ، وَرِيْحٌ شَدِيْدَةٌ لَيْلًا، وَشِدَّةُ حَرٍّ وَبَرْدٍ، وَشِدَّةُ جُوْعٍ وَعَطَشٍ وَنُعَاسٍ، وَمَرَضٌ يَشُقُّ، وَتَمْرِيْضُ قَرِيْبٍ.",
+      "translation": "Pelengkap (Tatimmah): Udzur yang memperbolehkan meninggalkan shalat berjamaah — sebagaimana juga udzur shalat Jum'at — adalah hujan (demikian pula salju dan es) baik siang maupun malam yang membasahi pakaiannya berdasarkan hadits shahih ('Shalatlah kalian di tempat tinggal masing-masing'), berbeda dengan gerimis yang tidak membasahi pakaian atau saat berjalan di tempat beratap; namun tetesan air dari atap-atap jalanan setelah hujan reda tetap dianggap udzur karena umumnya najis atau menjijikkan. Demikian pula lumpur yang parah di mana ia tidak aman dari terciprat kotoran, angin kencang di malam hari, panas atau dingin yang ekstrem, rasa lapar, haus, dan kantuk yang sangat berat, sakit yang menyulitkan, serta merawat kerabat yang sakit."
+    },
+    {
+      "title": "Pasal: Shalat Musafir (Qashar dan Jama')",
+      "titleArabic": "فَصْلٌ فِيْ صَلَاةِ الْمُسَافِرِ: الْقَصْرُ وَالْجَمْعُ",
+      "arabic": "يَجُوْزُ لِلْمُسَافِرِ سَفَرًا طَوِيْلًا مُبَاحًا قَصْرُ الرُّبَاعِيَّةِ رَكْعَتَيْنِ بِشَرْطِ بُلُوْغِ مَسَافَةِ سِتَّةَ عَشَرَ فَرْسَخًا وَنِيَّةِ الْقَصْرِ عِنْدَ الْإِحْرَامِ وَأَنْ لَا يَقْتَدِيَ بِمُتِمٍّ. وَيَجُوْزُ لَهُ الْجَمْعُ بَيْنَ الظُّهْرِ وَالْعَصْرِ وَبَيْنَ الْمَغْرِبِ وَالْعِشَاءِ تَقْدِيْمًا وَتَأْخِيْرًا.",
+      "translation": "Diperbolehkan bagi musafir dalam perjalanan jauh yang mubah untuk mengqashar shalat empat rakaat menjadi dua rakaat dengan syarat jarak tempuhnya mencapai enam belas farsakh, berniat qashar saat takbiratul ihram, dan tidak bermakmum kepada imam yang shalat sempurna. Diperbolehkan pula baginya menjama' antara Dzuhur dan Ashar serta antara Maghrib dan Isya', baik secara jama' taqdim maupun jama' ta'khir."
+    },
+    {
+      "title": "Pasal: Shalat Jum'at dan Syarat-Syaratnya",
+      "titleArabic": "فَصْلٌ فِيْ صَلَاةِ الْجُمُعَةِ وَشُرُوْطِهَا",
+      "arabic": "تَجِبُ الْجُمُعَةُ عَلَى كُلِّ مُسْلِمٍ ذَكَرٍ حُرٍّ مُكَلَّفٍ صَحِيْحٍ مُسْتَوْطِنٍ أَوْ مُقِيْمٍ بِبَلَدٍ. وَيُشْتَرَطُ لِصِحَّتِهَا: إِقَامَتُهَا بِخُطَّةِ أَبْنِيَةٍ، وَأَرْبَعُوْنَ مُكَلَّفًا ذُكُوْرًا أَحْرَارًا مُسْتَوْطِنِيْنَ، وَوَقْتُ الظُّهْرِ، وَعَدَمُ تَعَدُّدِهَا بِلَا حَاجَةٍ، وَتَقَدُّمُ خُطْبَتَيْنِ.",
+      "translation": "Shalat Jum'at wajib atas setiap Muslim laki-laki, merdeka, mukallaf, sehat, serta bermukim tetap atau menetap di suatu negeri. Disyaratkan bagi sahnya Jum'at: didirikan di kawasan pemukiman bangunan, dihadiri oleh empat puluh orang mukallaf laki-laki merdeka penduduk asli, dilaksanakan pada waktu Dzuhur, tidak berbilang tanpa hajat, dan didahului oleh dua khutbah."
+    },
+    {
+      "title": "Pasal: Rukun Khutbah dan Sunnah Hari Jum'at",
+      "titleArabic": "فَصْلٌ فِيْ خُطْبَةِ الْجُمُعَةِ وَسُنَنِهَا",
+      "arabic": "أَرْكَانُ الْخُطْبَتَيْنِ خَمْسَةٌ: حَمْدُ اللّٰهِ، وَالصَّلَاةُ عَلَى النَّبِيِّ ﷺ، وَالْوَصِيَّةُ بِالتَّقْوَى فِيْهِمَا، وَقِرَاءَةُ آيَةٍ مُفْهِمَةٍ فِيْ إِحْدَاهُمَا، وَالدُّعَاءُ لِلْمُؤْمِنِيْنَ فِي الثَّانِيَةِ. وَيُسَنُّ يَوْمَ الْجُمُعَةِ الْغُسْلُ وَالتَّطَيُّبُ وَقِرَاءَةُ سُوْرَةِ الْكَهْفِ وَالْإِكْثَارُ مِنَ الصَّلَاةِ عَلَى النَّبِيِّ ﷺ.",
+      "translation": "Rukun dua khutbah Jum'at ada lima: memuji Allah, bershalawat kepada Nabi ﷺ, dan berwasiat ketakwaan pada kedua khutbah, membaca satu ayat Al-Qur'an yang memberi pemahaman pada salah satunya, dan berdoa untuk kaum mukminin pada khutbah kedua. Pada hari Jum'at disunnahkan mandi, memakai wewangian, membaca surah Al-Kahfi, dan memperbanyak shalawat kepada Nabi ﷺ."
+    },
+    {
+      "title": "Pasal: Pengurusan Jenazah (Memandikan dan Mengkafani)",
+      "titleArabic": "فَصْلٌ فِي الْجَنَائِزِ: الْغُسْلُ وَالتَّكْفِيْنُ",
+      "arabic": "يَجِبُ كِفَايَةً تَجْهِيْزُ الْمَيِّتِ الْمُسْلِمِ غَيْرِ الشَّهِيْدِ، وَأَقَلُّ الْغُسْلِ تَعْمِيْمُ بَدَنِهِ بِالْمَاءِ بَعْدَ إِزَالَةِ النَّجَاسَةِ. وَأَقَلُّ الْكَفَنِ ثَوْبٌ يَسْتُرُ الْعَوْرَةَ وَالْأَكْمَلُ لِلرَّجُلِ ثَلَاثُ لَفَائِفَ وَلِلْمَرْأَةِ خَمْسَةُ أَثْوَابٍ، وَأَمَّا الشَّهِيْدُ فِيْ مَعْرَكَةِ الْكُفَّارِ فَلَا يُغَسَّلُ وَلَا يُصَلَّى عَلَيْهِ.",
+      "translation": "Hukumnya fardhu kifayah mengurus jenazah Muslim selain orang yang mati syahid. Batas minimal memandikan mayit adalah meratakan air ke seluruh tubuhnya setelah menghilangkan najis. Batas minimal kain kafan adalah satu lapis kain yang menutup aurat, dan yang sempurna bagi laki-laki adalah tiga lapis kain sedangkan bagi perempuan lima potong pakaian. Adapun syahid di medan perang melawan orang kafir maka tidak dimandikan dan tidak dishalatkan."
+    },
+    {
+      "title": "Pasal: Shalat Jenazah dan Penguburan",
+      "titleArabic": "فَصْلٌ فِي الصَّلَاةِ عَلَى الْمَيِّتِ وَدَفْنِهِ",
+      "arabic": "أَرْكَانُ صَلَاةِ الْجَنَازَةِ سَبْعَةٌ: النِّيَّةُ، وَالْقِيَامُ لِلْقَادِرِ، وَأَرْبَعُ تَكْبِيْرَاتٍ، وَقِرَاءَةُ الْفَاتِحَةِ بَعْدَ الْأُوْلَى، وَالصَّلَاةُ عَلَى النَّبِيِّ ﷺ بَعْدَ الثَّانِيَةِ، وَالدُّعَاءُ لِلْمَيِّتِ بَعْدَ الثَّالِثَةِ، وَالسَّلَامُ بَعْدَ الرَّابِعَةِ. وَأَقَلُّ الدَّفْنِ حُفْرَةٌ تَكْتُمُ رَائِحَتَهُ وَتَحْرُسُهُ مِنَ السِّبَاعِ وَيُوَجَّهُ لِلْقِبْلَةِ.",
+      "translation": "Rukun shalat jenazah ada tujuh: niat, berdiri bagi yang mampu, empat kali takbir, membaca Al-Fatihah setelah takbir pertama, bershalawat kepada Nabi ﷺ setelah takbir kedua, mendoakan mayit setelah takbir ketiga, dan mengucapkan salam setelah takbir keempat. Batas minimal menguburkan mayit adalah lubang yang mampu menahan bau dan menjaganya dari binatang buas, serta menghadapkannya ke arah kiblat."
+    },
+    {
+      "title": "Bab Zakat: Zakat Hewan Ternak dan Emas-Perak",
+      "titleArabic": "بَابُ الزَّكَاةِ: زَكَاةُ النَّعَمِ وَالنَّقْدَيْنِ",
+      "arabic": "تَجِبُ الزَّكَاةُ فِيْ خَمْسَةِ أَشْيَاءَ: فِي النَّعَمِ وَهِيَ الْإِبِلُ وَالْبَقَرُ وَالْغَنَمُ بِشَرْطِ السَّوْمِ وَالنِّصَابِ وَالْحَوْلِ، وَفِي النَّقْدَيْنِ وَهُمَا الذَّهَبُ وَالْفِضَّةُ، وَنِصَابُ الذَّهَبِ عِشْرُوْنَ مِثْقَالًا وَالْفِضَّةِ مِائَتَا دِرْهَمٍ وَيُخْرَجُ مِنْهُمَا رُبْعُ الْعُشْرِ.",
+      "translation": "Zakat wajib pada lima jenis harta: pertama, hewan ternak yaitu unta, sapi, dan kambing dengan syarat digembalakan di padang rumput umum, mencapai nishab, dan genap satu tahun (haul); kedua, emas dan perak, di mana nishab emas adalah dua puluh mitsqal dan perak dua ratus dirham, dengan kadar zakat seperempat puluh (2,5%)."
+    },
+    {
+      "title": "Pasal: Zakat Pertanian, Perdagangan, dan Zakat Fitrah",
+      "titleArabic": "فَصْلٌ فِيْ زَكَاةِ الزُّرُوْعِ وَالتِّجَارَةِ وَزَكَاةِ الْفِطْرِ",
+      "arabic": "وَتَجِبُ الزَّكَاةُ فِي الْمُعَشَّرَاتِ وَهِيَ مَا يَقْتَاتُ مِنَ الْحُبُوْبِ وَالتَّمْرُ وَالزَّبِيْبُ إِذَا بَلَغَتْ خَمْسَةَ أَوْسُقٍ. وَتَجِبُ فِيْ عُرُوْضِ التِّجَارَةِ بِتَقْوِيْمِهَا آخِرَ الْحَوْلِ. وَتَجِبُ زَكَاةُ الْفِطْرِ عَلَى كُلِّ مُسْلِمٍ أَدْرَكَ آخِرَ جُزْءٍ مِنْ رَمَضَانَ وَأَوَّلَ شَوَّالٍ، وَقَدْرُهَا صَاعٌ مِنْ غَالِبِ قُوْتِ الْبَلَدِ.",
+      "translation": "Zakat juga wajib pada hasil bumi yang dikenai sepersepuluh, yaitu biji-bijian makanan pokok, kurma, dan anggur kering apabila mencapai lima wasaq. Wajib pula pada harta perdagangan dengan menaksir nilainya di akhir haul. Dan wajib zakat fitrah atas setiap Muslim yang mendapati akhir bulan Ramadhan dan awal bulan Syawal, sebesar satu sha' dari makanan pokok negeri setempat."
+    },
+    {
+      "title": "Pasal: Delapan Golongan Mustahiq Zakat",
+      "titleArabic": "فَصْلٌ فِيْ قَسْمِ الصَّدَقَاتِ وَمُسْتَحِقِّيْهَا",
+      "arabic": "تُصْرَفُ الزَّكَاةُ لِلْأَصْنَافِ الثَّمَانِيَةِ الَّذِيْنَ ذَكَرَهُمُ اللّٰهُ تَعَالَى، وَهُمُ الْفُقَرَاءُ، وَالْمَسَاكِيْنُ، وَالْعَامِلُوْنَ عَلَيْهَا، وَالْمُؤَلَّفَةُ قُلُوْبُهُمْ، وَفِي الرِّقَابِ، وَالْغَارِمُوْنَ، وَفِيْ سَبِيْلِ اللّٰهِ، وَابْنُ السَّبِيْلِ. وَيَجِبُ اسْتِيْعَابُهُمْ إِنْ وُجِدُوْا وَالتَّسْوِيَةُ بَيْنَ الْأَصْنَافِ.",
+      "translation": "Zakat disalurkan kepada delapan golongan yang disebutkan oleh Allah Ta'ala, yaitu orang-orang fakir, orang-orang miskin, para amil zakat, para muallaf yang dilunakkan hatinya, untuk memerdekakan budak, orang-orang yang berhutang, pejuang di jalan Allah (fi sabilillah), dan musafir yang kehabisan bekal (ibnu sabil). Wajib meratakan pembagiannya kepada seluruh golongan tersebut jika ada, dan menyamakan bagian antar golongan."
+    },
+    {
+      "title": "Bab Puasa: Syarat, Rukun, dan Pembatal Puasa",
+      "titleArabic": "بَابُ الصَّوْمِ وَشُرُوْطِهِ وَأَرْكَانِهِ وَمُبْطِلَاتِهِ",
+      "arabic": "يَجِبُ صَوْمُ رَمَضَانَ عَلَى كُلِّ مُكَلَّفٍ مُطِيْقٍ لَهُ بِرُؤْيَةِ الْهِلَالِ أَوِ اسْتِكْمَالِ شَعْبَانَ ثَلَاثِيْنَ يَوْمًا. وَفُرُوْضُهُ: النِّيَّةُ لَيْلًا فِي الْفَرْضِ، وَالْإِمْسَاكُ عَنِ الْمُفْطِرَاتِ كَالْأَكْلِ وَالشُّرْبِ وَدُخُوْلِ عَيْنٍ جَوْفًا وَالْجِمَاعِ وَالِاسْتِقَاءَةِ وَخُرُوْجِ الْمَنِيِّ بِمُبَاشَرَةٍ مِنَ الْفَجْرِ إِلَى الْغُرُوْبِ.",
+      "translation": "Wajib berpuasa Ramadhan atas setiap mukallaf yang mampu melaksanakannya berdasarkan rukyatul hilal atau menyempurnakan bulan Sya'ban tiga puluh hari. Fardhu puasa adalah berniat di malam hari untuk puasa fardhu, dan menahan diri dari hal-hal yang membatalkan seperti makan, minum, masuknya benda ke dalam rongga tubuh (jauf), jima', muntah dengan sengaja, dan keluarnya mani sebab sentuhan sejak terbit fajar hingga terbenam matahari."
+    },
+    {
+      "title": "Pasal: Qadha' Puasa, Fidyah, Kafarat, dan I'tikaf",
+      "titleArabic": "فَصْلٌ فِي الْقَضَاءِ وَالْفِدْيَةِ وَالْكَفَّارَةِ وَالِاعْتِكَافِ",
+      "arabic": "مَنْ أَفْطَرَ فِيْ رَمَضَانَ بِعُذْرٍ وَجَبَ عَلَيْهِ الْقَضَاءُ، وَإِنْ أَفْطَرَ بِجِمَاعٍ آثِمٍ لَزِمَتْهُ الْكَفَّارَةُ الْعُظْمَى، وَيَلْزَمُ الْهَرِمَ وَالْمَرِيْضَ الَّذِيْ لَا يُرْجَى بُرْؤُهُ مُدٌّ لِكُلِّ يَوْمٍ. وَيُسَنُّ الِاعْتِكَافُ فِي الْمَسْجِدِ خُصُوْصًا فِي الْعَشْرِ الْأَوَاخِرِ مِنْ رَمَضَانَ، وَأَرْكَانُهُ الْمُعْتَكِفُ وَالْمَسْجِدُ وَاللُّبْثُ وَالنِّيَّةُ.",
+      "translation": "Barangsiapa berbuka di bulan Ramadhan karena udzur, wajib baginya mengqadha'. Apabila berbuka karena jima' yang berdosa di siang hari Ramadhan, wajib baginya membayar kafarat besar. Adapun orang tua renta dan orang sakit yang tidak diharapkan sembuhnya wajib membayar fidyah satu mud untuk setiap hari yang ditinggalkan. Disunnahkan pula ber-i'tikaf di masjid terutama pada sepuluh malam terakhir Ramadhan; rukunnya adalah orang yang ber-i'tikaf, masjid, berdiam diri, dan niat."
+    },
+    {
+      "title": "Bab Jual Beli: Rukun dan Syaratnya",
+      "titleArabic": "بَابُ الْبَيْعِ وَأَرْكَانِهِ وَشُرُوْطِهِ",
+      "arabic": "أَرْكَانُ الْبَيْعِ ثَلَاثَةٌ: عَاقِدَانِ وَمَعْقُوْدٌ عَلَيْهِ وَصِيْغَةٌ. فَيُشْتَرَطُ فِي الْعَاقِدِ التَّكْلِيْفُ وَالِاخْتِيَارُ، وَفِي الصِّيْغَةِ الْإِيْجَابُ وَالْقَبُوْلُ بِمَا يَدُلُّ عَلَى الرِّضَا مِنْ غَيْرِ تَخَلُّلِ كَلَامٍ أَجْنَبِيٍّ وَتَعْلِيْقٍ، وَفِي الْمَعْقُوْدِ عَلَيْهِ كَوْنُهُ طَاهِرًا مُنْتَفَعًا بِهِ مَمْلُوْكًا مَقْدُوْرًا عَلَى تَسْلِيْمِهِ مَعْلُوْمًا.",
+      "translation": "Rukun jual beli ada tiga: dua pihak yang berakad (penjual dan pembeli), barang dan harga yang diakadkan, serta shighat (ijab qabul). Disyaratkan bagi pihak yang berakad sifat mukallaf dan kebebasan memilih; pada shighat berupa ijab dan qabul yang menunjukkan kerelaan tanpa disela ucapan lain atau syarat gantungan; dan pada objek akad harus suci, bermanfaat, dimiliki secara sah, mampu diserahkan, dan diketahui secara jelas."
+    },
+    {
+      "title": "Pasal: Riba dan Jual Beli yang Dilarang",
+      "titleArabic": "فَصْلٌ فِي الرِّبَا وَالْبُيُوْعِ الْمَنْهِيِّ عَنْهَا",
+      "arabic": "يَحْرُمُ الرِّبَا فِي النَّقْدَيْنِ وَالْمَطْعُوْمَاتِ. فَيُشْتَرَطُ عِنْدَ بَيْعِ الرِّبَوِيِّ بِجِنْسِهِ ثَلَاثَةُ شُرُوْطٍ: التَّمَاثُلُ، وَالْحُلُوْلُ، وَالتَّقَابُضُ قَبْلَ التَّفَرُّقِ. وَعِنْدَ بَيْعِهِ بِغَيْرِ جِنْسِهِ مَعَ اتِّحَادِ الْعِلَّةِ شَرْطَانِ: الْحُلُوْلُ وَالتَّقَابُضُ. وَتَحْرُمُ بُيُوْعٌ كَثِيْرَةٌ كَبَيْعِ الْغَرَرِ وَبَيْعِ الْمُحْتَكِرِ وَتَلَقِّي الرُّكْبَانِ.",
+      "translation": "Riba diharamkan pada mata uang (emas-perak) dan bahan makanan. Ketika menjual barang ribawi dengan jenis yang sama disyaratkan tiga hal: sama takaran/timbangannya, tunai, dan serah terima sebelum berpisah. Ketika menjualnya dengan jenis yang berbeda namun satu illat (sama-sama makanan atau sama-sama alat tukar) disyaratkan dua hal: tunai dan serah terima di majelis. Diharamkan pula berbagai jual beli terlarang seperti jual beli gharar (ketidakjelasan), penimbunan barang pokok, dan mencegat kafilah dagang."
+    },
+    {
+      "title": "Pasal: Khiyar, Salam, Qiradh, dan Syirkah",
+      "titleArabic": "فَصْلٌ فِي الْخِيَارِ وَالسَّلَمِ وَالْقِرَاضِ وَالشَّرِكَةِ",
+      "arabic": "الْخِيَارُ ثَلَاثَةُ أَنْوَاعٍ: خِيَارُ الْمَجْلِسِ مَا لَمْ يَتَفَرَّقَا، وَخِيَارُ الشَّرْطِ إِلَى ثَلَاثَةِ أَيَّامٍ، وَخِيَارُ الْعَيْبِ بِالرَّدِّ فَوْرًا. وَالسَّلَمُ بَيْعُ مَوْصُوْفٍ فِي الذِّمَّةِ بِثَمَنٍ مَقْبُوْضٍ فِي الْمَجْلِسِ. وَالْقِرَاضُ دَفْعُ مَالٍ نَقْدٍ لِعَامِلٍ لِيَتَّجِرَ فِيْهِ وَالرِّبْحُ بَيْنَهُمَا. وَالشَّرِكَةُ جَائِزَةٌ فِي الْمِثْلِيَّاتِ.",
+      "translation": "Khiyar (hak pilih untuk melanjutkan atau membatalkan jual beli) ada tiga macam: khiyar majelis selama belum berpisah, khiyar syarat maksimal tiga hari, dan khiyar aib dengan mengembalikan barang cacat sesegera mungkin. Akad salam adalah jual beli barang yang disebutkan sifatnya dalam tanggungan dengan pembayaran tunai di majelis akad. Qiradh (mudharabah) adalah penyerahan modal uang tunai kepada pengelola untuk diperdagangkan dengan pembagian keuntungan sesuai kesepakatan. Sedangkan syirkah (perkongsian) sah pada harta yang sejenis."
+    },
+    {
+      "title": "Pasal: Gadai (Rahn), Hajr, Shulh, Hawalah, dan Dhaman",
+      "titleArabic": "فَصْلٌ فِي الرَّهْنِ وَالْحَجْرِ وَالصُّلْحِ وَالْحَوَالَةِ وَالضَّمَانِ",
+      "arabic": "يَجُوْزُ الرَّهْنُ بِتَوْثِيْقِ الدَّيْنِ بِعَيْنٍ يَصِحُّ بَيْعُهَا وَتَلْزَمُ بِالْقَبْضِ. وَالْحَجْرُ يَقَعُ عَلَى الصَّبِيِّ وَالْمَجْنُوْنِ وَالسَّفِيْهِ وَالْمُفْلِسِ. وَالصُّلْحُ جَائِزٌ عَنْ إِقْرَارٍ. وَالْحَوَالَةُ نَقْلُ الدَّيْنِ مِنْ ذِمَّةٍ إِلَى ذِمَّةٍ. وَالضَّمَانُ الْتِزَامُ دَيْنٍ فِي ذِمَّةِ الْغَيْرِ.",
+      "translation": "Gadai (rahn) diperbolehkan sebagai jaminan utang berupa barang yang sah diperjualbelikan dan akadnya mengikat setelah barang diterima. Pembekuan hak tasarruf (hajr) berlaku atas anak kecil, orang gila, orang boros/bodoh (safih), dan orang yang pailit. Perdamaian (shulh) sah apabila didasari pengakuan. Hawalah adalah pemindahan tanggungan utang dari satu pihak ke pihak lain. Adapun dhaman adalah penanggungan utang yang berada dalam tanggungan orang lain."
+    },
+    {
+      "title": "Pasal: Wakalah, Ijarah, Ariyah, dan Ghashab",
+      "titleArabic": "فَصْلٌ فِي الْوَكَالَةِ وَالْإِجَارَةِ وَالْعَارِيَةِ وَالْغَصْبِ",
+      "arabic": "تَصِحُّ الْوَكَالَةُ فِيْ كُلِّ تَصَرُّفٍ يَقْبَلُ النِّيَابَةَ وَهِيَ عَقْدٌ جَائِزٌ. وَالْإِجَارَةُ عَقْدٌ عَلَى مَنْفَعَةٍ مَعْلُوْمَةٍ مَقْصُوْدَةٍ قَابِلَةٍ لِلْبَذْلِ وَالْإِبَاحَةِ بِعِوَضٍ مَعْلُوْمٍ. وَالْعَارِيَةُ إِبَاحَةُ الِانْتِفَاعِ بِعَيْنٍ مَعَ بَقَائِهَا، وَالْغَصْبُ الِاسْتِيْلَاءُ عَلَى حَقِّ الْغَيْرِ عُدْوَانًا وَيَجِبُ رَدُّهُ وَأَرْشُ نَقْصِهِ وَأُجْرَتُهُ.",
+      "translation": "Wakalah (perwakilan) sah dalam setiap tindakan hukum yang menerima perwakilan dan merupakan akad yang tidak mengikat (ja'iz). Ijarah (sewa-menyewa) adalah akad atas manfaat yang jelas, dituju, dan boleh dimanfaatkan dengan imbalan yang jelas. Ariyah adalah pemberian izin mengambil manfaat suatu barang yang tetap utuh wujudnya. Sedangkan ghashab adalah penguasaan hak orang lain secara zalim, yang mewajibkan pengembalian barang, ganti rugi kerusakannya, serta biaya sewanya."
+    },
+    {
+      "title": "Pasal: Syuf'ah, Musaqah, Waqaf, Hibah, dan Luqathah",
+      "titleArabic": "فَصْلٌ فِي الشُّفْعَةِ وَالْمُسَاقَاةِ وَالْوَقْفِ وَالْهِبَةِ وَاللُّقَطَةِ",
+      "arabic": "الشُّفْعَةُ حَقُّ تَمَلُّكٍ قَهْرِيٌّ يَثْبُتُ لِلشَّرِيْكِ الْقَدِيْمِ عَلَى الْحَادِثِ. وَالْمُسَاقَاةُ دَفْعُ النَّخْلِ أَوِ الْعِنَبِ لِعَامِلٍ يَتَعَهَّدُهُ بِجُزْءٍ مَعْلُوْمٍ مِنَ الثَّمَرِ. وَالْوَقْفُ حَبْسُ مَالٍ يُمْكِنُ الِانْتِفَاعُ بِهِ مَعَ بَقَاءِ عَيْنِهِ عَلَى مَصْرِفٍ مُبَاحٍ. وَالْهِبَةُ تَمْلِيْكٌ فِي الْحَيَاةِ بِلَا عِوَضٍ وَتَلْزَمُ بِالْقَبْضِ. وَمَنْ وَجَدَ لُقَطَةً عَرَّفَهَا حَوْلًا.",
+      "translation": "Syuf'ah adalah hak kepemilikan paksa yang ditetapkan bagi mitra kepemilikan lama terhadap mitra baru. Musaqah adalah penyerahan pohon kurma atau anggur kepada pengelola untuk dirawat dengan imbalan bagian tertentu dari buahnya. Waqaf adalah menahan harta yang dapat dimanfaatkan dengan kekalnya wujud barang tersebut untuk disalurkan pada tujuan yang mubah. Hibah adalah pemberian kepemilikan semasa hidup tanpa imbalan dan mengikat setelah diterima. Barangsiapa menemukan barang temuan (luqathah), ia wajib mengumumkannya selama satu tahun."
+    },
+    {
+      "title": "Bab Wasiat dan Ilmu Waris (Faraidh)",
+      "titleArabic": "بَابُ الْوَصَايَا وَالْفَرَائِضِ",
+      "arabic": "تَصِحُّ الْوَصِيَّةُ بِمَعْلُوْمٍ وَمَجْهُوْلٍ مَا لَمْ تَزِدْ عَلَى الثُّلُثِ وَإِلَّا فَتُوقَفُ عَلَى إِجَازَةِ الْوَرَثَةِ، وَلَا وَصِيَّةَ لِوَارِثٍ إِلَّا بِإِجَازَتِهِمْ. وَالْإِرْثُ أَسْبَابُهُ قَرَابَةٌ وَنِكَاحٌ وَوَلَاءٌ. وَالْفُرُوْضُ الْمُقَدَّرَةُ سِتَّةٌ: النِّصْفُ، وَالرُّبْعُ، وَالثُّمُنُ، وَالثُّلُثَانِ، وَالثُّلُثُ، وَالسُّدُسُ.",
+      "translation": "Wasiat sah atas harta yang jelas maupun belum jelas selama tidak melebihi sepertiga harta warisan; jika melebihi, keabsahannya bergantung pada izin ahli waris, dan tidak sah wasiat kepada ahli waris kecuali dengan persetujuan ahli waris lainnya. Sebab-sebab mewarisi adalah hubungan kekerabatan, pernikahan yang sah, dan wala' (memerdekakan budak). Bagian pasti (furudh al-muqaddarah) dalam waris ada enam: setengah, seperempat, seperdelapan, dua pertiga, sepertiga, dan seperenam."
+    },
+    {
+      "title": "Bab Nikah: Rukun, Syarat, dan Perempuan yang Haram Dinikahi",
+      "titleArabic": "بَابُ النِّكَاحِ وَأَرْكَانِهِ وَالْمُحَرَّمَاتِ",
+      "arabic": "أَرْكَانُ النِّكَاحِ خَمْسَةٌ: زَوْجٌ، وَزَوْجَةٌ، وَوَلِيٌّ عَدْلٌ ذَكَرٌ مُكَلَّفٌ، وَشَاهِدَا عَدْلٍ، وَصِيْغَةُ إِيْجَابٍ وَقَبُوْلٍ. وَيَحْرُمُ نِكَاحُ الْمُحَرَّمَاتِ بِالنَّسَبِ أَوِ الرَّضَاعِ أَوِ الْمُصَاهَرَةِ، وَيَحْرُمُ الْجَمْعُ بَيْنَ الْأُخْتَيْنِ وَبَيْنَ الْمَرْأَةِ وَعَمَّتِهَا أَوْ خَالَتِهَا.",
+      "translation": "Rukun nikah ada lima: calon suami, calon istri, wali laki-laki mukallaf yang adil, dua orang saksi yang adil, serta shighat ijab dan qabul. Diharamkan menikahi perempuan yang haram dinikahi karena sebab nasab, sepersusuan (radha'), atau persemendaan (mushaharah), dan diharamkan mengumpulkan dalam satu pernikahan antara dua perempuan bersaudara serta antara seorang wanita dengan bibinya baik dari pihak ayah maupun ibu."
+    },
+    {
+      "title": "Pasal: Mahar, Walimah, dan Pembagian Giliran (Qasm)",
+      "titleArabic": "فَصْلٌ فِي الصَّدَاقِ وَالْوَلِيْمَةِ وَالْقَسْمِ",
+      "arabic": "يُسَنُّ تَسْمِيَةُ الصَّدَاقِ فِي الْعَقْدِ، وَكُلُّ مَا صَحَّ مَبِيْعًا صَحَّ صَدَاقًا، وَيَتَأَكَّدُ كُلُّهُ بِالْوَطْءِ وَالْمَوْتِ وَيَتَنَصَّفُ بِالطَّلَاقِ قَبْلَ الدُّخُوْلِ. وَتُسَنُّ وَلِيْمَةُ الْعُرْسِ وَتَجِبُ الْإِجَابَةُ إِلَيْهَا بِشُرُوْطٍ. وَيَجِبُ الْقَسْمُ بِالْعَدْلِ بَيْنَ الزَّوْجَاتِ فِي الْمَبِيْتِ.",
+      "translation": "Disunnahkan menyebutkan mahar di dalam akad nikah; segala sesuatu yang sah dijadikan objek jual beli sah pula dijadikan mahar. Mahar wajib dibayar penuh sebab persetubuhan atau kematian salah satu pasangan, dan wajib separuh bila terjadi perceraian sebelum dukhul. Disunnahkan mengadakan walimah pernikahan dan wajib menghadiri undangannya dengan syarat-syarat tertentu. Wajib pula berbuat adil dalam pembagian giliran bermalam (qasm) di antara para istri."
+    },
+    {
+      "title": "Pasal: Khulu', Thalaq, Raj'ah, Ila', Zhihar, Li'an, dan Iddah",
+      "titleArabic": "فَصْلٌ فِي الْخُلْعِ وَالطَّلَاقِ وَالرَّجْعَةِ وَالْإِيْلَاءِ وَالظِّهَارِ وَاللِّعَانِ وَالْعِدَّةِ",
+      "arabic": "الْخُلْعُ فُرْقَةٌ بِعِوَضٍ مَقْصُوْدٍ رَاجِعٍ لِجِهَةِ الزَّوْجِ. وَيَمْلِكُ الْحُرُّ ثَلَاثَ طَلْقَاتٍ وَلَهُ الرَّجْعَةُ فِي الرَّجْعِيِّ مَا لَمْ تَنْقَضِ الْعِدَّةُ. وَتُحَرَّمُ بَعْدَ الثَّلَاثِ حَتَّى تَنْكِحَ زَوْجًا غَيْرَهُ. وَعِدَّةُ الْمُتَوَفَّى عَنْهَا زَوْجُهَا أَرْبَعَةُ أَشْهُرٍ وَعَشْرٌ وَذَاتُ الْحَمْلِ وَضْعُهُ وَذَاتُ الْأَقْرَاءِ ثَلَاثَةُ قُرُوْءٍ.",
+      "translation": "Khulu' adalah perceraian dengan tebusan harta yang kembali kepada pihak suami. Suami yang merdeka memiliki hak tiga kali talak, dan berhak rujuk dalam talak raj'i selama masa iddah belum berakhir; setelah talak tiga, istri haram baginya hingga menikah dengan suami lain dan bercerai secara sah. Masa iddah wanita yang ditinggal mati suaminya adalah empat bulan sepuluh hari, wanita hamil hingga melahirkan, dan wanita yang masih haid adalah tiga kali suci (quru')."
+    },
+    {
+      "title": "Pasal: Nafkah dan Pengasuhan Anak (Hadhanah)",
+      "titleArabic": "فَصْلٌ فِي النَّفَقَاتِ وَالْحَضَانَةِ",
+      "arabic": "تَجِبُ نَفَقَةُ الزَّوْجَةِ الْمُمَكِّنَةِ مِنْ نَفْسِهَا عَلَى زَوْجِهَا بِحَسَبِ حَالِهِ يَسَارًا وَإِعْسَارًا وَتَوَسُّطًا مِنَ الطَّعَامِ وَالْكُسْوَةِ وَالْمَسْكَنِ. وَتَجِبُ نَفَقَةُ الْأُصُوْلِ وَالْفُرُوْعِ الْفُقَرَاءِ. وَحَقُّ الْحَضَانَةِ لِلْأُمِّ ثُمَّ لِأُمَّهَاتِهَا مَا لَمْ تَتَزَوَّجْ بِغَيْرِ ذِيْ مَحْرَمٍ.",
+      "translation": "Wajib atas suami menafkahi istrinya yang menyerahkan diri kepadanya sesuai kemampuan suami — kaya, miskin, atau menengah — meliputi makanan, pakaian, dan tempat tinggal. Wajib pula menafkahi orang tua (ushul) dan anak cucu (furu') yang fakir. Adapun hak mengasuh anak (hadhanah) berada pada ibu kemudian nenek dari pihak ibu selama sang ibu belum menikah lagi dengan laki-laki bukan mahram si anak."
+    },
+    {
+      "title": "Bab Jinayat, Hudud, dan Jihad",
+      "titleArabic": "بَابُ الْجِنَايَاتِ وَالْحُدُوْدِ وَالْجِهَادِ",
+      "arabic": "الْقَتْلُ ثَلَاثَةٌ: عَمْدٌ مَحْضٌ وَفِيْهِ الْقِصَاصُ، وَشِبْهُ عَمْدٍ، وَخَطَأٌ وَفِيْهِمَا الدِّيَةُ الْمُغَلَّظَةُ أَوِ الْمُخَفَّفَةُ عَلَى الْعَاقِلَةِ. وَتَجِبُ الْحُدُوْدُ بِالزِّنَا وَالْقَذْفِ وَالسَّرِقَةِ وَالشُّرْبِ وَقَطْعِ الطَّرِيْقِ وَالرِّدَّةِ. وَالْجِهَادُ فَرْضُ كِفَايَةٍ كُلَّ عَامٍ وَيَتَعَيَّنُ عِنْدَ دُخُوْلِ الْكُفَّارِ بَلْدَةً لِلْمُسْلِمِيْنَ.",
+      "translation": "Pembunuhan terbagi menjadi tiga: pembunuhan sengaja murni yang hukumannya adalah qishash, pembunuhan semi-sengaja, dan pembunuhan tidak sengaja yang keduanya mewajibkan diyat mughallazhah atau mukhaffafah atas keluarga pelaku ('aqilah). Hukuman had wajib ditegakkan atas perbuatan zina, menuduh zina tanpa bukti (qadzaf), pencurian, meminum khamr, perampokan, dan kemurtadan. Adapun jihad hukumnya fardhu kifayah setiap tahun dan menjadi fardhu ain apabila musuh kafir memasuki negeri kaum Muslimin."
+    },
+    {
+      "title": "Bab Peradilan, Kesaksian, Kemerdekaan Budak, dan Khatimah",
+      "titleArabic": "بَابُ الْقَضَاءِ وَالشَّهَادَاتِ وَالدَّعْوَى وَالْعِتْقِ وَالْخَاتِمَةِ",
+      "arabic": "يَجِبُ عَلَى الْقَاضِي التَّسْوِيَةُ بَيْنَ الْخَصْمَيْنِ وَيُحْكَمُ بِشَهَادَةِ الْعُدُوْلِ وَالْبَيِّنَةِ عَلَى الْمُدَّعِيْ وَالْيَمِيْنِ عَلَى مَنْ أَنْكَرَ. وَيَصِحُّ الْعِتْقُ بِالصَّرِيْحِ وَالْكِنَايَةِ مَعَ النِّيَّةِ. وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ وَصَلَّى اللّٰهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَآلِهِ وَصَحْبِهِ أَجْمَعِيْنَ.",
+      "translation": "Wajib bagi seorang hakim (qadhi) bersikap adil dan menyamakan perlakuan antara dua pihak yang bersengketa; putusan ditetapkan berdasarkan kesaksian orang-orang adil, di mana bukti dibebankan kepada penggugat dan sumpah dibebankan kepada pihak yang mengingkari. Memerdekakan budak sah dengan lafaz tegas (sharih) maupun kiasan (kinayah) disertai niat. Segala puji bagi Allah Tuhan semesta alam, dan semoga shalawat serta salam senantiasa tercurah kepada junjungan kita Nabi Muhammad beserta seluruh keluarga dan sahabatnya."
+    }
+  ]
+}
