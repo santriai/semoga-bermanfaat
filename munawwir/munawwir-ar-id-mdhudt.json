@@ -1,0 +1,105 @@
+{
+  "arabic": "رَجُلٌ / رَاجِلُونَ (Koreksi dari: راجولون)",
+  "arabicHarokat": "رَجِلَ - يَرْجَلُ - رَجَلًا / رَجُلٌ (ج: رِجَالٌ) / رَاجِلٌ (ج: رَاجِلُونَ)",
+  "latin": "Rajulun / Rājilūna (input: rājūlūn)",
+  "wordType": "isim",
+  "wordTypeIndo": "Isim Jāmid (jika merujuk pada رَجُلٌ) atau Jamak Mudzakkar Sālim dari Isim Fā'il (jika merujuk pada رَاجِلُونَ)",
+  "root": "ر - ج - ل",
+  "wazan": "فَعُلٌ (untuk رَجُلٌ) / فَاعِلُونَ (untuk رَاجِلُونَ)",
+  "page": "479",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "رَجِلَ / رَجُلَ",
+    "mudhari": "يَرْجَلُ / يَرْجُلُ",
+    "mashdar": "رَجَلًا / رُجُولَةً",
+    "fail": "رَاجِلٌ",
+    "maful": "مَرْجُولٌ",
+    "amr": "اِرْجَلْ",
+    "nahyi": "لَا تَرْجَلْ"
+  },
+  "singular": "رَجُلٌ (untuk jamak رِجَالٌ) / رَاجِلٌ (untuk jamak رَاجِلُونَ)",
+  "plural": "رِجَالٌ، رِجَالَاتٌ، أَرَاجِلُ (dari رَجُلٌ) / رَاجِلُونَ، رَجْلٌ، رُجَّالٌ (dari رَاجِلٌ)",
+  "gender": "mudzakkar",
+  "transitivity": "lazim",
+  "meanings": [
+    "Catatan Leksikografis: Lafal 'راجولون' bukan bentuk baku dalam bahasa Arab maupun Kamus Al-Munawwir; bentuk ini umumnya merupakan kesalahan tulis fonetik dari 'رَجُلٌ' (rajulun) atau salah ketik dari 'رَاجِلُونَ' (rājilūna)",
+    "رَجُلٌ (Rajulun): Orang laki-laki dewasa, pria, manusia (lawan dari perempuan)",
+    "رَجُلٌ (Rajulun): Suami, tokoh atau orang terpandang, serta manusia yang memiliki sifat kejantanan dan keteguhan",
+    "رَاجِلٌ / رَاجِلُونَ (Rājilūn): Para pejalan kaki, orang-orang yang berjalan kaki (tidak berkendaraan), pasukan infanteri atau berjalan kaki"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "عَلَى رِجْلِهِ",
+      "arabicPhrase": "سَارَ رَاجِلًا عَلَى رِجْلَيْهِ",
+      "meaning": "Berjalan kaki (tanpa mengendarai tunggangan atau kendaraan)"
+    },
+    {
+      "preposition": "فِي (رَجُلُ الدَّوْلَةِ)",
+      "arabicPhrase": "رَجُلُ الدَّوْلَةِ / رِجَالُ الْعِلْمِ",
+      "meaning": "Negarawan / para ahli ilmu (tokoh-tokoh terkemuka dalam suatu bidang)"
+    },
+    {
+      "preposition": "مِنْ (رَجُلٌ مِنْ)",
+      "arabicPhrase": "رَجُلٌ مِنْ صَالِحِي الْقَوْمِ",
+      "meaning": "Seseorang (laki-laki) yang berasal dari kalangan orang-orang saleh"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "وَجَاءَ مِنْ أَقْصَى الْمَدِينَةِ رَجُلٌ يَسْعَىٰ",
+      "latin": "Wa jā'a min aqṣal-madīnati rajulun yas'ā",
+      "translation": "Dan datanglah dari ujung kota seorang laki-laki dengan bergegas-gegas.",
+      "context": "Al-Qur'an Surah Yāsīn (36): 20"
+    },
+    {
+      "arabic": "فَإِنْ خِفْتُمْ فَرِجَالًا أَوْ رُكْبَانًا",
+      "latin": "Fa in khiftum fa rijālan au rukbānā",
+      "translation": "Jika kamu dalam keadaan takut (bahaya), maka shalatlah sambil berjalan kaki atau berkendaraan.",
+      "context": "Al-Qur'an Surah Al-Baqarah (2): 239 (lafal رِجَالًا bermakna para pejalan kaki)"
+    },
+    {
+      "arabic": "جَاءَ الرَّاجِلُونَ إِلَى الْمَسْجِدِ مُبَكِّرِينَ",
+      "latin": "Jā'ar-rājilūna ilal-masjidi mubakkirīn",
+      "translation": "Para pejalan kaki itu datang ke masjid lebih awal.",
+      "context": "Contoh kalimat bahasa Arab standar (Nahwu terapan)"
+    }
+  ],
+  "synonyms": [
+    "مَرْءٌ / اِمْرُؤٌ",
+    "ذَكَرٌ",
+    "مَاشٍ (ج: مَاشُونَ)"
+  ],
+  "antonyms": [
+    "اِمْرَأَةٌ",
+    "رَاكِبٌ (ج: رَاكِبُونَ / رُكْبَانٌ)"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "رِجْلٌ (ج: أَرْجُلٌ)",
+      "meaning": "Kaki (bagian tubuh dari pangkal paha ke bawah)",
+      "type": "Isim Jāmid (Muannats Majazi)"
+    },
+    {
+      "arabic": "رُجُولَةٌ / رُجُولِيَّةٌ",
+      "meaning": "Kejantanan, kedewasaan, keberanian, sifat kelaki-lakian",
+      "type": "Isim Mashdar"
+    },
+    {
+      "arabic": "اِرْتِجَالٌ",
+      "meaning": "Spontanitas, berbicara atau berpidato tanpa teks (improvisasi)",
+      "type": "Mashdar Bāb Ifti'āl"
+    },
+    {
+      "arabic": "تَرَجُّلٌ",
+      "meaning": "Turun dari kendaraan lalu berjalan kaki; menyisir rambut",
+      "type": "Mashdar Bāb Tafa''ul"
+    },
+    {
+      "arabic": "مِرْجَلٌ",
+      "meaning": "Kuali besar, ketel atau periuk tembaga",
+      "type": "Isim Ālat"
+    }
+  ],
+  "notes": "Dalam Kamus Al-Munawwir (entri akar kata ر-ج-ل), tidak ditemukan lema 'راجولون'. Penulisan 'راجولون' lazim terjadi akibat dua kemungkinan: (1) Penulisan fonetik bahasa Indonesia terhadap tanwin 'رَجُلٌ' (dibaca rajulun) dengan memanjangkan huruf mad alif dan waw, padahal tanwin dhammatain (-un) ditulis dengan harakat bukan huruf waw dan nun; atau (2) Salah ketik dari bentuk jamak mudzakkar salim 'رَاجِلُونَ' (rājilūna, bentuk tunggalnya رَاجِلٌ) yang bermakna para pejalan kaki. Secara kaidah Nahwu, jamak dari رَجُلٌ (laki-laki) bukanlah jamak mudzakkar salim (*rajulūna), melainkan jamak taksir 'رِجَالٌ'. Sedangkan 'رَاجِلٌ' sebagai isim fa'il boleh dijamakkan dengan jamak mudzakkar salim menjadi 'رَاجِلُونَ' (keadaan rafa') dan 'رَاجِلِينَ' (keadaan nashab dan jar)."
+}
