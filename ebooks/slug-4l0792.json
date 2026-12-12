@@ -1,0 +1,82 @@
+{
+  "status": "partial_structure_only",
+  "limitationNote": "Permintaan untuk menyajikan seluruh teks matan Arab asli secara lengkap, tanpa ringkasan, dan berharakat penuh dari kitab 'Al-'Awasim min al-Qawasim' karya Al-Qadi Abu Bakr Ibnul 'Arabi tidak dapat dipenuhi secara harfiah. Kitab ini merupakan karya klasik berukuran besar (terdiri atas ratusan halaman yang mencakup pembahasan kalam/ushuluddin serta pembelaan sejarah para Sahabat). Mereproduksi keseluruhan matan asli kata demi kata beserta harakat lengkap dari memori berisiko tinggi menghasilkan fabrikasi atau ketidakakuratan teks turats, serta melampaui batas kapasitas keluaran. Oleh karena itu, demi menjaga integritas ilmiah dan akurasi naskah, kolom teks Arab asli pada rincian bab dikosongkan (null) agar tidak menyajikan teks karangan sebagai matan asli, dan daftar di bawah ini menyajikan struktur tematik autentik kitab beserta ringkasan isinya.",
+  "profile": {
+    "name": "العواصم من القواصم",
+    "originalTitle": "العَوَاصِمُ مِنَ القَوَاصِمِ",
+    "author": "Al-Qadi Abu Bakr Muhammad ibn 'Abdillah ibn Muhammad al-Ma'afiri al-Ishbili al-Maliki (Ibnul 'Arabi)",
+    "field": "Aqidah (Ushuluddin), Bantahan Aliran (Radd 'ala al-Firaq), dan Sejarah Islam (Tarikh al-Khulafa' wa al-Sahabah)",
+    "about": "Al-'Awasim min al-Qawasim adalah kitab monumental karya ulama besar mazhab Maliki asal Andalusia, Al-Qadi Abu Bakr Ibnul 'Arabi. Kitab ini disusun dengan metode dialektis berupa 'Qasimah' (syubhat atau persoalan pelik yang dapat merusak keyakinan) yang dijawab dengan 'Asimah' (hujjah pelindung yang meluruskan pemahaman). Secara keseluruhan, naskah lengkap kitab ini terbagi menjadi dua bagian besar: bagian pertama membahas penyimpangan pemikiran filsafat, Batiniyyah, Mu'tazilah, dan kelompok-kelompok kalam lainnya; sedangkan bagian kedua—yang paling masyhur—membahas peristiwa-peristiwa sejarah pascawafatnya Nabi Muhammad SAW. Dalam bagian sejarah tersebut, penulis membersihkan nama baik para Sahabat dari tuduhan riwayat-riwayat lemah dan tendensius sejak peristiwa Saqifah hingga fitnah era Utsman, Ali, dan peristiwa Karbala. Kitab ini menjadi rujukan utama Ahlus Sunnah dalam menjaga sikap adil dan moderat terhadap sejarah generasi awal Islam.",
+    "authorBorn": "468 H / 1076 M di Sevilla (Isybiliyyah), Andalusia",
+    "authorDied": "543 H / 1148 M di Fez (Fas), Maroko",
+    "authorCentury": "Abad ke-5 hingga ke-6 Hijriah (Abad ke-11–12 Masehi)"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah Penulis dan Latar Belakang Penulisan Kitab",
+      "titleArabic": "مُقَدِّمَةُ الْمُؤَلِّفِ وَسَبَبُ تَأْلِيفِ الْكِتَابِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Ibnul 'Arabi menjelaskan dorongan penulisan kitab sekitar tahun 536 H saat berada di Andalusia, yaitu untuk membekali umat Islam dengan hujjah pelindung ('awasim) dalam menghadapi berbagai syubhat akidah dan kekacauan riwayat sejarah (qawasim)."
+    },
+    {
+      "title": "Bagian Pertama: Penyimpangan Filsafat dan Ilmu Kalam (Qawasim tentang Zat, Sifat, dan Kenabian)",
+      "titleArabic": "الْقِسْمُ الْأَوَّلُ: فِي الْعَقَائِدِ وَالرَّدِّ عَلَى الْفَلَاسِفَةِ وَأَهْلِ الْكَلَامِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Pembahasan mengenai kesesatan para filsuf yang mendahulukan akal atas wahyu, serta bantahan terhadap argumen mereka terkait keazalian alam, sifat-sifat Allah, dan hakikat kenabian."
+    },
+    {
+      "title": "Bantahan terhadap Kaum Batiniyyah, Qadariyyah, dan Mu'tazilah",
+      "titleArabic": "الرَّدُّ عَلَى الْبَاطِنِيَّةِ وَالْقَدَرِيَّةِ وَالْمُعْتَزِلَةِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Kritik tajam terhadap takwil menyimpang kaum Batiniyyah (Isma'iliyyah) yang merusak syariat, serta bantahan terhadap prinsip-prinsip Mu'tazilah dalam masalah takdir, pelaku dosa besar, dan sifat Allah."
+    },
+    {
+      "title": "Bantahan terhadap Mujassimah, Zahiriyyah, dan Penyimpangan Tasawuf Ekstrem",
+      "titleArabic": "الرَّدُّ عَلَى الْمُجَسِّمَةِ وَالظَّاهِرِيَّةِ وَغُلَاةِ الْمُتَصَوِّفَةِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Penolakan terhadap paham penyerupaan Allah dengan makhluk (tajsim), kritik terhadap kekakuan literalisme kelompok Zahiriyyah (termasuk kritik Ibnul 'Arabi terhadap Ibn Hazm), serta pelurusan terhadap praktik atau ungkapan tasawuf yang melampaui batas syariat."
+    },
+    {
+      "title": "Bagian Kedua: Wafatnya Nabi SAW dan Peristiwa Saqifah Bani Sa'idah",
+      "titleArabic": "الْقِسْمُ الثَّانِي: وَفَاةُ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَمْرُ السَّقِيفَةِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Menjelaskan keabsahan kekhalifahan Abu Bakr ash-Shiddiq r.a., meluruskan riwayat-riwayat seputar sakitnya Nabi SAW dan peristiwa Saqifah, serta membantah tuduhan perpecahan atau perampasan hak di kalangan Sahabat."
+    },
+    {
+      "title": "Kekhalifahan Abu Bakr ash-Shiddiq dan Umar bin al-Khaththab r.a.",
+      "titleArabic": "خِلَافَةُ أَبِي بَكْرٍ الصِّدِّيقِ وَعُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُمَا",
+      "arabic": null,
+      "translation": "Ringkasan isi: Penjelasan mengenai pengangkatan Umar melalui wasiat Abu Bakr, sistem syura yang dibentuk Umar menjelang wafatnya, serta pembelaan terhadap kebijakan keduanya termasuk isu tanah Fadak."
+    },
+    {
+      "title": "Kekhalifahan Utsman bin Affan r.a. dan Fitnah yang Menimpanya",
+      "titleArabic": "خِلَافَةُ عُثْمَانَ بْنِ عَفَّانَ رَضِيَ اللَّهُ عَنْهُ وَالْفِتْنَةُ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Membantah tuduhan nepotisme dan penyimpangan administratif yang diarahkan kepada Utsman bin Affan r.a., memaparkan keteguhan sikapnya untuk tidak menumpahkan darah kaum Muslimin, hingga peristiwa pengepungan dan syahidnya beliau."
+    },
+    {
+      "title": "Kekhalifahan Ali bin Abi Thalib r.a., Perang Jamal, Shiffin, dan Tahkim",
+      "titleArabic": "خِلَافَةُ عَلِيِّ بْنِ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ وَالْجَمَلُ وَصِفِّينُ وَالتَّحْكِيمُ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Menjelaskan ijtihad para Sahabat dalam peristiwa Jamal dan Shiffin, membantah riwayat palsu tentang tipu daya dalam peristiwa Tahkim antara Abu Musa al-Asy'ari dan 'Amr bin al-'Ash, serta menjelaskan munculnya kaum Khawarij."
+    },
+    {
+      "title": "Penyerahan Kekuasaan oleh Al-Hasan kepada Mu'awiyah r.a. ('Am al-Jama'ah)",
+      "titleArabic": "تَنَازُلُ الْحَسَنِ لِمُعَاوِيَةَ رَضِيَ اللَّهُ عَنْهُمَا وَعَامُ الْجَمَاعَةِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Menguraikan kemuliaan tindakan Al-Hasan bin Ali dalam menyatukan umat Islam dan memuji keutamaan Mu'awiyah bin Abi Sufyan serta meluruskan tuduhan terhadap kepemimpinannya."
+    },
+    {
+      "title": "Masa Yazid bin Mu'awiyah, Tragedi Karbala, Peristiwa Harrah, dan Abdullah bin az-Zubair",
+      "titleArabic": "مَقْتَلُ الْحُسَيْنِ رَضِيَ اللَّهُ عَنْهُ وَوَقْعَةُ الْحَرَّةِ وَأَمْرُ ابْنِ الزُّبَيْرِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Pembahasan kritis mengenai syahidnya Al-Husayn bin Ali r.a. di Karbala, peristiwa al-Harrah, dan konflik kekuasaan Abdullah bin az-Zubair dengan Bani Umayyah, dengan menekankan keharusan memverifikasi sanad riwayat sejarah."
+    },
+    {
+      "title": "Khatimah: Prinsip Ahlus Sunnah dalam Menyikapi Perselisihan Para Sahabat",
+      "titleArabic": "الْخَاتِمَةُ: مَوْقِفُ أَهْلِ السُّنَّةِ مِنْ شَجَرِ الصَّحَابَةِ",
+      "arabic": null,
+      "translation": "Ringkasan isi: Penegasan prinsip Ahlus Sunnah wal Jama'ah untuk menahan lisan dari mencela para Sahabat Nabi SAW, meyakini bahwa perselisihan mereka didasari ijtihad, serta menutup kitab dengan doa dan nasihat agar berpegang teguh pada riwayat yang sahih."
+    }
+  ]
+}
