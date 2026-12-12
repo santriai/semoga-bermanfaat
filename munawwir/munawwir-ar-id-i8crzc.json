@@ -1,0 +1,124 @@
+{
+  "arabic": "مَوْتٌ",
+  "arabicHarokat": "مَاتَ - يَمُوتُ - مَوْتًا وَمَمَاتًا",
+  "latin": "mawtun (māta - yamūtu - mawtan)",
+  "wordType": "isim",
+  "wordTypeIndo": "Isim Mashdar (kata benda dasar dari Fi'il Tsulatsi Mujarrad Bab I فَعَلَ - يَفْعُلُ, Mu'tal Ajwaf Wawi)",
+  "root": "م - و - ت",
+  "wazan": "فَعْلٌ (mashdar dari فَعَلَ - يَفْعُلُ)",
+  "page": "1366",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "مَاتَ (أصله: مَوَتَ)",
+    "mudhari": "يَمُوتُ (أصله: يَمْوُتُ)",
+    "mashdar": "مَوْتًا، مَمَاتًا",
+    "fail": "مَائِتٌ (صفة مشبهة: مَيِّتٌ / مَيْتٌ)",
+    "maful": "مَمُوتٌ (لازم، ويتعدى بحرف الجر)",
+    "amr": "مُتْ (أصله: اُمْوُتْ)",
+    "nahyi": "لَا تَمُتْ"
+  },
+  "singular": "مَوْتٌ (mashdar); مَيِّتٌ / مَيْتٌ (isim sifat untuk yang mati)",
+  "plural": "أَمْوَاتٌ، مَوْتَى (jamak dari مَيِّتٌ/مَيْتٌ); مِيَتٌ (untuk berbagai jenis kematian)",
+  "gender": "mudzakkar",
+  "transitivity": "lazim",
+  "meanings": [
+    "Kematian, maut, ajal, wafat, berpisahnya ruh dari jasad (hilangnya nyawa).",
+    "Ketandusan atau kekeringan (jika dinisbatkan kepada bumi/tanah yang tidak ditumbuhi tanaman).",
+    "Ketenangan, reda, atau berhentinya gerakan (seperti angin yang reda atau api yang padam menjadi abu).",
+    "Kebodohan, kekufuran, atau kehinaan jiwa dalam konteks kiasan sastra dan syar'i (kematian hati)."
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "مَاتَ عَنْ",
+      "arabicPhrase": "مَاتَ فُلَانٌ عَنْ وَلَدٍ وَمَالٍ",
+      "meaning": "Meninggal dunia dengan meninggalkan (mewariskan anak dan harta)"
+    },
+    {
+      "preposition": "مَاتَ فِي",
+      "arabicPhrase": "مَاتَ فِي سَبِيلِ اللهِ",
+      "meaning": "Wafat / gugur sebagai syuhada di jalan Allah"
+    },
+    {
+      "preposition": "مَاتَ + حَتْفَ أَنْفِهِ",
+      "arabicPhrase": "مَاتَ حَتْفَ أَنْفِهِ",
+      "meaning": "Meninggal secara wajar di atas tempat tidur (bukan karena terbunuh atau kecelakaan)"
+    },
+    {
+      "preposition": "مَاتَ + بِـ / مِنْ",
+      "arabicPhrase": "مَاتَ بِالْجُوعِ / مِنَ الْخَوْفِ",
+      "meaning": "Mati disebabkan oleh sesuatu (kelaparan / ketakutan)"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ",
+      "latin": "Kullu nafsin dzā'iqatul-mawti wa innamā tuwaffauna ujūrakum yaumal-qiyāmah",
+      "translation": "Setiap yang bernyawa pasti akan merasakan mati. Dan hanya pada hari Kiamat sajalah diberikan dengan sempurna balasanmu.",
+      "context": "Al-Qur'an Surah Ali 'Imran ayat 185"
+    },
+    {
+      "arabic": "أَكْثِرُوا ذِكْرَ هَاذِمِ اللَّذَّاتِ: الْمَوْتِ",
+      "latin": "Aktsirū dzikra hādzimil-ladzdzāti: al-mawti",
+      "translation": "Perbanyaklah mengingat pemutus segala kenikmatan, yaitu kematian.",
+      "context": "Hadis Riwayat At-Tirmidzi, An-Nasa'i, dan Ibnu Majah"
+    },
+    {
+      "arabic": "قَلْبٌ لَا يَخْشَعُ لِذِكْرِ اللهِ فَهُوَ فِي حُكْمِ الْمَوْتِ",
+      "latin": "Qalbun lā yakhsya'u lidzikrillāhi fahuwa fī hukmil-mawti",
+      "translation": "Hati yang tidak khusyuk saat mengingat Allah berada dalam hukum kematian (mati secara maknawi).",
+      "context": "Qaul Ulama / Konteks Tasawuf"
+    }
+  ],
+  "synonyms": [
+    "وَفَاةٌ",
+    "حَتْفٌ",
+    "مَنِيَّةٌ",
+    "حِمَامٌ",
+    "رَدًى",
+    "هَلَاكٌ"
+  ],
+  "antonyms": [
+    "حَيَاةٌ",
+    "عَيْشٌ",
+    "بَقَاءٌ"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "مَيِّتٌ / مَيْتٌ",
+      "meaning": "Yang mati, jenazah, mayat, atau bangkai (dibedakan penggunaannya dalam ilmu bahasa)",
+      "type": "Shifah Musyabbahah"
+    },
+    {
+      "arabic": "مَمَاتٌ",
+      "meaning": "Kematian; waktu atau tempat kematian",
+      "type": "Mashdar Mimi / Isim Zaman & Makan"
+    },
+    {
+      "arabic": "أَمَاتَ - يُمِيتُ - إِمَاتَةً",
+      "meaning": "Mematikan, mencabut nyawa, memadamkan, menghapuskan",
+      "type": "Fi'il Tsulatsi Mazid (Bab Af'ala)"
+    },
+    {
+      "arabic": "اِسْتَمَاتَ - يَسْتَمِيتُ",
+      "meaning": "Berani mati, berjuang mati-matian, pasrah menghadapi maut",
+      "type": "Fi'il Tsulatsi Mazid (Bab Istaf'ala)"
+    },
+    {
+      "arabic": "تَمَاوَتَ - يَتَمَاوَتُ",
+      "meaning": "Berpura-pura mati, menampakkan diri lemah tak berdaya",
+      "type": "Fi'il Tsulatsi Mazid (Bab Tafa'ala)"
+    },
+    {
+      "arabic": "مَوَاتٌ",
+      "meaning": "Tanah mati (lahan kosong tak bertuan dan tak tergarap), benda mati",
+      "type": "Isim (Istilah Fikih Muamalah: Ihya'ul Mawat)"
+    },
+    {
+      "arabic": "مَوْتَةٌ",
+      "meaning": "Satu kali kematian; pingsan/hilang kesadaran",
+      "type": "Isim Marrah"
+    }
+  ],
+  "notes": "Dalam kajian Shorof pesantren, fi'il مَاتَ termasuk bina Ajwaf Wawi (عين فعل-nya berupa huruf illat wawu) yang mengalami kaidah I'lal: asalnya مَوَتَ - يَمْوُتُ (Bab I فَعَلَ - يَفْعُلُ), lalu wawu pada madhi diganti alif karena berharakat dan sebelumnya fathah menjadi مَاتَ, sedangkan pada mudhari harakat dhammah wawu dipindah ke huruf mim yang sukun menjadi يَمُوتُ. Ketika bersambung dengan dhamir rafa' mutaharrik, ain fi'il dibuang dan fa' fi'il diberi dhammah sebagai isyarat wawu yang dibuang (مُتُّ، مُتَّ), namun sebagian dialek Arab membacanya dengan kasrah (مِتُّ) dari bab فَعِلَ - يَفْعَلُ. Dalam catatan leksikografi seperti Al-Munawwir, dibedakan pula secara halus antara مَيِّتٌ (dengan tasydid: sesuatu yang belum mati namun pasti akan mati, seperti dalam QS. Az-Zumar: 30 'إِنَّكَ مَيِّتٌ') dan مَيْتٌ (dengan sukun: sesuatu yang sudah benar-benar mati atau tidak bernyawa)."
+}
