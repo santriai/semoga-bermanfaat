@@ -1,0 +1,138 @@
+{
+  "arabic": "أَكَلَ",
+  "arabicHarokat": "أَكَلَ - يَأْكُلُ - أَكْلًا وَمَأْكَلًا",
+  "latin": "akala - ya'kulu - aklan wa ma'kalan",
+  "wordType": "fiil",
+  "wordTypeIndo": "Fi'il Tsulatsi Mujarrad Mahmuz Fa' (Bab I: فَعَلَ - يَفْعُلُ)",
+  "root": "أ - ك - ل",
+  "wazan": "فَعَلَ - يَفْعُلُ",
+  "page": "31",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "أَكَلَ",
+    "mudhari": "يَأْكُلُ",
+    "mashdar": "أَكْلًا / مَأْكَلًا",
+    "fail": "آكِلٌ",
+    "maful": "مَأْكُولٌ",
+    "amr": "كُلْ",
+    "nahyi": "لَا تَأْكُلْ"
+  },
+  "singular": "Tidak berlaku karena bentuk dasar adalah Fi'il (jika dibaca أَكْلٌ maka ia adalah Isim Mashdar; Isim Marrah-nya أَكْلَةٌ)",
+  "plural": "آكِلُونَ / أَكَلَةٌ (jamak dari isim fa'il آكِلٌ); مَأْكُولَاتٌ (jamak dari مَأْكُولٌ); أُكُلٌ (jamak dari أَكِيلٌ atau bermakna buah-buahan/makanan)",
+  "gender": "mudzakkar",
+  "transitivity": "mutaaddi",
+  "meanings": [
+    "Makan, menyantap, mengunyah dan menelan makanan",
+    "Melahap, membinasakan, atau menghanguskan (seperti api melahap kayu bakar)",
+    "Mengambil, menguasai, atau memakan harta secara tidak sah / batil, riba, dan suap (makna syar'i)",
+    "Mengikis, menggerogoti, atau merusak secara perlahan (seperti karat pada besi)",
+    "Terasa gatal atau perih (jika dinisbatkan pada kulit atau anggota tubuh)"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "أَكَلَ بِـ",
+      "arabicPhrase": "أَكَلَ بِالْيَدِ الْيُمْنَى",
+      "meaning": "Makan dengan menggunakan tangan kanan"
+    },
+    {
+      "preposition": "أَكَلَ مِنْ",
+      "arabicPhrase": "كُلُوا مِنْ طَيِّبَاتِ مَا رَزَقْنَاكُمْ",
+      "meaning": "Makan sebagian dari sesuatu (huruf مِنْ bermakna tab'idh/sebagian)"
+    },
+    {
+      "preposition": "أَكَلَ عَلَى",
+      "arabicPhrase": "أَكَلَ عَلَى فُلَانٍ حَقَّهُ",
+      "meaning": "Merampas, menahan, atau memakan hak orang lain secara zalim"
+    },
+    {
+      "preposition": "أَكَلَ لَحْمَ",
+      "arabicPhrase": "أَكَلَ لَحْمَ أَخِيهِ",
+      "meaning": "Makna majazi: menggunjing atau melakukan ghibah terhadap saudaranya"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "كُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا",
+      "latin": "Kuluu wasyrabuu wa laa tusrifuu",
+      "translation": "Makan dan minumlah, tetapi jangan berlebihan.",
+      "context": "QS. Al-A'raf: 31"
+    },
+    {
+      "arabic": "لَا تَأْكُلُوا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ",
+      "latin": "Laa ta'kuluu amwaalakum bainakum bil-baathil",
+      "translation": "Janganlah kalian saling memakan harta sesamamu dengan jalan yang batil.",
+      "context": "QS. An-Nisa: 29"
+    },
+    {
+      "arabic": "يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ",
+      "latin": "Yaa ghulaam, sammillaaaha, wa kul biyamiinika, wa kul mimmaa yaliika",
+      "translation": "Wahai anak, sebutlah nama Allah (bacalah basmalah), makanlah dengan tangan kananmu, dan makanlah dari makanan yang dekat denganmu.",
+      "context": "Hadis Riwayat Al-Bukhari dan Muslim"
+    }
+  ],
+  "synonyms": [
+    "طَعِمَ",
+    "تَنَاوَلَ",
+    "اِقْتَاتَ",
+    "تَغَذَّى"
+  ],
+  "antonyms": [
+    "صَامَ",
+    "أَمْسَكَ",
+    "جَاعَ"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "أَكْلٌ",
+      "meaning": "Perbuatan makan / makanan",
+      "type": "Isim Mashdar"
+    },
+    {
+      "arabic": "آكِلٌ",
+      "meaning": "Orang atau sesuatu yang memakan / pemakan",
+      "type": "Isim Fa'il"
+    },
+    {
+      "arabic": "مَأْكُولٌ",
+      "meaning": "Sesuatu yang dimakan / makanan (jamaknya مَأْكُولَاتٌ)",
+      "type": "Isim Maf'ul"
+    },
+    {
+      "arabic": "مَأْكَلٌ",
+      "meaning": "Tempat makan, waktu makan, atau sumber penghidupan/makanan",
+      "type": "Isim Makan / Isim Zaman / Mashdar Mimi"
+    },
+    {
+      "arabic": "أَكْلَةٌ",
+      "meaning": "Satu kali makan",
+      "type": "Isim Marrah"
+    },
+    {
+      "arabic": "أُكْلَةٌ",
+      "meaning": "Satu suapan makanan",
+      "type": "Isim Hai'ah / Isim Bermakna Suapan"
+    },
+    {
+      "arabic": "أُكُلٌ",
+      "meaning": "Buah-buahan, hasil tanaman, atau rezeki yang dimakan",
+      "type": "Isim"
+    },
+    {
+      "arabic": "أَكَّالٌ",
+      "meaning": "Orang yang sangat banyak makan / rakus",
+      "type": "Shighah Mubalaghah"
+    },
+    {
+      "arabic": "آكَلَ - يُؤَاكِلُ",
+      "meaning": "Makan bersama orang lain",
+      "type": "Fi'il Tsulatsi Mazid (Wazan فَاعَلَ)"
+    },
+    {
+      "arabic": "تَأَكَّلَ - يَتَأَكَّلُ",
+      "meaning": "Terkikis, aus, atau menyala-nyala karena marah",
+      "type": "Fi'il Tsulatsi Mazid (Wazan تَفَعَّلَ)"
+    }
+  ],
+  "notes": "Dalam kaidah Shorof pesantren, kata أَكَلَ termasuk Fi'il Mahmuz Fa' (huruf pertamanya berupa hamzah). Pada bentuk Fi'il Amr-nya, seharusnya mengikuti qiyas menjadi أُؤْكُلْ, namun karena sering digunakan dalam percakapan, hamzah washal dan hamzah fa' fi'ilnya dibuang untuk meringankan pengucapan (takhfif) sehingga menjadi كُلْ (sama perlakuannya dengan kata أَخَذَ menjadi خُذْ dan أَمَرَ menjadi مُرْ). Selain itu, apabila dibaca أَكْلٌ (fathah hamzah dan sukun kaf), ia bermakna mashdar (kegiatan makan), sedangkan أُكُلٌ (dhammah hamzah dan kaf) berarti buah atau hasil bumi yang dimakan."
+}
