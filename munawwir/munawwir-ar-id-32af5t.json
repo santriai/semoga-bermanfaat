@@ -1,0 +1,108 @@
+{
+  "arabic": "دَمَارٌ",
+  "arabicHarokat": "دَمَارٌ (مَصْدَرُ: دَمَرَ - يَدْمُرُ - دَمَارًا وَدُمُورًا)",
+  "latin": "Damārun",
+  "wordType": "isim",
+  "wordTypeIndo": "Isim Mashdar (Kata Benda Abstrak) dari Fi'il Tsulatsi Mujarrad Bab I (فَعَلَ - يَفْعُلُ)",
+  "root": "د - م - ر",
+  "wazan": "فَعَالٌ (timbangan mashdar untuk fi'il دَمَرَ - يَدْمُرُ)",
+  "page": "419",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "دَمَرَ",
+    "mudhari": "يَدْمُرُ",
+    "mashdar": "دَمَارًا / دُمُورًا / دَمْرًا",
+    "fail": "دَامِرٌ",
+    "maful": "مَدْمُورٌ",
+    "amr": "اُدْمُرْ",
+    "nahyi": "لَا تَدْمُرْ"
+  },
+  "singular": "دَمَارٌ",
+  "plural": "Tidak memiliki bentuk jamak standar (karena berupa Isim Mashdar yang bermakna abstrak/generik)",
+  "gender": "mudzakkar",
+  "transitivity": "lazim",
+  "meanings": [
+    "Kehancuran, kebinasaan, keruntuhan, atau kerusakan total",
+    "Kejelakan atau kesialan yang membawa pada kehancuran",
+    "Dalam akar kata fi'ilnya (دَمَرَ عَلَى القَوْمِ), bermakna masuk secara tiba-tiba atau menyerbu tanpa izin hingga menimbulkan kerusakan"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "الإضافة (Idhafah dengan الشَّامِل)",
+      "arabicPhrase": "أَسْلِحَةُ الدَّمَارِ الشَّامِلِ",
+      "meaning": "Senjata pemusnah massal (istilah politik dan militer kontemporer)"
+    },
+    {
+      "preposition": "بِـ (dengan fi'il حَلَّ)",
+      "arabicPhrase": "حَلَّ الدَّمَارُ بِالْمَدِينَةِ",
+      "meaning": "Kehancuran telah menimpa kota tersebut"
+    },
+    {
+      "preposition": "عَلَى (pada bentuk fi'il mazid دَمَّرَ)",
+      "arabicPhrase": "دَمَّرَ اللَّهُ عَلَيْهِمْ",
+      "meaning": "Allah telah membinasakan dan menghancurkan mereka (secara total)"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "الْحَرْبُ لَا تَجْلِبُ إِلَّا الدَّمَارَ وَالْخَرَابَ عَلَى الْبِلَادِ وَالْعِبَادِ.",
+      "latin": "Al-ḥarbu lā tajlibu illā ad-damāra wal-kharāba 'alāl-bilādi wal-'ibād.",
+      "translation": "Peperangan itu tidak mendatangkan apa pun kecuali kehancuran dan kerusakan bagi negeri dan penduduknya.",
+      "context": "Kalimat sastra dan jurnalistik Arab modern"
+    },
+    {
+      "arabic": "أَسْلِحَةُ الدَّمَارِ الشَّامِلِ تُهَدِّدُ أَمْنَ الْعَالَمِ وَاسْتِقْرَارَهُ.",
+      "latin": "Asliḥatud-damārisy-syāmili tuhaddidu amnal-'ālami wastiqrārah.",
+      "translation": "Senjata pemusnah massal mengancam keamanan dan stabilitas dunia.",
+      "context": "Konteks hubungan internasional dan berita kontemporer"
+    },
+    {
+      "arabic": "أَفَلَمْ يَسِيرُوا فِي الْأَرْضِ فَيَنْظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ مِنْ قَبْلِهِمْ ۚ دَمَّرَ اللَّهُ عَلَيْهِمْ",
+      "latin": "Afalam yasīrū fil-arḍi fayanẓurū kaifa kāna 'āqibatul-lażīna min qablihim, dammarallāhu 'alaihim.",
+      "translation": "Maka apakah mereka tidak mengadakan perjalanan di muka bumi sehingga mereka dapat memperhatikan bagaimana kesudahan orang-orang sebelum mereka; Allah telah menimpakan kebinasaan atas mereka.",
+      "context": "QS. Muhammad: 10 (penggunaan akar kata د-م-ر dalam bentuk fi'il mazid bab taf'il)"
+    }
+  ],
+  "synonyms": [
+    "هَلَاكٌ",
+    "خَرَابٌ",
+    "فَنَاءٌ",
+    "تَلَفٌ",
+    "بَوَارٌ"
+  ],
+  "antonyms": [
+    "عُمْرَانٌ",
+    "بِنَاءٌ",
+    "إِصْلَاحٌ",
+    "نَمَاءٌ"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "دَمَرَ - يَدْمُرُ",
+      "meaning": "Binasa, hancur, atau masuk tanpa izin",
+      "type": "Fi'il Tsulatsi Mujarrad (Bab I)"
+    },
+    {
+      "arabic": "دَمَّرَ - يُدَمِّرُ",
+      "meaning": "Menghancurkan, membinasakan, meruntuhkan (muta'addi)",
+      "type": "Fi'il Tsulatsi Mazid (Bab Taf'il)"
+    },
+    {
+      "arabic": "تَدْمِيرٌ",
+      "meaning": "Penghancuran, pembinasaan, perusakan",
+      "type": "Mashdar Bab Taf'il"
+    },
+    {
+      "arabic": "مُدَمِّرٌ / مُدَمِّرَةٌ",
+      "meaning": "Penghancur / Kapal perusak (istilah militer)",
+      "type": "Isim Fa'il Bab Taf'il"
+    },
+    {
+      "arabic": "مُدَمَّرٌ",
+      "meaning": "Yang dihancurkan, yang dibinasakan",
+      "type": "Isim Maf'ul Bab Taf'il"
+    }
+  ],
+  "notes": "Dalam Kamus Al-Munawwir dan kitab-kitab shorof klasik, akar kata (د - م - ر) pada bentuk Tsulatsi Mujarrad (دَمَرَ - يَدْمُرُ) bersifat lazim dengan makna 'binasa/hancur' (هَلَكَ), atau bermakna 'masuk tanpa izin/menyerbu' (دَخَلَ بِغَيْرِ إِذْنٍ). Apabila ingin memaknai 'menghancurkan' (transitif/muta'addi), maka digunakan bentuk Tsulatsi Mazid Bab Taf'il yakni دَمَّرَ - يُدَمِّرُ - تَدْمِيرًا dengan tad'if (tasydid) pada huruf mim. Kata دَمَارٌ sering kali dipertukarkan dalam terjemahan bebas dengan تَدْمِيرٌ, namun secara kaidah shorof, دَمَارٌ lebih menekankan pada kondisi kehancuran itu sendiri (hasil/keadaan), sedangkan تَدْمِيرٌ menekankan pada proses tindakan penghancurannya."
+}
