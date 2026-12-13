@@ -1,0 +1,128 @@
+{
+  "arabic": "أَرَادَ أَنْ يَرْجِعَ",
+  "arabicHarokat": "أَرَادَ - يُرِيدُ أَنْ يَرْجِعَ / أَرَادَ الرُّجُوعَ",
+  "latin": "arāda an yarji‘a / yurīdu ar-rujū‘a",
+  "wordType": "tarkib",
+  "wordTypeIndo": "Tarkib Fi'li (Frasa Verba gabungan antara Fi'il Tsulatsi Mazid 1 huruf 'أَرَادَ' dengan Mashdar Muawwal 'أَنْ يَرْجِعَ' atau Mashdar Sharih 'الرُّجُوعَ')",
+  "root": "ر - و - د (untuk 'أَرَادَ' = mau) + ر - ج - ع (untuk 'رَجَعَ' = pulang)",
+  "wazan": "أَفْعَلَ - يُفْعِلُ (أَرَادَ) + فَعَلَ - يَفْعِلُ (رَجَعَ، Bab II)",
+  "page": "475 (entri رَجَعَ) & 548 (entri أَرَادَ)",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "أَرَادَ أَنْ يَرْجِعَ (رَجَعَ)",
+    "mudhari": "يُرِيدُ أَنْ يَرْجِعَ (يَرْجِعُ)",
+    "mashdar": "إِرَادَةُ الرُّجُوعِ (رُجُوعًا / مَرْجِعًا)",
+    "fail": "مُرِيدُ الرُّجُوعِ (رَاجِعٌ)",
+    "maful": "مُرَادُ الرُّجُوعِ (مَرْجُوعٌ إِلَيْهِ)",
+    "amr": "أَرِدِ الرُّجُوعَ / اِرْجِعْ",
+    "nahyi": "لَا تُرِدِ الرُّجُوعَ / لَا تَرْجِعْ"
+  },
+  "singular": null,
+  "plural": null,
+  "gender": "mudzakkar",
+  "transitivity": "keduanya",
+  "meanings": [
+    "Mau pulang; hendak kembali ke rumah, kampung halaman, atau tempat asal.",
+    "Berkeinginan atau bermaksud untuk kembali setelah menyelesaikan suatu urusan, pekerjaan, atau perjalanan.",
+    "Dalam padanan Fusha lain yang senada di Kamus Al-Munawwir, makna 'mau pulang' juga sering diungkapkan dengan عَزَمَ عَلَى الْعَوْدَةِ (bertekad kembali), هَمَّ بِالرُّجُوعِ (hendak/bersiap pulang), atau قَفَلَ (pulang dari perjalanan jauh/safar)."
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "إِلَى (أَرَادَ الرُّجُوعَ إِلَى)",
+      "arabicPhrase": "يُرِيدُ الرُّجُوعَ إِلَى الْبَيْتِ",
+      "meaning": "Mau pulang menuju ke rumah (menunjukkan arah/tujuan pulang)."
+    },
+    {
+      "preposition": "مِنْ (رَجَعَ مِنْ)",
+      "arabicPhrase": "أَرَادَ أَنْ يَرْجِعَ مِنَ الْمَدْرَسَةِ",
+      "meaning": "Mau pulang dari sekolah/madrasah (menunjukkan titik asal keberangkatan)."
+    },
+    {
+      "preposition": "بِـ (هَمَّ بِـ)",
+      "arabicPhrase": "هَمَّ بِالرُّجُوعِ",
+      "meaning": "Sudah berniat kuat dan bersiap-siap hendak pulang."
+    },
+    {
+      "preposition": "عَنْ (رَجَعَ عَنْ)",
+      "arabicPhrase": "رَجَعَ عَنْ قَوْلِهِ",
+      "meaning": "Bukan bermakna pulang fisik, melainkan menarik kembali ucapan, pendapat, atau membatalkan niat."
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "أُرِيدُ أَنْ أَرْجِعَ إِلَى الْبَيْتِ الْآنَ لِأَنَّ الْوَقْتَ قَدْ تَأَخَّرَ.",
+      "latin": "Urīdu an arji‘a ilal-baiti al-āna li'annal-waqta qad ta'akhkhara.",
+      "translation": "Saya mau pulang ke rumah sekarang karena waktu sudah larut.",
+      "context": "Percakapan bahasa Arab Fusha sehari-hari (Hiwar Yaumi)."
+    },
+    {
+      "arabic": "يُرِيدُ الطُّلَّابُ الرُّجُوعَ إِلَى قُرَاهُمْ فِي عُطْلَةِ شَهْرِ رَمَضَانَ.",
+      "latin": "Yurīduṭ-ṭullābu ar-rujū‘a ilā qurāhum fī ‘uṭlati syahri Ramaḍāna.",
+      "translation": "Para santri/pelajar mau pulang ke kampung halaman mereka pada liburan bulan Ramadhan.",
+      "context": "Konteks kehidupan pesantren dan pendidikan."
+    },
+    {
+      "arabic": "كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا قَفَلَ مِنْ غَزْوٍ أَوْ حَجٍّ كَبَّرَ ثَلَاثًا.",
+      "latin": "Kānan-Nabiyyu ṣallallāhu ‘alaihi wa sallama iżā qafala min gazwin au ḥajjin kabbara ṡalāṡan.",
+      "translation": "Adalah Nabi shallallahu 'alaihi wa sallam apabila pulang dari peperangan atau ibadah haji, beliau bertakbir tiga kali.",
+      "context": "Hadits Shahih Al-Bukhari (penggunaan kata kerja 'قَفَلَ' yang bermakna khusus pulang dari safar)."
+    }
+  ],
+  "synonyms": [
+    "يُرِيدُ الْعَوْدَةَ",
+    "يَنْوِي الرُّجُوعَ",
+    "يَهَمُّ بِالِانْصِرَافِ",
+    "يَرْغَبُ فِي الْقُفُولِ",
+    "يَوَدُّ الْإِيَابَ"
+  ],
+  "antonyms": [
+    "يُرِيدُ الذَّهَابَ",
+    "يُرِيدُ الْمُكْثَ",
+    "يَنْوِي الْإِقَامَةَ",
+    "يَبْقَى"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "رُجُوعٌ",
+      "meaning": "Kepulangan / hal kembali",
+      "type": "Isim Mashdar (dari رَجَعَ)"
+    },
+    {
+      "arabic": "رَاجِعٌ",
+      "meaning": "Orang yang pulang / yang kembali",
+      "type": "Isim Fa'il (dari رَجَعَ)"
+    },
+    {
+      "arabic": "مَرْجِعٌ",
+      "meaning": "Tempat kembali / rujukan / referensi",
+      "type": "Isim Makan & Mashdar Mimi (jamak: مَرَاجِعُ)"
+    },
+    {
+      "arabic": "رَجْعَةٌ",
+      "meaning": "Satu kali kepulangan / rujuk (dalam istilah fikih)",
+      "type": "Isim Marrah"
+    },
+    {
+      "arabic": "مُرَاجَعَةٌ",
+      "meaning": "Pengulangan kembali / penelaahan ulang (muraja'ah)",
+      "type": "Mashdar Mufa'alah (dari رَاجَعَ)"
+    },
+    {
+      "arabic": "اِسْتِرْجَاعٌ",
+      "meaning": "Permintaan kembali / pengucapan kalimat istirja' (Inna lillahi wa inna ilaihi raji'un)",
+      "type": "Mashdar Istif'al (dari اِسْتَرْجَعَ)"
+    },
+    {
+      "arabic": "إِرَادَةٌ",
+      "meaning": "Kehendak / kemauan / niat",
+      "type": "Isim Mashdar (dari أَرَادَ)"
+    },
+    {
+      "arabic": "مُرِيدٌ",
+      "meaning": "Orang yang berkehendak / penuntut ilmu atau murid tarekat",
+      "type": "Isim Fa'il (dari أَرَادَ)"
+    }
+  ],
+  "notes": "1. Kaidah Tarkib: Untuk menyatakan frasa bahasa Indonesia 'mau pulang' (bermakna keinginan sekarang/akan datang), bahasa Arab Fusha lazim menggunakan Fi'il Mudhari 'يُرِيدُ' (atau 'أُرِيدُ' untuk saya) diikuti Mashdar Muawwal ('أَنْ' + Fi'il Mudhari Manshub, seperti أُرِيدُ أَنْ أَرْجِعَ) atau langsung diikuti Mashdar Sharih sebagai Maf'ul Bih ('أُرِيدُ الرُّجُوعَ').\n2. Kaidah Shorof & I'lal: Kata 'أَرَادَ' asalnya adalah 'أَرْوَدَ' (berwazan أَفْعَلَ dari akar ر-و-د), lalu mengalami I'lal dengan memindahkan harakat fathah huruf wawu ke huruf ra' sebelumnya dan mengganti wawu menjadi alif. Sedangkan 'رَجَعَ' adalah Fi'il Tsulatsi Mujarrad Shahih Bab II (فَعَلَ - يَفْعِلُ).\n3. Nuansa Semantik dalam Kamus Al-Munawwir: Bahasa Arab memiliki banyak kosakata spesifik untuk 'pulang': 'رَجَعَ' dan 'عَادَ' (pulang/kembali secara umum), 'اِنْصَرَفَ' (pulang atau bubar dari tempat kerja/majelis), 'قَفَلَ' (pulang dari perjalanan jauh/perang/haji), dan 'آبَ' (kembali ke tempat asal atau kembali kepada Allah). Jika kata 'mau' bermakna 'segera/akan' (bukan keinginan), cukup gunakan huruf istiqbal seperti 'سَأَرْجِعُ' (saya akan pulang) atau 'أَوْشَكْتُ أَنْ أَرْجِعَ' (saya hampir pulang)."
+}
