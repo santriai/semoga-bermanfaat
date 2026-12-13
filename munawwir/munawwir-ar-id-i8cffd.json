@@ -1,0 +1,121 @@
+{
+  "arabic": "شَيْخٌ",
+  "arabicHarokat": "شَيْخٌ (ج: شُيُوْخٌ، أَشْيَاخٌ، شِيْخَانٌ، مَشْيَخَةٌ)",
+  "latin": "Syaikhun",
+  "wordType": "isim",
+  "wordTypeIndo": "Isim Mufrod Mudzakkar (Isim Shifah/Dzat berwazan فَعْلٌ yang berakar dari Fi'il Tsulatsi Mujarrad Bab II Ajwaf Ya'i)",
+  "root": "ش - ي - خ",
+  "wazan": "فَعْلٌ (berasal dari fi'il فَعَلَ - يَفْعِلُ)",
+  "page": "752",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "شَاخَ",
+    "mudhari": "يَشِيْخُ",
+    "mashdar": "شَيْخًا / شَيْخُوْخَةً / شُيُوْخَةً",
+    "fail": "شَائِخٌ (dan sifat musyabbahah: شَيْخٌ)",
+    "maful": "- (Fi'il Lazim / tidak membutuhkan objek)",
+    "amr": "شِخْ",
+    "nahyi": "لَا تَشِخْ"
+  },
+  "singular": "شَيْخٌ",
+  "plural": "شُيُوْخٌ، أَشْيَاخٌ، شِيْخَانٌ، شِيَخَةٌ، مَشْيَخَةٌ، مَشِيْخَةٌ",
+  "gender": "mudzakkar",
+  "transitivity": "lazim",
+  "meanings": [
+    "Orang tua yang telah lanjut usia (umumnya di atas usia 50 tahun hingga masa tua)",
+    "Guru, kiai, ulama, atau mursyid (pembimbing spiritual/tarekat yang mumpuni ilmunya)",
+    "Kepala suku, pemuka adat, tetua kaum, atau pemimpin masyarakat",
+    "Gelar kehormatan akademis atau keagamaan bagi sosok yang disegani karena ilmu dan kesalehannya"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "Tatsniyah dengan Alif Lam (الشَّيْخَانِ)",
+      "arabicPhrase": "قَالَ الشَّيْخَانِ",
+      "meaning": "Dalam ilmu hadis bermakna Imam Bukhari dan Imam Muslim; dalam fikih Syafi'i bermakna Imam Ar-Rafi'i dan Imam An-Nawawi; dalam sejarah Islam bermakna Abu Bakar Ash-Shiddiq dan Umar bin Khattab"
+    },
+    {
+      "preposition": "Idhafah (شَيْخُ + الإِسْلَامِ)",
+      "arabicPhrase": "شَيْخُ الإِسْلَامِ",
+      "meaning": "Gelar kehormatan tertinggi bagi ulama besar yang menguasai ilmu-ilmu keislaman secara mendalam dan menjadi rujukan umat"
+    },
+    {
+      "preposition": "Idhafah (شَيْخُ + المَعْهَدِ / الطَّرِيْقَةِ)",
+      "arabicPhrase": "شَيْخُ المَعْهَدِ",
+      "meaning": "Pengasuh pondok pesantren / Kiai pemimpin pesantren atau guru besar tarekat (mursyid)"
+    },
+    {
+      "preposition": "Idhafah (شَيْخُ + القَبِيْلَةِ)",
+      "arabicPhrase": "شَيْخُ القَبِيْلَةِ",
+      "meaning": "Kepala suku atau tetua adat suatu kabilah"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "قَالَتْ يَا وَيْلَتَىٰ أَأَلِدُ وَأَنَا عَجُوزٌ وَهَٰذَا بَعْلِي شَيْخًا",
+      "latin": "Qālat yā wailatā a-alidu wa ana 'ajūzun wa hādzā ba'lī syaikhā",
+      "translation": "Dia (Sarah) berkata: Sungguh ajaib, mungkinkah aku akan melahirkan anak padahal aku sudah tua, dan suamiku ini pun sudah sangat tua?",
+      "context": "Al-Qur'an Surah Hud ayat 72 (makna usia lanjut)"
+    },
+    {
+      "arabic": "مَنْ لَا شَيْخَ لَهُ فَشَيْخُهُ الشَّيْطَانُ",
+      "latin": "Man lā syaikha lahū fa syaikhuhusy-syaithān",
+      "translation": "Barangsiapa yang tidak memiliki guru pembimbing (mursyid/kiai), maka gurunya adalah setan",
+      "context": "Qaul masyhur ulama tasawuf/pesantren mengenai pentingnya sanad keilmuan dan bimbingan guru"
+    },
+    {
+      "arabic": "أَكْرِمِ الشَّيْخَ لِسِنِّهِ وَعِلْمِهِ",
+      "latin": "Akrimisy-syaikha lisinnihī wa 'ilmihī",
+      "translation": "Muliakanlah orang tua/guru itu karena usianya dan keilmuannya",
+      "context": "Kalimat adab keseharian santri"
+    }
+  ],
+  "synonyms": [
+    "كَبِيْرُ السِّنِّ",
+    "مُسِنٌّ",
+    "عَالِمٌ",
+    "أُسْتَاذٌ",
+    "مُرْشِدٌ",
+    "زَعِيْمٌ"
+  ],
+  "antonyms": [
+    "شَابٌّ",
+    "فَتًى",
+    "غُلَامٌ",
+    "صَبِيٌّ",
+    "تِلْمِيْذٌ"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "شَيْخُوْخَةٌ",
+      "meaning": "Masa tua, usia lanjut, kepikunan karena tua",
+      "type": "Isim Mashdar"
+    },
+    {
+      "arabic": "شَيْخَةٌ",
+      "meaning": "Wanita tua; guru atau ustazah senior perempuan (Nyai)",
+      "type": "Isim Muannats"
+    },
+    {
+      "arabic": "شَاخَ - يَشِيْخُ",
+      "meaning": "Menjadi tua, bertambah usia hingga lanjut",
+      "type": "Fi'il Tsulatsi Mujarrad"
+    },
+    {
+      "arabic": "شَيَّخَ - يُشَيِّخُ",
+      "meaning": "Mengangkat seseorang sebagai syaikh/pemimpin; memanggil atau menganggap tua",
+      "type": "Fi'il Tsulatsi Mazid (Bab Taf'il)"
+    },
+    {
+      "arabic": "تَشَيَّخَ - يَتَشَيَّخُ",
+      "meaning": "Berlagak/bersikap seperti seorang syaikh (ulama); menjadi tua",
+      "type": "Fi'il Tsulatsi Mazid (Bab Tafa'ul)"
+    },
+    {
+      "arabic": "مَشْيَخَةٌ",
+      "meaning": "Dewan ulama, dewan masyayikh, atau pimpinan lembaga keagamaan",
+      "type": "Isim Jamak / Mashdar Mimi"
+    }
+  ],
+  "notes": "Dalam tradisi kitab kuning dan pesantren, kata شَيْخٌ mengalami perluasan makna dari arti leksikalnya (orang berusia lanjut) menjadi gelar penghormatan bagi orang yang matang secara keilmuan dan spiritual, meskipun secara usia mungkin masih relatif muda. Dalam kaidah Shorof, bentuk tashghir (pengecilan) dari kata ini adalah شُيَيْخٌ. Adapun bentuk muannats-nya adalah شَيْخَةٌ dengan jamak شَيْخَاتٌ. Perlu diperhatikan juga istilah الشَّيْخَانِ dalam literatur turats Islam yang rujukannya bergantung pada disiplin ilmunya (Hadis, Fikih Syafi'i, atau Tarikh)."
+}
