@@ -1,0 +1,62 @@
+{
+  "arabic": "أ",
+  "arabicHarokat": "أَ (Hamzah Istifham)",
+  "latin": "A",
+  "wordType": "harf",
+  "wordTypeIndo": "Huruf Istifham (Kata Tanya) yang berfungsi untuk menanyakan isi (tashdiq) atau pilihan (tashawwur)",
+  "root": "Tidak memiliki akar kata (karena termasuk huruf mabni)",
+  "wazan": "Tidak memiliki wazan (karena termasuk huruf)",
+  "page": "1",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "N/A",
+    "mudhari": "N/A",
+    "mashdar": "N/A",
+    "fail": "N/A",
+    "maful": "N/A",
+    "amr": "N/A",
+    "nahyi": "N/A"
+  },
+  "singular": "N/A",
+  "plural": "N/A",
+  "gender": "musytarak",
+  "transitivity": "N/A",
+  "meanings": [
+    "Apakah (kata tanya untuk menanyakan kebenaran suatu hal)",
+    "Partikel untuk menanyakan pilihan (sering diikuti dengan kata 'am' atau 'au')",
+    "Partikel untuk menegaskan sesuatu (istifham inkari atau taqrir)"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "أ ... أَم",
+      "arabicPhrase": "أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو؟",
+      "meaning": "Apakah Zaid yang di sisimu ataukah Amr? (Menanyakan pilihan)"
+    },
+    {
+      "preposition": "أ ... لَا",
+      "arabicPhrase": "أَأَنْتَ فَعَلْتَ هَذَا؟",
+      "meaning": "Apakah engkau yang melakukan ini? (Menanyakan kepastian)"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "أَأَنْتَ كَتَبْتَ الدَّرْسَ؟",
+      "latin": "A-anta katabta ad-darsa?",
+      "translation": "Apakah engkau yang menulis pelajaran itu?",
+      "context": "Istifham untuk tashdiq"
+    },
+    {
+      "arabic": "أَأَرْبَابٌ مُتَفَرِّقُونَ خَيْرٌ أَمِ اللَّهُ الْوَاحِدُ الْقَهَّارُ",
+      "latin": "A-arbabun mutafarriquna khairun amillahu al-wahidu al-qahhar",
+      "translation": "Manakah yang baik, tuhan-tuhan yang bermacam-macam itu ataukah Allah Yang Maha Esa lagi Maha Perkasa?",
+      "context": "QS. Yusuf: 39 (Istifham untuk pilihan)"
+    }
+  ],
+  "synonyms": [
+    "هَلْ"
+  ],
+  "antonyms": [],
+  "derivedWords": [],
+  "notes": "Hamzah istifham (أ) memiliki keistimewaan dibanding 'Hal' (هَلْ), yaitu dapat masuk ke dalam kalimat negatif (seperti أَلَمْ) dan dapat digunakan untuk menanyakan pilihan (tashawwur) dengan menyertakan 'am' (أَمْ)."
+}
