@@ -1,0 +1,66 @@
+{
+  "arabic": "أَزَلٌ",
+  "arabicHarokat": "أَزَلٌ - يَأْزَلُ (jarang digunakan sebagai fi'il)",
+  "latin": "Azal",
+  "wordType": "isim",
+  "wordTypeIndo": "Isim Jamid / Isim Mashdar yang menunjukkan waktu",
+  "root": "أ - ز - ل",
+  "wazan": "فَعَلٌ",
+  "page": "25",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "-",
+    "mudhari": "-",
+    "mashdar": "أَزَلٌ",
+    "fail": "أَزَلِيٌّ",
+    "maful": "-",
+    "amr": "-",
+    "nahyi": "-"
+  },
+  "singular": "أَزَلٌ",
+  "plural": "آزَالٌ",
+  "gender": "mudzakkar",
+  "transitivity": "lazim",
+  "meanings": [
+    "Masa lampau yang tidak ada permulaannya (keabadian masa lalu)",
+    "Zaman azali (masa sebelum adanya makhluk)",
+    "Kekekalan yang tidak berawal"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "Nisbah (Azaliyyun)",
+      "arabicPhrase": "عِلْمٌ أَزَلِيٌّ",
+      "meaning": "Ilmu yang bersifat azali (ilmu Allah yang tidak berawal)"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "عِلْمُ اللهِ أَزَلِيٌّ لَا بِدَايَةَ لَهُ",
+      "latin": "Ilmullahi azaliyyun laa bidayata lahu",
+      "translation": "Ilmu Allah itu azali (kekal tanpa permulaan), tidak ada awal baginya.",
+      "context": "Aqidah Ahlussunnah wal Jama'ah"
+    }
+  ],
+  "synonyms": [
+    "قِدَمٌ",
+    "أَبَدِيَّةٌ (dalam konteks keabadian)"
+  ],
+  "antonyms": [
+    "أَبَدٌ",
+    "حُدُوثٌ"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "أَزَلِيٌّ",
+      "meaning": "Bersifat azali, kekal tanpa permulaan",
+      "type": "Isim Mansub"
+    },
+    {
+      "arabic": "أَزَلِيَّةٌ",
+      "meaning": "Keazalian / Sifat azali",
+      "type": "Isim Mashdar Shina'i"
+    }
+  ],
+  "notes": "Dalam terminologi teologi Islam (Ilmu Kalam), 'Azal' merujuk pada masa sebelum penciptaan alam semesta, sedangkan 'Abad' merujuk pada masa depan yang tidak berkesudahan. Keduanya sering disandingkan untuk menjelaskan sifat Allah yang Qadim (Azali) dan Baqa' (Abadi)."
+}
