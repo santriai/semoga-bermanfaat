@@ -1,0 +1,83 @@
+{
+  "arabic": "عَمَلٌ",
+  "arabicHarokat": "عَمِلَ - يَعْمَلُ - عَمَلًا",
+  "latin": "‘amalun",
+  "wordType": "isim",
+  "wordTypeIndo": "Isim Masdar (Kata Benda Abstrak/Perbuatan)",
+  "root": "ع - م - ل",
+  "wazan": "فَعَلَ - يَفْعَلُ (Fi'il Tsulatsi Mujarrad Bab I)",
+  "page": "1028",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "عَمِلَ",
+    "mudhari": "يَعْمَلُ",
+    "mashdar": "عَمَلًا",
+    "fail": "عَامِلٌ",
+    "maful": "مَعْمُولٌ",
+    "amr": "اِعْمَلْ",
+    "nahyi": "لَا تَعْمَلْ"
+  },
+  "singular": "عَمَلٌ",
+  "plural": "أَعْمَالٌ",
+  "gender": "mudzakkar",
+  "transitivity": "mutaaddi",
+  "meanings": [
+    "Pekerjaan, perbuatan, tindakan, atau aktivitas",
+    "Karya, hasil usaha, atau produk dari suatu kegiatan",
+    "Dalam konteks syar'i: amal perbuatan (baik atau buruk) yang akan dimintai pertanggungjawaban di akhirat"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "عَمِلَ بِـ",
+      "arabicPhrase": "عَمِلَ بِالنَّصِيحَةِ",
+      "meaning": "Mengamalkan atau melaksanakan (nasihat/perintah)"
+    },
+    {
+      "preposition": "عَمِلَ عَلَى",
+      "arabicPhrase": "عَمِلَ عَلَى إِصْلَاحِهِ",
+      "meaning": "Berusaha keras untuk atau mengerjakan sesuatu demi tujuan tertentu"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ",
+      "latin": "Innamal a'malu bin-niyyat",
+      "translation": "Sesungguhnya setiap perbuatan itu tergantung pada niatnya",
+      "context": "Hadis Riwayat Bukhari & Muslim"
+    },
+    {
+      "arabic": "عَمِلَ الْعَامِلُ فِي الْمَصْنَعِ",
+      "latin": "‘amila al-‘amilu fil mashna’i",
+      "translation": "Pekerja itu bekerja di pabrik",
+      "context": "Penggunaan umum"
+    }
+  ],
+  "synonyms": [
+    "فِعْلٌ",
+    "شُغْلٌ",
+    "صُنْعٌ"
+  ],
+  "antonyms": [
+    "قَوْلٌ",
+    "بَطَالَةٌ"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "عَامِلٌ",
+      "meaning": "Pekerja / Buruh",
+      "type": "Isim Fa'il"
+    },
+    {
+      "arabic": "مَعْمَلٌ",
+      "meaning": "Laboratorium / Pabrik",
+      "type": "Isim Makan"
+    },
+    {
+      "arabic": "عَمِيلٌ",
+      "meaning": "Agen / Klien",
+      "type": "Sifat Musyabbahah"
+    }
+  ],
+  "notes": "Kata 'Amal' dalam Kamus Munawwir sering dibedakan dengan 'Fi'l'. 'Amal' cenderung merujuk pada perbuatan yang memerlukan kesengajaan, usaha, atau durasi waktu (pekerjaan), sedangkan 'Fi'l' lebih umum mencakup segala bentuk tindakan."
+}
