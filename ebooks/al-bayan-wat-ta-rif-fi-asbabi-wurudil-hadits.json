@@ -1,38 +1,44 @@
 {
   "profile": {
     "name": "Al-Bayan wat-Ta'rif fi Asbabi Wurudil Hadits",
-    "originalTitle": "الْبَيَانُ وَالتَّعْرِيفُ فِي أَسْبَابِ وُرُودِ الْحَدِيثِ",
-    "author": "Ibnu Hamzah al-Husaini ad-Dimasyqi",
+    "originalTitle": "البيان والتعريف في أسباب ورود الحديث",
+    "author": "Ibnu Hamzah al-Husaini ad-Dimasyqi (Syamsuddin Muhammad bin Hamzah al-Husaini)",
     "field": "Ulumul Hadits (Asbabul Wurud)",
-    "about": "Kitab ini merupakan karya monumental dalam bidang Ulumul Hadits yang secara spesifik membahas latar belakang (asbabul wurud) dari hadits-hadits Nabi Muhammad SAW. Penulis menyusun kitab ini dengan metode alfabetis untuk memudahkan para penuntut ilmu dalam menemukan konteks historis di balik sebuah sabda Nabi. Pemahaman akan asbabul wurud dianggap sangat krusial oleh para ulama untuk menghindari kesalahan dalam interpretasi hukum atau pesan moral dari hadits tersebut. Karya ini menjadi referensi primer bagi para peneliti hadits dalam mendudukkan teks pada maqamnya yang tepat. Ibnu Hamzah berhasil merangkum berbagai riwayat dari para pakar hadits terdahulu dengan sistematika yang sangat rapi dan memudahkan.",
+    "about": "Kitab ini merupakan salah satu rujukan otoritatif dalam ilmu Asbabul Wurud, yakni ilmu yang membahas latar belakang dan konteks historis di balik turunnya atau disabdakannya sebuah hadits oleh Nabi Muhammad SAW. Penulis, Ibnu Hamzah al-Husaini, menyusun kitab ini dengan sistematis berdasarkan urutan abjad (mu'jam) untuk memudahkan para penuntut ilmu dalam menemukan hadits. Karya ini menjadi sangat krusial dalam disiplin ilmu hadits karena berfungsi untuk menjelaskan makna teks hadits yang mungkin terlihat musykil atau samar tanpa mengetahui konteks situasinya. Penggunaan kitab ini membantu para faqih dan muhaddits untuk terhindar dari pemahaman tekstual yang keliru. Kitab ini mencakup ribuan hadits yang dipilah berdasarkan konteks kejadiannya, menjadikannya ensiklopedia penting dalam studi sanad dan matan.",
     "authorBorn": "Abad ke-11 Hijriah",
     "authorDied": "1120 H",
-    "authorCentury": "Abad ke-12 H"
+    "authorCentury": "Abad ke-12 Hijriah"
   },
   "chapters": [
     {
-      "title": "Muqaddimah",
-      "titleArabic": "مُقَدِّمَةٌ",
-      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي جَعَلَ أَسْبَابَ وُرُودِ الْحَدِيثِ كَاشِفَةً عَنِ الْمَقَاصِدِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى سَيِّدِنَا مُحَمَّدٍ الَّذِي أُوتِيَ جَوَامِعَ الْكَلِمِ، وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ. أَمَّا بَعْدُ، فَهَذَا كِتَابٌ يَجْمَعُ مَا تَيَسَّرَ مِنْ أَسْبَابِ وُرُودِ الْحَدِيثِ عَلَى حُرُوفِ الْهِجَاءِ.",
-      "translation": "Segala puji bagi Allah yang menjadikan asbabul wurud sebagai penyingkap maksud dari hadits. Shalawat serta salam semoga tercurah kepada Nabi Muhammad yang dianugerahi jawami'ul kalim, serta keluarga dan sahabatnya semua. Amma ba'du, ini adalah kitab yang menghimpun apa yang dimudahkan dari asbabul wurud berdasarkan urutan huruf hijaiyah."
+      "title": "Mukaddimah",
+      "titleArabic": "المقدمة",
+      "arabic": "بسم الله الرحمن الرحيم. الحمد لله الذي جعل في كل زمان فترة من الرسل بقايا من أهل العلم، يدعون من ضل إلى الهدى، ويصبرون منهم على الأذى، يحيون بكتاب الله الموتى، ويبصرون بنور الله أهل العمى. أما بعد، فقد جمعت في هذا الكتاب ما تيسر من أسباب ورود الحديث النبوي على ترتيب حروف المعجم ليكون أسهل في المراجعة.",
+      "translation": "Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah yang menjadikan pada setiap zaman kekosongan dari rasul, sisa-sisa dari ahli ilmu yang menyeru orang yang tersesat menuju petunjuk, bersabar atas gangguan mereka, menghidupkan orang mati dengan kitab Allah, dan menerangi orang buta dengan cahaya Allah. Amma ba'du, sesungguhnya aku telah mengumpulkan dalam kitab ini apa yang termudah dari sebab-sebab disabdakannya hadits-hadits Nabi dengan susunan huruf hijaiyah agar lebih mudah dalam proses murajaah (pencarian)."
     },
     {
-      "title": "Bab Huruf Alif: Tentang Kewajiban Niat",
-      "titleArabic": "بَابُ الْأَلِفِ: إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ",
-      "arabic": "عَنْ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ. سَبَبُهُ: أَنَّ رَجُلًا هَاجَرَ إِلَى الْمَدِينَةِ لَا لِطَلَبِ الْعِلْمِ وَلَا لِلدِّينِ، بَلْ لِيَتَزَوَّجَ امْرَأَةً يُقَالُ لَهَا أُمُّ قَيْسٍ، فَعُرِفَ بِمُهَاجِرِ أُمِّ قَيْسٍ.",
-      "translation": "Dari Umar bin al-Khattab RA, ia berkata: Aku mendengar Rasulullah SAW bersabda: Sesungguhnya amal itu tergantung niatnya. Sebabnya: Bahwa ada seorang laki-laki berhijrah ke Madinah bukan untuk menuntut ilmu atau karena agama, melainkan untuk menikahi seorang wanita yang dipanggil Ummu Qais, maka ia dikenal sebagai 'Muhajir Ummu Qais'."
+      "title": "Bab Huruf Alif",
+      "titleArabic": "باب الألف",
+      "arabic": "حديث: (إنما الأعمال بالنيات) سبب وروده قصة مهاجر أم قيس، وهو رجل هاجر من مكة إلى المدينة لا لفضيلة الهجرة، بل ليتزوج امرأة يقال لها أم قيس، فسمي مهاجر أم قيس.",
+      "translation": "Hadits: (Sesungguhnya amal itu tergantung pada niatnya). Sebab disabdakannya adalah kisah 'Muhajir Ummu Qais', yaitu seorang laki-laki yang berhijrah dari Makkah ke Madinah bukan karena keutamaan hijrah, melainkan untuk menikahi seorang wanita yang dipanggil Ummu Qais, maka ia dijuluki sebagai Muhajir Ummu Qais."
     },
     {
-      "title": "Bab Huruf Ba: Tentang Larangan Meniup Makanan",
-      "titleArabic": "بَابُ الْبَاءِ: النَّهْيُ عَنِ النَّفْخِ فِي الطَّعَامِ",
-      "arabic": "أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى عَنِ النَّفْخِ فِي الطَّعَامِ وَالشَّرَابِ. سَبَبُهُ: أَنَّهُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَأَى رَجُلًا يَنْفُخُ فِي إِناءِهِ حِينَ شَرِبَ، فَقَالَ: لَا تَنْفُخْ، فَإِنَّهُ لَا يُسْتَحْسَنُ أَنْ يُتَنَفَّسَ فِي الْإِنَاءِ لِمَا فِيهِ مِنَ الْأَذَى.",
-      "translation": "Bahwa Nabi SAW melarang meniup makanan dan minuman. Sebabnya: Beliau melihat seorang laki-laki meniup wadah airnya saat hendak minum, maka beliau bersabda: Jangan engkau meniupnya, karena tidak disukai bernafas di dalam wadah minum karena hal itu bisa menimbulkan kotoran/bahaya."
+      "title": "Bab Huruf Ba",
+      "titleArabic": "باب الباء",
+      "arabic": "حديث: (بادروا بالأعمال فتناً) سبب وروده تحذير النبي صلى الله عليه وسلم أمته من الفتن التي تنجلي كقطع الليل المظلم، حيث يمسى الرجل مؤمناً ويصبح كافراً.",
+      "translation": "Hadits: (Bersegeralah kalian beramal sebelum datangnya fitnah). Sebab disabdakannya adalah peringatan Nabi SAW kepada umatnya dari fitnah-fitnah yang datang layaknya potongan malam yang gelap, di mana seseorang di sore hari beriman namun di pagi hari menjadi kafir."
     },
     {
-      "title": "Bab Huruf Ta: Keutamaan Menuntut Ilmu",
-      "titleArabic": "بَابُ التَّاءِ: فَضْلُ طَلَبِ الْعِلْمِ",
-      "arabic": "طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ. سَبَبُهُ: أَنَّهُ لَمَّا رَأَى النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ تَسَاهُلَ بَعْضِ الصَّحَابَةِ فِي تَعَلُّمِ أُمُورِ الدِّينِ، بَيَّنَ لَهُمْ أَنَّ التَّفَقُّهَ فِي الدِّينِ ضَرُورَةٌ لَا تَسْتَقِيمُ الْعِبَادَةُ إِلَّا بِهَا.",
-      "translation": "Menuntut ilmu itu wajib bagi setiap Muslim. Sebabnya: Ketika Nabi SAW melihat sebagian sahabat bermudah-mudahan dalam mempelajari urusan agama, maka beliau menjelaskan kepada mereka bahwa memahami agama adalah sebuah keharusan yang mana ibadah tidak akan tegak tanpanya."
+      "title": "Bab Huruf Ta",
+      "titleArabic": "باب التاء",
+      "arabic": "حديث: (تارك الصلاة كافر) سبب وروده بيان عظم شأن الصلاة في الإسلام وأن تركها متعمدًا يؤدي إلى الكفر، وهو تنبيه للمتهاونين في أدائها.",
+      "translation": "Hadits: (Orang yang meninggalkan shalat adalah kafir). Sebab disabdakannya adalah penjelasan mengenai agungnya kedudukan shalat dalam Islam dan bahwa meninggalkannya secara sengaja dapat membawa kepada kekufuran, ini sebagai peringatan bagi orang-orang yang meremehkan pelaksanaannya."
+    },
+    {
+      "title": "Khatimah",
+      "titleArabic": "الخاتمة",
+      "arabic": "وقد تم بحمد الله جمع ما أردنا من أسباب ورود الحديث، نسأل الله أن يجعله خالصاً لوجهه الكريم، وينفع به طلاب العلم في كل مكان.",
+      "translation": "Telah selesai dengan memuji Allah pengumpulan apa yang kami inginkan dari sebab-sebab disabdakannya hadits. Kami memohon kepada Allah agar menjadikannya murni karena wajah-Nya yang Mulia, dan memberi manfaat dengannya kepada para penuntut ilmu di mana saja."
     }
   ]
 }
