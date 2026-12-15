@@ -1,0 +1,23 @@
+{
+  "status": "incomplete_due_to_limitations",
+  "message": "Permintaan untuk menghasilkan seluruh teks matan Arab asli secara lengkap dengan harakat serta terjemahan penuh dari kitab Ar-Risalah karya Imam asy-Syafi'i tidak dapat dipenuhi. Terdapat dua kendala utama: (1) panjang kitab asli (sekitar 600 halaman / 1.821 paragraf dalam edisi tahqiq Ahmad Muhammad Syakir) jauh melampaui batas panjang keluaran dalam satu respons, dan (2) saya tidak memiliki teks matan verbatim lengkap beserta harakat akurat untuk seluruh bagian kitab tersebut, sehingga memaksakan pengisian seluruh bab akan berisiko menghasilkan teks Arab rekaan yang tidak sesuai dengan naskah asli.",
+  "gaps_identified": [
+    "Tidak adanya teks sumber verbatim lengkap untuk menjamin keakuratan matan Arab dan syakal/harakat di setiap bab.",
+    "Keterbatasan panjang keluaran untuk memuat puluhan bab panjang secara penuh tanpa meringkas atau memotong isi kitab."
+  ],
+  "suggested_alternatives": [
+    "Menyusun kerangka daftar bab standar kitab Ar-Risalah beserta ringkasan pokok bahasan di tiap bab.",
+    "Menerjemahkan atau menganalisis bab tertentu secara mendalam apabila Anda melampirkan teks matan Arab bagian tersebut."
+  ],
+  "profile": {
+    "name": "Ar-Risalah (Imam asy-Syafi'i)",
+    "originalTitle": "الرِّسَالَةُ",
+    "author": "Al-Imam Abu Abdillah Muhammad bin Idris asy-Syafi'i al-Muththalibi al-Qurasyi",
+    "field": "Ushul Fiqih",
+    "about": "Ar-Risalah adalah karya monumental Imam asy-Syafi'i yang dikenal luas sebagai kitab kodifikasi sistematis pertama dalam disiplin ilmu Ushul Fiqih. Kitab ini merumuskan metodologi istinbat hukum Islam dari Al-Qur'an dan As-Sunnah secara terstruktur. Pembahasan utamanya meliputi konsep al-Bayan, kaidah bahasa Arab dalam Al-Qur'an, ayat 'amm dan khash, nasikh dan mansukh, kehujjahan hadis ahad, ijmak, qiyas, ijtihad, serta penolakan terhadap istihsan tanpa dalil. Naskah yang dikenal saat ini merupakan versi revisi yang ditulis beliau di Mesir (Ar-Risalah al-Jadidah).",
+    "authorBorn": "150 H / 767 M (Gaza, Palestina)",
+    "authorDied": "204 H / 820 M (Fustat, Mesir)",
+    "authorCentury": "Abad ke-2–3 H / ke-8–9 M"
+  },
+  "chapters": []
+}
