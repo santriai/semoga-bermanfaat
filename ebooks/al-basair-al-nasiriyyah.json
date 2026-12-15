@@ -1,0 +1,56 @@
+{
+  "profile": {
+    "name": "Al-Basair al-Nasiriyyah",
+    "originalTitle": "الْبَصَائِرُ النَّاصِرِيَّةُ فِي عِلْمِ الْمَنْطِقِ",
+    "author": "Zayn al-Din Abu al-Hasan 'Umar bin Sahlan al-Sawi",
+    "field": "Mantiq (Logika)",
+    "about": "Kitab Al-Basair al-Nasiriyyah merupakan karya monumental dalam bidang logika (mantiq) yang ditulis oleh al-Sawi untuk penguasa Nasiruddin Menguberdi. Kitab ini dikenal sebagai salah satu teks mantiq paling komprehensif yang menjembatani tradisi logika Aristotelian dengan tradisi intelektual Islam. Struktur kitab ini mengikuti tradisi filosofis dalam menyusun materi mulai dari pembahasan kata (lafadz), kategori (maqulat), hingga silogisme dan demonstrasi. Karya ini memiliki kedudukan tinggi dalam kurikulum madrasah klasik karena penjelasannya yang sistematis dan argumentatif. Kitab ini menjadi referensi utama bagi para penuntut ilmu untuk memahami metodologi berpikir benar guna menghindari kesalahan dalam berpikir (fallacy).",
+    "authorBorn": "Abad ke-6 Hijriyah",
+    "authorDied": "Sekitar tahun 545 H / 1150 M",
+    "authorCentury": "Abad ke-6 Hijriyah"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah",
+      "titleArabic": "مُقَدِّمَةٌ",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي جَعَلَ الْعَقْلَ نُورًا لِاسْتِخْرَاجِ الْمَعَارِفِ، وَنِظَامًا لِتَحْصِيلِ الْعُلُومِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِهِ مُحَمَّدٍ خَيْرِ الْخَلَائِقِ، وَعَلَى آلِهِ وَأَصْحَابِهِ أَجْمَعِينَ. أَمَّا بَعْدُ، فَهَذِهِ بَصَائِرُ فِي عِلْمِ الْمَنْطِقِ.",
+      "translation": "Segala puji bagi Allah yang menjadikan akal sebagai cahaya untuk mengeluarkan pengetahuan dan sistem untuk meraih ilmu. Shalawat dan salam semoga tercurah kepada Rasul-Nya, Muhammad, sebaik-baik makhluk, beserta keluarga dan sahabatnya semua. Adapun setelah itu, ini adalah kitab Al-Basair dalam ilmu mantiq."
+    },
+    {
+      "title": "Pembahasan tentang Lafadz dan Makna",
+      "titleArabic": "فَصْلٌ فِي الدَّلَالَةِ وَالْأَلْفَاظِ",
+      "arabic": "الدَّلَالَةُ هِيَ كَوْنُ الشَّيْءِ بِحَيْثُ إِذَا عُلِمَ لَزِمَ مِنْهُ عِلْمٌ بِشَيْءٍ آخَرَ. وَالْأَلْفَاظُ إِمَّا مُفْرَدَةٌ أَوْ مُرَكَّبَةٌ. وَالْمُفْرَدُ مَا لَا يَدُلُّ جُزْؤُهُ عَلَى جُزْءِ مَعْنَاهُ.",
+      "translation": "Dalalah (penunjukan) adalah kondisi di mana suatu hal, jika diketahui, maka mengharuskan adanya pengetahuan tentang hal lain. Lafadz itu terbagi menjadi mufrod (tunggal) dan murokkab (tersusun). Mufrod adalah lafadz yang bagian katanya tidak menunjukkan bagian maknanya."
+    },
+    {
+      "title": "Kategori (Maqulat)",
+      "titleArabic": "فَصْلٌ فِي الْمَقُولَاتِ الْعَشْرِ",
+      "arabic": "الْمَقُولَاتُ عَشْرٌ: الْجَوْهَرُ، وَالْكَمُّ، وَالْكَيْفُ، وَالْإِضَافَةُ، وَالْأَيْنَ، وَالْمَتَى، وَالْوَضْعُ، وَالْمِلْكُ، وَأَنْ يَفْعَلَ، وَأَنْ يَنْفَعِلَ.",
+      "translation": "Maqulat (kategori) itu ada sepuluh: Jauhar (substansi), Kam (kuantitas), Kaif (kualitas), Idhofah (relasi), Aina (tempat), Mata (waktu), Wad’u (posisi), Milki (kepemilikan), An-Yaf’ala (aksi), dan An-Yanfa’ila (pasivitas)."
+    },
+    {
+      "title": "Definisi (Al-Hadd)",
+      "titleArabic": "فَصْلٌ فِي الْحَدِّ وَالرَّسْمِ",
+      "arabic": "الْحَدُّ هُوَ الْمُرَكَّبُ مِنَ الْجِنْسِ الْقَرِيبِ وَالْفَصْلِ الْقَرِيبِ. وَالرَّسْمُ هُوَ الْمُرَكَّبُ مِنَ الْجِنْسِ الْقَرِيبِ وَالْخَاصَّةِ.",
+      "translation": "Hadd (definisi esensial) adalah sesuatu yang tersusun dari jenis (genus) terdekat dan pembeda (differentia) terdekat. Sedangkan Rosm (definisi aksidental) adalah sesuatu yang tersusun dari jenis terdekat dan sifat khusus (proprium)."
+    },
+    {
+      "title": "Tentang Proposisi (Qadhiyah)",
+      "titleArabic": "فَصْلٌ فِي الْقَضِيَّةِ",
+      "arabic": "الْقَضِيَّةُ هِيَ الْقَوْلُ الَّذِي يَصِحُّ أَنْ يُقَالَ لِقَائِلِهِ إِنَّهُ صَادِقٌ فِيهِ أَوْ كَاذِبٌ. وَهِيَ إِمَّا حَمْلِيَّةٌ أَوْ شَرْطِيَّةٌ.",
+      "translation": "Qadhiyah (proposisi) adalah perkataan yang benar jika dikatakan kepada pengucapnya bahwa ia benar atau salah di dalamnya. Ia terbagi menjadi Hamliyah (kategoris) atau Syarthiyah (kondisional)."
+    },
+    {
+      "title": "Tentang Silogisme (Qiyas)",
+      "titleArabic": "فَصْلٌ فِي الْقِيَاسِ",
+      "arabic": "الْقِيَاسُ قَوْلٌ مُؤَلَّفٌ مِنْ قَضَايَا، مَتَى سُلِّمَتْ لَزِمَ عَنْهَا بِذَاتِهَا قَوْلٌ آخَرُ. وَهُوَ إِمَّا اقْتِرَانِيٌّ أَوْ اسْتِثْنَائِيٌّ.",
+      "translation": "Qiyas (silogisme) adalah perkataan yang tersusun dari beberapa proposisi, yang apabila diterima, maka mengharuskan adanya perkataan lain secara inheren. Qiyas terbagi menjadi Iqtirani (kategoris) atau Istitsna'i (kondisional)."
+    },
+    {
+      "title": "Penutup (Khatimah)",
+      "titleArabic": "خَاتِمَةٌ",
+      "arabic": "وَهَذِهِ هِيَ الْقَوَاعِدُ الْكُلِّيَّةُ لِعِلْمِ الْمَنْطِقِ، فَمَنِ اسْتَحْكَمَهَا صَانَ ذِهْنَهُ عَنِ الْخَطَأِ فِي الْفِكْرِ، وَوَصَلَ إِلَى الْحَقَائِقِ بِالْبُرْهَانِ الصَّرِيحِ. وَاللَّهُ أَعْلَمُ.",
+      "translation": "Inilah kaidah-kaidah mendasar bagi ilmu mantiq. Barangsiapa menguasainya dengan baik, maka ia akan menjaga pikirannya dari kesalahan dalam berpikir dan sampai kepada kebenaran dengan bukti yang nyata. Wallahu a'lam."
+    }
+  ]
+}
