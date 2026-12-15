@@ -1,0 +1,123 @@
+{
+  "arabic": "أَفْطَرَ",
+  "arabicHarokat": "أَفْطَرَ - يُفْطِرُ - إِفْطَارًا",
+  "latin": "Afthara - Yufthiru - Ifthāran",
+  "wordType": "fiil",
+  "wordTypeIndo": "Fi'il Tsulatsi Mazid bi Harfin (Kata kerja berimbuhan satu huruf Hamzah Qatha' / Bab If'āl)",
+  "root": "ف - ط - ر",
+  "wazan": "أَفْعَلَ - يُفْعِلُ - إِفْعَالًا",
+  "page": "1063",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "أَفْطَرَ",
+    "mudhari": "يُفْطِرُ",
+    "mashdar": "إِفْطَارًا",
+    "fail": "مُفْطِرٌ",
+    "maful": "مُفْطَرٌ",
+    "amr": "أَفْطِرْ",
+    "nahyi": "لَا تُفْطِرْ"
+  },
+  "singular": "أَفْطَرَ (Bentuk fi'il mufrad mudzakkar ghaib; kata kerja tidak memiliki mufrod isim)",
+  "plural": "أَفْطَرُوا - يُفْطِرُونَ (Bentuk dhamir jamak mudzakkar untuk kata kerja ini)",
+  "gender": "mudzakkar",
+  "transitivity": "keduanya",
+  "meanings": [
+    "Berbuka puasa (mengakhiri ibadah puasa pada waktunya saat terbenam matahari)",
+    "Makan pagi atau sarapan (menikmati hidangan pertama di pagi hari)",
+    "Memasuki waktu berbuka puasa (sebagaimana kaidah hamzah li ad-dukhul fi az-zaman)",
+    "Tidak berpuasa atau membatalkan puasa (baik karena udzur syar'i maupun disengaja)",
+    "Memberi makan untuk berbuka puasa kepada orang lain (apabila berfungsi muta'addi)"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "عَلَى (dengan)",
+      "arabicPhrase": "أَفْطَرَ الصَّائِمُ عَلَى التَّمْرِ وَالْمَاءِ",
+      "meaning": "Orang yang berpuasa itu berbuka dengan kurma dan air"
+    },
+    {
+      "preposition": "فِي (di/pada)",
+      "arabicPhrase": "أَفْطَرَ الْمَرِيضُ فِي رَمَضَانَ",
+      "meaning": "Orang sakit itu tidak berpuasa (mengambil rukhsah berbuka) di bulan Ramadhan"
+    },
+    {
+      "preposition": "عِنْدَ (di sisi/tempat)",
+      "arabicPhrase": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ",
+      "meaning": "Orang-orang yang berpuasa telah berbuka di tempat kalian"
+    },
+    {
+      "preposition": "Tanpa Harf Jar (Muta'addi)",
+      "arabicPhrase": "أَفْطَرْتُ الصَّائِمَ",
+      "meaning": "Aku memberi makan berbuka kepada orang yang berpuasa (sepadan dengan makna فَطَّرْتُ)"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "إِذَا أَقْبَلَ اللَّيْلُ مِنْ هَا هُنَا وَأَدْبَرَ النَّهَارُ مِنْ هَا هُنَا وَغَرَبَتِ الشَّمْسُ فَقَدْ أَفْطَرَ الصَّائِمُ",
+      "latin": "Idzā aqbalal-lailu min hā hunā wa adbaran-nahāru min hā hunā wa gharabatisy-syamsu faqad aftharash-shā'imu",
+      "translation": "Apabila malam telah datang dari arah sini (timur), siang telah berlalu dari arah sini (barat), dan matahari telah terbenam, maka sungguh orang yang berpuasa telah masuk waktu berbuka.",
+      "context": "Hadis Riwayat Al-Bukhari dan Muslim tentang waktu berbuka puasa"
+    },
+    {
+      "arabic": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ وَأَكَلَ طَعَامَكُمُ الْأَبْرَارُ وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ",
+      "latin": "Afthara 'indakumush-shā'imūna wa akala tha'āmakumul-abrāru wa shallat 'alaikumul-malā'ikatu",
+      "translation": "Telah berbuka di tempat kalian orang-orang yang berpuasa, orang-orang baik telah menyantap hidangan kalian, dan para malaikat telah bershalawat (mendoakan kebaikan) untuk kalian.",
+      "context": "Hadis Riwayat Abu Dawud (Doa bagi tuan rumah yang menjamu buka puasa)"
+    },
+    {
+      "arabic": "أَفْطَرَ الطَّالِبُ فِي الصَّبَاحِ قَبْلَ أَنْ يَذْهَبَ إِلَى الْمَعْهَدِ",
+      "latin": "Aftharath-thālibu fish-shabāhi qabla an yadz-haba ilal-ma'hadi",
+      "translation": "Santri itu sarapan di pagi hari sebelum berangkat ke pesantren.",
+      "context": "Penggunaan Bahasa Arab Fusha Kontemporer"
+    }
+  ],
+  "synonyms": [
+    "فَطَرَ (berbuka - bentuk tsulatsi mujarrad)",
+    "تَنَاوَلَ الْفَطُورَ (sarapan)",
+    "نَقَضَ الصَّوْمَ (membatalkan puasa)",
+    "فَطَّرَ (memberi makan buka puasa)"
+  ],
+  "antonyms": [
+    "صَامَ (berpuasa)",
+    "أَمْسَكَ (menahan diri dari makan dan minum)",
+    "تَسَحَّرَ (makan sahur - sebagai lawan waktu)"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "فَطَرَ - يَفْطُرُ",
+      "meaning": "Membelah, menciptakan dari ketiadaan, memulai, atau berbuka puasa",
+      "type": "Fi'il Tsulatsi Mujarrad (Bab I)"
+    },
+    {
+      "arabic": "فَطَّرَ - يُفَطِّرُ",
+      "meaning": "Memberi makan berbuka puasa (lebih umum dipakai sebagai muta'addi)",
+      "type": "Fi'il Tsulatsi Mazid Bab Taf'il"
+    },
+    {
+      "arabic": "إِفْطَارٌ",
+      "meaning": "Berbuka puasa / jamuan buka puasa (Ifthar)",
+      "type": "Isim Mashdar"
+    },
+    {
+      "arabic": "فُطُورٌ / فَطُورٌ",
+      "meaning": "Makanan berbuka puasa atau sarapan pagi",
+      "type": "Isim (Kata Benda)"
+    },
+    {
+      "arabic": "مُفْطِرٌ (ج: مُفْطِرُونَ / مُفْطِرَاتٌ)",
+      "meaning": "Orang yang berbuka/tidak berpuasa; (jamak muannats: hal-hal yang membatalkan puasa)",
+      "type": "Isim Fa'il"
+    },
+    {
+      "arabic": "فِطْرَةٌ (ج: فِطَرٌ)",
+      "meaning": "Fitrah, kesucian asal, naluri bawaan, ciptaan",
+      "type": "Isim Hai'ah / Isim"
+    },
+    {
+      "arabic": "عِيْدُ الْفِطْرِ",
+      "meaning": "Hari Raya Idul Fitri (hari kembali berbuka/kembali suci)",
+      "type": "Tarkib Idhafi"
+    }
+  ],
+  "notes": "Dalam kaidah penulisan imla' yang baku, kata ini ditulis menggunakan Hamzah Qatha' (أَفْطَرَ), bukan Alif/Hamzah Washal (اَفْطَرَ), karena merupakan wazan أَفْعَلَ yang hamzahnya selalu terbaca baik di awal maupun di tengah kalimat. Menurut kaidah Shorof dalam kitab fiqih dan Kamus Al-Munawwir, bentuk mujarradnya (فَطَرَ) bermakna dasar membelah atau memulai (makan pertama kali setelah menahan diri). Saat dipindahkan ke wazan أَفْعَلَ (أَفْطَرَ), ia mengandung faedah shairurah atau dukhul fi az-zaman (memasuki waktu berbuka) sehingga berfungsi lazim, meskipun dalam riwayat bahasa klasik juga dapat berfungsi muta'addi dengan arti memberi buka puasa (sama seperti فَطَّرَ)."
+}
