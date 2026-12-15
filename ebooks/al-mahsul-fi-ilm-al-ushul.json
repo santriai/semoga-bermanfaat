@@ -1,0 +1,44 @@
+{
+  "profile": {
+    "name": "Al-Mahsul fi 'Ilm al-Ushul",
+    "originalTitle": "الْمَحْصُولُ فِي عِلْمِ الْأُصُولِ",
+    "author": "Imam Fakhruddin ar-Razi (Abu Abdillah Muhammad bin Umar bin al-Husain ar-Razi)",
+    "field": "Ushul Fiqh (Metodologi Hukum Islam)",
+    "about": "Kitab Al-Mahsul merupakan karya monumental Imam ar-Razi yang menjadi rujukan utama dalam disiplin ilmu Ushul Fiqh. Kitab ini mensintesis pemikiran-pemikiran dari al-Mu'tamad karya Abu al-Husain al-Bashri, al-Burhan karya Imam al-Juwaini, dan al-Mustashfa karya Imam al-Ghazali. Strukturnya yang sangat logis dan sistematis menjadikannya standar bacaan bagi para ulama untuk memahami metodologi istinbath hukum. Kitab ini mencakup pembahasan mendalam mulai dari hakikat dalil, hukum syara', hingga ijtihad dan fatwa. Hingga hari ini, ia dipelajari secara luas di dunia pesantren dan universitas Islam internasional sebagai puncak kematangan pemikiran ushuliyah.",
+    "authorBorn": "544 H / 1149 M",
+    "authorDied": "606 H / 1210 M",
+    "authorCentury": "Abad ke-6 dan 7 Hijriah"
+  },
+  "chapters": [
+    {
+      "title": "Mukaddimah Kitab",
+      "titleArabic": "مُقَدِّمَةُ الْكِتَابِ",
+      "arabic": "قَالَ الشَّيْخُ الْإِمَامُ الْفَخْرُ الرَّازِيُّ: الْحَمْدُ لِلَّهِ الَّذِي أَوْضَحَ مَنَاهِجَ الْأُصُولِ، وَنَصَرَ بِحُجَجِهِ مَذَاهِبَ الْفُحُولِ. أَمَّا بَعْدُ، فَهَذَا كِتَابٌ يَحْتَوِي عَلَى مُهِمَّاتِ مَسَائِلِ الْأُصُولِ، مُسْتَمَدٌّ مِنْ كُتُبِ الْمُتَقَدِّمِينَ وَالْمُتَأَخِّرِينَ.",
+      "translation": "Imam Fakhr ar-Razi berkata: Segala puji bagi Allah yang telah menjelaskan jalan-jalan ushul, dan memenangkan mazhab para tokoh besar dengan hujah-hujah-Nya. Adapun setelah itu, ini adalah kitab yang memuat masalah-masalah penting ushul, yang disarikan dari kitab-kitab ulama terdahulu dan kemudian."
+    },
+    {
+      "title": "Bab Pembahasan Pertama: Hakikat Ilmu dan Dzann",
+      "titleArabic": "الْفَصْلُ الْأَوَّلُ فِي مَاهِيَّةِ الْعِلْمِ وَالظَّنِّ",
+      "arabic": "اعْلَمْ أَنَّ الْعِلْمَ هُوَ اعْتِقَادٌ جَازِمٌ مُطَابِقٌ لِلْوَاقِعِ عَنْ دَلِيلٍ. وَأَمَّا الظَّنُّ فَهُوَ تَجْوِيزُ أَمْرَيْنِ أَحَدُهُمَا أَرْجَحُ مِنْ صَاحِبِهِ.",
+      "translation": "Ketahuilah bahwa ilmu adalah keyakinan yang pasti, sesuai dengan realitas, yang didasarkan pada dalil. Adapun dzan (prasangka kuat) adalah memperbolehkan dua kemungkinan, di mana salah satunya lebih kuat daripada yang lainnya."
+    },
+    {
+      "title": "Bab Hukum Syara'",
+      "titleArabic": "الْفَصْلُ فِي الْحُكْمِ الشَّرْعِيِّ",
+      "arabic": "الْحُكْمُ هُوَ خِطَابُ اللَّهِ الْمُتَعَلِّقُ بِأَفْعَالِ الْمُكَلَّفِينَ بِالِاقْتِضَاءِ أَوْ التَّخْيِيرِ أَوْ الْوَضْعِ.",
+      "translation": "Hukum adalah khitab (firman) Allah yang berkaitan dengan perbuatan para mukallaf, baik dalam bentuk tuntutan (iqtidha'), pilihan (takhyir), atau penetapan (wadh')."
+    },
+    {
+      "title": "Bab Kewajiban (Wajib)",
+      "titleArabic": "فِي الْوَاجِبِ",
+      "arabic": "الْوَاجِبُ هُوَ مَا يُذَمُّ تَارِكُهُ شَرْعًا فِي بَعْضِ الْأَوْقَاتِ.",
+      "translation": "Wajib adalah sesuatu yang pelakunya dicela oleh syariat jika ia meninggalkannya pada waktu-waktu tertentu."
+    },
+    {
+      "title": "Bab Pembahasan Dalil dan Sumber Hukum",
+      "titleArabic": "فِي الْأَدِلَّةِ الشَّرْعِيَّةِ",
+      "arabic": "الْأَدِلَّةُ الشَّرْعِيَّةُ أَرْبَعَةٌ: الْكِتَابُ، وَالسُّنَّةُ، وَالْإِجْمَاعُ، وَالْقِيَاسُ.",
+      "translation": "Dalil-dalil syariat ada empat: Al-Qur'an (Kitab), As-Sunnah, Al-Ijma' (konsensus), dan Al-Qiyas (analogi)."
+    }
+  ]
+}
