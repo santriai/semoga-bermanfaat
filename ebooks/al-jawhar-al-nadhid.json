@@ -1,0 +1,56 @@
+{
+  "profile": {
+    "name": "Al-Jawhar al-Nadhid",
+    "originalTitle": "الجوهر النضيد في شرح منطق التجريد",
+    "author": "Jamal al-Din al-Hasan ibn Yusuf ibn Mutahhar al-Hilli (Allamah al-Hilli)",
+    "field": "Mantiq (Logika)",
+    "about": "Kitab Al-Jawhar al-Nadhid merupakan syarah (penjelasan) otoritatif atas kitab 'Tajrid al-Mantiq' karya Nasir al-Din al-Tusi. Kitab ini dianggap sebagai teks standar dalam kurikulum Mantiq di berbagai hawzah dan institusi pendidikan Islam klasik. Penulis menjelaskan prinsip-prinsip definisi, proposisi, silogisme, dan pembuktian secara sistematis. Ia memadukan tradisi logika Aristotelian dengan kerangka epistemologi Islam. Kedalaman analisisnya menjadikan kitab ini rujukan utama bagi mereka yang mendalami filsafat dan teologi.",
+    "authorBorn": "1250 M / 648 H",
+    "authorDied": "1325 M / 726 H",
+    "authorCentury": "Abad ke-7 dan ke-8 Hijriah"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah: Hakikat Logika",
+      "titleArabic": "الْمُقَدِّمَةُ فِي حَقِيْقَةِ الْمَنْطِقِ",
+      "arabic": "اَلْمَنْطِقُ آلةٌ قَانُونِيَّةٌ تَعْصِمُ مُرَاعَاتُهَا الذِّهْنَ عَنِ الْخَطَأِ فِي الْفِكْرِ. وَمَوْضُوعُهُ الْمَعْلُومَاتُ التَّصَوُّرِيَّةُ وَالتَّصْدِيقِيَّةُ.",
+      "translation": "Logika adalah instrumen (alat) yang bersifat kaidah yang dengannya seseorang terjaga dari kesalahan dalam berpikir. Objek kajiannya adalah pengetahuan yang bersifat konsepsi (tashawwur) dan pengetahuan yang bersifat afirmasi/penilaian (tashdiq)."
+    },
+    {
+      "title": "Bab Pertama: Tentang Tashawwur (Konsepsi)",
+      "titleArabic": "الْبَابُ الْأَوَّلُ فِي التَّصَوُّرَاتِ",
+      "arabic": "وَالتَّصَوُّرُ إِمَّا مُفْرَدٌ وَإِمَّا مُرَكَّبٌ. وَالْمُفْرَدُ هُوَ مَا لَا يَدُلُّ جُزْؤُهُ عَلَى جُزْءِ مَعْنَاهُ. وَالْمُرَكَّبُ مَا يَدُلُّ جُزْؤُهُ عَلَى جُزْءِ مَعْنَاهُ.",
+      "translation": "Tashawwur terbagi menjadi mufrad (tunggal) dan murakkab (komposit). Mufrad adalah sesuatu yang bagian dari katanya tidak menunjukkan pada bagian dari maknanya. Sedangkan murakkab adalah sesuatu yang bagian dari katanya menunjukkan pada bagian dari maknanya."
+    },
+    {
+      "title": "Bab Kedua: Kulli dan Juz'i",
+      "titleArabic": "الْبَابُ الثَّانِي فِي الْكُلِّيِّ وَالْجُزْئِيِّ",
+      "arabic": "الْكُلِّيُّ هُوَ الَّذِي لَا يَمْنَعُ نَفْسُ مَفْهُومِهِ مِنَ وُقُوعِ الشَّرِكَةِ فِيهِ. وَالْجُزْئِيُّ هُوَ الَّذِي يَمْنَعُ نَفْسُ مَفْهُومِهِ مِنْ ذَلِكَ.",
+      "translation": "Kulli (Universal) adalah sesuatu yang konsepnya tidak menghalangi persekutuan (pada banyak individu). Sedangkan Juz'i (Partikular) adalah sesuatu yang konsepnya menghalangi hal tersebut (hanya untuk satu individu)."
+    },
+    {
+      "title": "Bab Ketiga: Lima Universal (Al-Kulliyat Al-Khams)",
+      "titleArabic": "الْبَابُ الثَّالِثُ فِي الْكُلِّيَّاتِ الْخَمْسِ",
+      "arabic": "الْكُلِّيَّاتُ خَمْسَةٌ: الْجِنْسُ، وَالنَّوْعُ، وَالْفَصْلُ، وَالْخَاصَّةُ، وَالْعَرَضُ الْعَامُّ.",
+      "translation": "Kulliyat (Universal) ada lima: Jins (genus), Nau' (spesies), Fashl (diferensia/pembeda), Khashah (propi), dan 'Aradh 'Aam (aksiden umum)."
+    },
+    {
+      "title": "Bab Keempat: Definisi (Qaul Syarih)",
+      "titleArabic": "الْبَابُ الرَّابِعُ فِي الْقَوْلِ الشَّارِحِ",
+      "arabic": "الْحَدُّ هُوَ الْمُرَكَّبُ مِنَ الْجِنْسِ الْقَرِيبِ وَالْفَصْلِ الْقَرِيبِ. وَالرَّسْمُ هُوَ الْمُرَكَّبُ مِنَ الْجِنْسِ الْقَرِيبِ وَالْخَاصَّةِ.",
+      "translation": "Hadd (definisi esensial) adalah susunan dari genus dekat dan diferensia dekat. Sedangkan Rasm (definisi deskriptif) adalah susunan dari genus dekat dan propi."
+    },
+    {
+      "title": "Bab Kelima: Tentang Tashdiq (Afirmasi/Proposisi)",
+      "titleArabic": "الْبَابُ الْخَامِسُ فِي التَّصْدِيقَاتِ",
+      "arabic": "التَّصْدِيقُ هُوَ إِدْرَاكُ أَنَّ النِّسْبَةَ وَاقِعَةٌ أَوْ لَيْسَتْ بِوَاقِعَةٍ. وَأَدَاتُهُ الْقَضِيَّةُ.",
+      "translation": "Tashdiq adalah pemahaman bahwa suatu relasi (predikasi) adalah terjadi atau tidak terjadi. Perangkatnya adalah proposisi (qadhiyah)."
+    },
+    {
+      "title": "Khatimah: Kesimpulan Logika",
+      "titleArabic": "خَاتِمَةٌ فِي خُلاَصَةِ الْقَوَاعِدِ",
+      "arabic": "وَقَدِ انْتَهَيْنَا إِلَى بَيَانِ الْأَقْيِسَةِ وَشُرُوطِ الْإِنْتَاجِ وَالْمَطَالِبِ الْيَقِينِيَّةِ مِنَ الْبُرْهَانِ وَالْخَطَابَةِ وَالْجَدَلِ.",
+      "translation": "Dan kami telah sampai pada penjelasan tentang silogisme, syarat-syarat validitas penyimpulan, serta tuntutan-tuntutan kepastian dari burhan (demonstrasi), khitabah (retorika), dan jadal (dialektika)."
+    }
+  ]
+}
