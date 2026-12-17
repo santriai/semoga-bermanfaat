@@ -1,0 +1,50 @@
+{
+  "profile": {
+    "name": "Alfiyah as-Suyuthi fi 'Ilmil Hadits",
+    "originalTitle": "أَلْفِيَّةُ السُّيُوطِيِّ فِي عِلْمِ الْحَدِيثِ",
+    "author": "Jalaluddin Abdurrahman bin Abu Bakar as-Suyuthi (Jalaluddin as-Suyuthi)",
+    "field": "Musthalah al-Hadits (Ilmu Hadits)",
+    "about": "Kitab ini merupakan nazham atau syair yang terdiri dari seribu bait yang disusun oleh Imam as-Suyuthi untuk merangkum ilmu hadits. Beliau meringkas kitab 'Muqaddimah' karya Ibnu ash-Shalah dengan gaya bahasa yang sangat padat dan mendalam. Kitab ini menjadi rujukan utama para penuntut ilmu di pesantren karena mencakup kaidah-kaidah krusial dalam meneliti sanad dan matan hadits. Sang muallif menunjukkan kepakarannya dalam menyusun materi yang sistematis mulai dari definisi hadits shahih hingga pembahasan rijalul hadits. Keberadaannya melengkapi tradisi penulisan nazham dalam literatur turath Islam.",
+    "authorBorn": "849 H",
+    "authorDied": "911 H",
+    "authorCentury": "Abad ke-9 dan ke-10 Hijriah"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah",
+      "titleArabic": "مُقَدِّمَةٌ",
+      "arabic": "بِسْمِ إِلَاهِي أَبْتَدِي بِالْحَمْدِ لَا ... وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللهِ الْمُصْطَفَى",
+      "translation": "Dengan menyebut nama Tuhanku, aku memulai dengan puji-pujian, dan sholawat serta salam tercurah kepada Rasulullah al-Musthafa."
+    },
+    {
+      "title": "Pembagian Hadits Berdasarkan Derajatnya",
+      "titleArabic": "قِسْمَةُ الْحَدِيثِ إِلَى صَحِيحٍ وَحَسَنٍ وَضَعِيفٍ",
+      "arabic": "وَالْحَدِيثُ حَدُّهُ عِنْدَ أَهْلِهِ ... مَا أُضِيفَ لِلنَّبِيِّ أَوْ لِصَحَابِيٍّ أَوْ تَابِعِيٍّ وَمَا بَعْدَهُمْ",
+      "translation": "Hadits menurut ahlinya adalah segala sesuatu yang disandarkan kepada Nabi, sahabat, tabi'in, dan generasi setelahnya."
+    },
+    {
+      "title": "Hadits Shahih",
+      "titleArabic": "الْحَدِيثُ الصَّحِيحُ",
+      "arabic": "فَالصَّحِيحُ مَا اتَّصَلَ سَنَدُهُ بِنَقْلِ عَدْلٍ ضَابِطٍ عَنْ مِثْلِهِ",
+      "translation": "Hadits Shahih adalah hadits yang bersambung sanadnya, diriwayatkan oleh perawi yang adil dan dhabith (kuat hafalannya) dari perawi yang setara dengannya."
+    },
+    {
+      "title": "Hadits Hasan",
+      "titleArabic": "الْحَدِيثُ الْحَسَنُ",
+      "arabic": "وَالْحَسَنُ الْمَعْرُوفُ مَخْرَجًا وَاشْتَهَرَتْ رِجَالُهُ وَعَلَا أَوْ قَصُرَ",
+      "translation": "Hadits Hasan adalah hadits yang dikenal makhrajnya, masyhur perawinya, baik sanadnya tinggi maupun pendek."
+    },
+    {
+      "title": "Hadits Dhaif",
+      "titleArabic": "الْحَدِيثُ الضَّعِيفُ",
+      "arabic": "وَكُلُّ مَا عَنْ رُتْبَةِ الْحَسَنِ قَصُرْ ... فَهُوَ الضَّعِيفُ وَهُوَ أَقْسَامٌ تُذْكَرُ",
+      "translation": "Dan setiap hadits yang derajatnya lebih rendah dari derajat hasan, maka ia disebut dhoif, dan ia memiliki pembagian yang akan disebutkan."
+    },
+    {
+      "title": "Khatimah",
+      "titleArabic": "خَاتِمَةٌ",
+      "arabic": "وَتَمَّتِ الْأَلْفِيَّةُ بِحَمْدِ اللهِ ... وَسُؤَالُ الْعَفْوِ عَنْ كُلِّ زَلَلِ",
+      "translation": "Selesailah Alfiyah ini dengan memuji Allah, dan memohon ampun atas segala kesalahan."
+    }
+  ]
+}
