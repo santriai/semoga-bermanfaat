@@ -1,0 +1,110 @@
+{
+  "arabic": "دُبُرَ الصَّلَاةِ",
+  "arabicHarokat": "دُبُرَ الصَّلَاةِ (دُبُرٌ ج أَدْبَارٌ + صَلَاةٌ ج صَلَوَاتٌ)",
+  "latin": "Dubura ash-ṣalāti",
+  "wordType": "tarkib",
+  "wordTypeIndo": "Tarkib Idhafi (Susunan Mudhaf dan Mudhaf Ilaih); دُبُرَ sebagai Zharaf Zaman (Maf'ul Fih) Manshub, sedangkan الصَّلَاةِ sebagai Mudhaf Ilaih Majrur",
+  "root": "د - ب - ر (untuk kata دُبُر) dan ص - ل - و (untuk kata الصَّلَاة)",
+  "wazan": "فُعُلٌ (دُبُرٌ) + فَعَلَةٌ (صَلَاةٌ, asalnya صَلَوَةٌ)",
+  "page": "[angka/halaman spesifik belum terverifikasi, rujuk kitab asli/Perpus Digital]",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "دَبَرَ (akar fi'il dari دُبُر)",
+    "mudhari": "يَدْبُرُ",
+    "mashdar": "دَبْرًا / دُبُورًا",
+    "fail": "دَابِرٌ",
+    "maful": "مَدْبُورٌ",
+    "amr": "اُدْبُرْ",
+    "nahyi": "لَا تَدْبُرْ"
+  },
+  "singular": "دُبُرٌ (bagian pertama) dan صَلَاةٌ (bagian kedua)",
+  "plural": "أَدْبَارُ الصَّلَوَاتِ (دُبُرٌ jamaknya أَدْبَارٌ, dan صَلَاةٌ jamaknya صَلَوَاتٌ)",
+  "gender": "mudzakkar",
+  "transitivity": "keduanya",
+  "meanings": [
+    "Sesudah shalat / sehabis shalat / tepat setelah selesai menunaikan shalat (makna paling umum dalam hadits dan fikih)",
+    "Penghujung shalat / bagian akhir dari shalat sebelum salam (menurut sebagian konteks hadits dan penafsiran ulama terkait doa sebelum salam)",
+    "Secara harfiah: bagian belakang atau akhir dari ibadah shalat (دُبُرٌ berarti belakang, ekor, akhir, atau dubur/pantat, lawan dari قُبُلٌ; sedangkan الصَّلَاةُ berarti ibadah shalat, doa, atau rahmat)"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "فِي + دُبُرِ الصَّلَاةِ",
+      "arabicPhrase": "فِي دُبُرِ كُلِّ صَلَاةٍ",
+      "meaning": "Di penghujung setiap shalat (sebelum salam) atau tepat sesudah selesai setiap shalat"
+    },
+    {
+      "preposition": "دُبُرَ (tanpa huruf jar, sebagai Zharaf)",
+      "arabicPhrase": "دُبُرَ الصَّلَوَاتِ الْمَكْتُوبَاتِ",
+      "meaning": "Sesudah shalat-shalat fardhu (wajib)"
+    },
+    {
+      "preposition": "أَدْبَارَ (bentuk jamak sebagai Zharaf)",
+      "arabicPhrase": "أَدْبَارَ السُّجُودِ",
+      "meaning": "Sehabis sujud / setelah selesai melaksanakan shalat (sebagaimana ungkapan dalam Al-Qur'an Surah Qaf)"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "لَا تَدَعَنَّ فِي دُبُرِ كُلِّ صَلَاةٍ أَنْ تَقُولَ: اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+      "latin": "Lā tada'anna fī duburi kulli ṣalātin an taqūla: Allāhumma a'innī 'alā dzikrika wa syukrika wa ḥusni 'ibādatika",
+      "translation": "Janganlah engkau tinggalkan di setiap akhir/sesudah shalat untuk membaca: Ya Allah, tolonglah aku untuk senantiasa mengingat-Mu, bersyukur kepada-Mu, dan memperbagus ibadah kepada-Mu.",
+      "context": "Hadits riwayat Abu Dawud dan An-Nasa'i dari sahabat Mu'adz bin Jabal radhiyallahu 'anhu [nomor hadits spesifik belum terverifikasi, rujuk kitab asli/Perpus Digital]"
+    },
+    {
+      "arabic": "يُسْتَحَبُّ الذِّكْرُ وَالدُّعَاءُ دُبُرَ الصَّلَاةِ الْمَكْتُوبَةِ",
+      "latin": "Yustaḥabbu adz-dzikru wad-du'ā'u dubura aṣ-ṣalāti al-maktūbati",
+      "translation": "Disunnahkan berdzikir dan berdoa sesudah shalat fardhu.",
+      "context": "Ungkapan kaidah fikih pesantren / kitab-kitab fikih Syafi'iyyah"
+    }
+  ],
+  "synonyms": [
+    "بَعْدَ الصَّلَاةِ",
+    "عَقِبَ الصَّلَاةِ",
+    "إِثْرَ الصَّلَاةِ",
+    "خِلْفَ الصَّلَاةِ"
+  ],
+  "antonyms": [
+    "قَبْلَ الصَّلَاةِ",
+    "صَدْرَ الصَّلَاةِ",
+    "أَوَّلَ الصَّلَاةِ"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "دَبَرَ - يَدْبُرُ",
+      "meaning": "Berlalu, pergi, mengikuti dari belakang",
+      "type": "Fi'il Tsulatsi Mujarrad"
+    },
+    {
+      "arabic": "أَدْبَرَ - يُدْبِرُ",
+      "meaning": "Membelakangi, berpaling ke belakang, lari mundur, berlalu",
+      "type": "Fi'il Tsulatsi Mazid (Wazan أَفْعَلَ)"
+    },
+    {
+      "arabic": "تَدَبَّرَ - يَتَدَبَّرُ",
+      "meaning": "Merenungkan secara mendalam, memikirkan akibat/akhir suatu perkara",
+      "type": "Fi'il Tsulatsi Mazid (Wazan تَفَعَّلَ)"
+    },
+    {
+      "arabic": "دَبَّرَ - يُدَبِّرُ",
+      "meaning": "Mengatur, merencanakan, mengurus, memanajemen",
+      "type": "Fi'il Tsulatsi Mazid (Wazan فَعَّلَ)"
+    },
+    {
+      "arabic": "إِدْبَارٌ",
+      "meaning": "Perihal membelakangi, kemunduran, kepergian",
+      "type": "Isim Mashdar (dari أَدْبَرَ)"
+    },
+    {
+      "arabic": "تَدْبِيرٌ",
+      "meaning": "Pengaturan, perencanaan, pengelolaan",
+      "type": "Isim Mashdar (dari دَبَّرَ)"
+    },
+    {
+      "arabic": "صَلَّى - يُصَلِّي",
+      "meaning": "Menunaikan shalat, bershalawat, mendoakan",
+      "type": "Fi'il Tsulatsi Mazid (dari akar ص - ل - و)"
+    }
+  ],
+  "notes": "1. Analisis Nahwu: Kata دُبُرَ dibaca manshub (fathah) karena berkedudukan sebagai Zharaf Zaman (Maf'ul Fih) dengan menyimpan makna huruf jar فِي, dan kata الصَّلَاةِ menjadi Mudhaf Ilaih yang dibaca majrur (kasrah). Kata دُبُرٌ juga memiliki variasi bacaan (lughah) dengan mensukunkan huruf ba' menjadi دُبْرٌ. 2. Analisis Shorof: Sebagai sebuah tarkib ismiyah (susunan dua isim), sifat muta'addi/lazim pada isian di atas merujuk pada akar fi'ilnya (دَبَرَ), yang bisa bermakna lazim (berlalu) maupun muta'addi (mengikuti dari belakang). Adapun kata الصَّلَاةُ asalnya adalah صَلَوَةٌ (wazan فَعَلَةٌ); huruf wawu berharakat fathah yang jatuh setelah harakat fathah diganti menjadi alif sehingga menjadi صَلَاةٌ. 3. Catatan Fikih Santri: Dalam kajian hadits dan fikih, para ulama menjelaskan bahwa ungkapan دُبُرَ الصَّلَاةِ mencakup dua pengertian sesuai konteksnya: (a) bagian akhir shalat sebelum salam (seperti posisi doa-doa dalam tasyahud akhir), dan (b) waktu tepat setelah salam (seperti posisi wirid tasbih, tahmid, takbir, dan doa ba'da shalat)."
+}
