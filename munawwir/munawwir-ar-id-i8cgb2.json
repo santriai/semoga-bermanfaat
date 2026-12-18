@@ -1,0 +1,78 @@
+{
+  "arabic": "ضَرَبَ",
+  "arabicHarokat": "ضَرَبَ - يَضْرِبُ - ضَرْبًا",
+  "latin": "dharaba - yadhribu - dharban",
+  "wordType": "fiil",
+  "wordTypeIndo": "Fi'il Tsulatsi Mujarrad Bab II (Dharaba-Yadhribu)",
+  "root": "ض - ر - ب",
+  "wazan": "فَعَلَ - يَفْعِلُ",
+  "page": "852",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "ضَرَبَ",
+    "mudhari": "يَضْرِبُ",
+    "mashdar": "ضَرْبًا",
+    "fail": "ضَارِبٌ",
+    "maful": "مَضْرُوبٌ",
+    "amr": "اِضْرِبْ",
+    "nahyi": "لَا تَضْرِبْ"
+  },
+  "singular": "ضَرْبَةٌ (sebuah pukulan)",
+  "plural": "ضُرُوبٌ",
+  "gender": "mudzakkar",
+  "transitivity": "mutaaddi",
+  "meanings": [
+    "Memukul, menabrak, atau menghantam",
+    "Menentukan atau menetapkan (seperti dalam perumpamaan/masal)",
+    "Berjalan atau bepergian (di muka bumi)",
+    "Mencetak (seperti mencetak uang/dirham)",
+    "Menutup atau menutupi (seperti dalam konteks hijab)"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "ضَرَبَ فِي",
+      "arabicPhrase": "ضَرَبَ فِي الْأَرْضِ",
+      "meaning": "Bepergian atau merantau di muka bumi untuk mencari karunia Allah"
+    },
+    {
+      "preposition": "ضَرَبَ لِـ",
+      "arabicPhrase": "ضَرَبَ لَهُمْ مَثَلًا",
+      "meaning": "Membuatkan atau memberikan perumpamaan bagi mereka"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "وَضَرَبَ اللَّهُ مَثَلًا قَرْيَةً كَانَتْ آمِنَةً مُطْمَئِنَّةً",
+      "latin": "Wa dharaballahu matsalan qaryatan kanat aminatan muthma'innah",
+      "translation": "Dan Allah telah membuat suatu perumpamaan (dengan) sebuah negeri yang dahulunya aman lagi tenteram.",
+      "context": "QS. An-Nahl: 112"
+    },
+    {
+      "arabic": "ضَرَبَ زَيْدٌ عَمْرًا بِالْعَصَا",
+      "latin": "Dharaba Zaidun 'Amran bil-'asha",
+      "translation": "Zaid memukul 'Amr dengan tongkat.",
+      "context": "Contoh gramatikal standar"
+    }
+  ],
+  "synonyms": [
+    "لَطَمَ",
+    "جَلَدَ"
+  ],
+  "antonyms": [
+    "لَمَسَ"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "مَضْرِبٌ",
+      "meaning": "Tempat memukul atau tempat kemah",
+      "type": "Isim Makan"
+    },
+    {
+      "arabic": "ضَرَّابٌ",
+      "meaning": "Orang yang sangat sering memukul",
+      "type": "Isim Mubalaghah"
+    }
+  ],
+  "notes": "Kata 'dharaba' memiliki cakupan makna yang sangat luas dalam bahasa Arab (polisemi). Dalam ilmu balaghah, sering digunakan dalam konteks 'dharaba matsalan' (membuat perumpamaan). Dalam fiqih, istilah 'dharaba' juga digunakan dalam konteks pembagian waris atau penentuan hukum."
+}
