@@ -1,0 +1,156 @@
+{
+  "autoDailyEnabled": true,
+  "autoEngageEnabled": true,
+  "identityMode": "random",
+  "customBotName": "Sahabat Santri AI",
+  "customBotRole": "Asisten Harian Silaturahmi",
+  "customBotFrame": "premium_ai",
+  "customBotBadge": "badge_blue",
+  "personas": [
+    {
+      "id": "bot_custom_mxtcxtmn",
+      "name": "Gus Zaki",
+      "role": "Sahabat Diskusi & Tafsir",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtcyil0",
+      "name": "Neng Zahra",
+      "role": "Inspirasi Hati & Adab Harian",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtcyrzy",
+      "name": "Kang Faris",
+      "role": "Pemandu Kajian & Sejarah Islam",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtczn8a",
+      "name": "Ning Salma",
+      "role": "Teman Tadabbur & Ketenangan Jiwa",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtd02u7",
+      "name": "Ustadz Fauzan",
+      "role": "Pembina Motivasi Ibadah & Hijrah",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtd0f99",
+      "name": "Ustadzah Nadia",
+      "role": "Mutiara Hikmah & Akhlaq Muslimah",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtd0qlr",
+      "name": "Ustadz Hafidz",
+      "role": "Sahabat Tilawah & Tadabbur Ayat",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtd1gpw",
+      "name": "Mas Luqman",
+      "role": "Berbagi Nasihat & Hikmah Kehidupan",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtd1rwc",
+      "name": "Mbak Hani",
+      "role": "Sapaan Pagi & Pengingat Kebaikan",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtd275h",
+      "name": "Mas Rasyid",
+      "role": "Tanya Jawab & Panduan Fitur",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtd2u6s",
+      "name": "Kiai Nawawi",
+      "role": "Referensi Kitab Kuning & Fikih Ibadah",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtd3c9s",
+      "name": "Buya Hamzah",
+      "role": "Sastra Islami, Nasihat Bijak & Sejarah",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtd3vlk",
+      "name": "Tuan Guru Zainuddin",
+      "role": "Motivasi Dakwah & Semangat Kebangsaan",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtd48nb",
+      "name": "Ajengan Ahmad",
+      "role": "untunan Adab, Akhlak & Keseharian",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    },
+    {
+      "id": "bot_custom_mxtd4lam",
+      "name": "Nyai Rahmah",
+      "role": "Kajian Muslimah, Keluarga & Pendidikan",
+      "avatarFrame": "premium_ai",
+      "verificationBadge": "badge_blue",
+      "points": 350000,
+      "enabled": true
+    }
+  ],
+  "preferredThemes": [
+    "Sapaan Santri",
+    "Renungan Singkat",
+    "Tanya Jawab Ringan",
+    "Panduan Fitur Santri AI",
+    "Motivasi Ibadah",
+    "Kisah Islami",
+    "Biografi Ulama"
+  ],
+  "cronTimeLabel": "05:00 WIB (Acak Organik)"
+}
