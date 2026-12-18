@@ -1,0 +1,320 @@
+{
+  "profile": {
+    "name": "Syarh Mukhtashar Jiddan 'ala Matn Al-Jurumiyah",
+    "originalTitle": "شَرْحٌ مُخْتَصَرٌ جِدًّا عَلَى مَتْنِ الْآجُرُّومِيَّةِ",
+    "author": "As-Sayyid Ahmad bin Zaini Dahlan al-Makki asy-Syafi'i (Mufti Syafi'iyyah di Makkah al-Mukarramah)",
+    "field": "Ilmu Nahwu (Gramatika Bahasa Arab)",
+    "about": "Syarh Mukhtashar Jiddan 'ala Matn Al-Jurumiyah adalah kitab syarah (penjelasan) ringkas namun sangat padat terhadap kitab dasar ilmu nahwu, Matn al-Jurumiyah karya Imam Ibnu Ajurrum. Kitab ini disusun oleh Sayyid Ahmad Zaini Dahlan dengan bahasa yang sangat mudah dicerna oleh santri pemula maupun tingkat menengah di pesantren. Fokus utamanya adalah mengurai definisi-definisi matan, memberikan contoh-contoh aplikatif untuk setiap kaidah i'rab, serta menjelaskan alasan di balik istilah-istilah nahwu secara ringkas tanpa bertele-tele. Kitab ini menjadi salah satu kurikulum wajib di hampir seluruh pesantren salaf di Nusantara sebagai jembatan sebelum mengkaji kitab Al-Kawakib ad-Durriyah atau Alfiyah Ibnu Malik. Catatan verifikasi: Redaksi matan Arab yang disajikan merujuk pada Matn al-Jurumiyah yang telah mapan, sedangkan uraian syarah Arab lengkap karya Sayyid Ahmad Zaini Dahlan dirujuk intisarinya dan perlu ditelaah langsung pada naskah/cetakan kitab asli apabila menghendaki redaksi syarah harfiah secara penuh.",
+    "authorBorn": "1232 H / sekitar 1816-1817 M di Makkah al-Mukarramah",
+    "authorDied": "1304 H / 1886 M di Madinah al-Munawwarah",
+    "authorCentury": "Abad ke-13 Hijriah / Abad ke-19 Masehi"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah Syarih (Pendahuluan)",
+      "titleArabic": "مُقَدِّمَةُ الشَّارِحِ",
+      "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ، الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ أَجْمَعِينَ. [Redaksi khutbah dan muqaddimah syarah lengkap karya Sayyid Ahmad Zaini Dahlan belum terverifikasi kata per kata secara menyeluruh, rujuk kitab asli/Perpus Digital]",
+      "translation": "Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah Tuhan semesta alam. Shalawat serta salam semoga tercurah kepada junjungan kita Nabi Muhammad beserta keluarga dan seluruh sahabatnya. Dalam muqaddimahnya, Sayyid Ahmad Zaini Dahlan menjelaskan motivasi penulisan syarah yang sangat ringkas atas Matn al-Jurumiyah agar mudah dipahami para penuntut ilmu pemula, seraya memohon pertolongan dan taufik kepada Allah Ta'ala."
+    },
+    {
+      "title": "Bab Al-Kalam (Pengertian Kalam)",
+      "titleArabic": "بَابُ الْكَلَامِ",
+      "arabic": "اَلْكَلَامُ هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ",
+      "translation": "Kalam (menurut ulama ahli nahwu) ialah lafazh yang tersusun, yang berfaedah (memberikan pemahaman sempurna), serta disengaja/sesuai peletakan bahasa Arab."
+    },
+    {
+      "title": "Syarat-Syarat Kalam: Lafazh, Murakkab, Mufid, dan Wadha'",
+      "titleArabic": "شُرُوطُ الْكَلَامِ: اللَّفْظُ وَالْمُرَكَّبُ وَالْمُفِيدُ وَالْوَضْعُ",
+      "arabic": "[Intisari syarah dari: اللَّفْظُ هُوَ الصَّوْتُ الْمُشْتَمِلُ عَلَى بَعْضِ الْحُرُوفِ الْهِجَائِيَّةِ؛ وَالْمُرَكَّبُ مَا تَرَكَّبَ مِنْ كَلِمَتَيْنِ فَأَكْثَرَ؛ وَالْمُفِيدُ مَا أَفَادَ فَائِدَةً يَحْسُنُ السُّكُوتُ عَلَيْهَا؛ وَالْوَضْعُ قَصْدُ الْمُتَكَلِّمِ أَوْ الْوَضْعُ الْعَرَبِيُّ - rujuk redaksi lengkap pada kitab asli]",
+      "translation": "Dalam syarah Mukhtashar Jiddan dijelaskan empat syarat kalam: (1) Lafazh, yaitu suara yang mengandung sebagian huruf hijaiyah (seperti Zaidun), sehingga tidak mencakup isyarat atau tulisan; (2) Murakkab, yaitu tersusun dari dua kalimat (kata) atau lebih (seperti Qama Zaidun); (3) Mufid, yaitu memberikan faedah makna yang sempurna sehingga pendengar tidak lagi menanti kelanjutannya; (4) Bil Wadha', yang ditafsirkan dengan dua makna: disengaja oleh penutur (bukan ucapan orang tidur/mengigau) atau menggunakan peletakan bahasa Arab."
+    },
+    {
+      "title": "Pembagian Kalam (Isim, Fi'il, dan Huruf)",
+      "titleArabic": "أَقْسَامُ الْكَلَامِ: اسْمٌ وَفِعْلٌ وَحَرْفٌ",
+      "arabic": "وَأَقْسَامُهُ ثَلَاثَةٌ: اسْمٌ وَفِعْلٌ وَحَرْفٌ جَاءَ لِمَعْنًى",
+      "translation": "Dan pembagian kalimat (penyusun kalam) ada tiga: Isim (kata benda/sifat yang menunjukkan makna mandiri tanpa terikat waktu), Fi'il (kata kerja yang menunjukkan makna mandiri disertai salah satu dari tiga waktu: lampau, sedang, atau akan datang), dan Huruf yang datang membawa makna (yang maknanya hanya tampak jika bersambung dengan kata lain, seperti hal, fi, lam)."
+    },
+    {
+      "title": "Tanda-Tanda Isim ('Alamat al-Ism)",
+      "titleArabic": "عَلَامَاتُ الِاسْمِ",
+      "arabic": "فَالِاسْمُ يُعْرَفُ بِالْخَفْضِ وَالتَّنْوِينِ وَدُخُولِ الْأَلِفِ وَاللَّامِ",
+      "translation": "Maka isim itu dapat dikenali dengan adanya khafadh (kasrah/jar), tanwin (nun mati yang terdengar di akhir isim secara lafazh bukan tulisan), dan masuknya Alif-Lam (Al) pada awalnya, seperti lafazh al-ghulam dan al-faras."
+    },
+    {
+      "title": "Huruf-Huruf Khafadh dan Huruf Qasam",
+      "titleArabic": "حُرُوفُ الْخَفْضِ وَحُرُوفُ الْقَسَمِ",
+      "arabic": "وَحُرُوفِ الْخَفْضِ وَهِيَ: مِنْ وَإِلَى وَعَنْ وَعَلَى وَفِي وَرُبَّ وَالْبَاءُ وَالْكَافُ وَاللَّامُ، وَحُرُوفِ الْقَسَمِ وَهِيَ: الْوَاوُ وَالْبَاءُ وَالتَّاءُ",
+      "translation": "Dan isim juga dikenali dengan masuknya huruf-huruf khafadh (jar), yaitu: min (dari/permulaan), ila (ke/tujuan), 'an (dari/melewati), 'ala (di atas), fi (di dalam), rubba (jarang/banyak untuk taqlil atau taktsir), ba' (dengan/ta'diyah), kaf (seperti/tasybih), dan lam (milik/peruntukan); serta huruf-huruf qasam (sumpah), yaitu: wawu (wallahi), ba' (billahi), dan ta' (tallahi)."
+    },
+    {
+      "title": "Tanda-Tanda Fi'il ('Alamat al-Fi'l)",
+      "titleArabic": "عَلَامَاتُ الْفِعْلِ",
+      "arabic": "وَالْفِعْلُ يُعْرَفُ بِقَدْ وَالسِّينِ وَسَوْفَ وَتَاءِ التَّأْنِيثِ السَّاكِنَةِ",
+      "translation": "Sedangkan fi'il itu dapat dikenali dengan masuknya qad (yang masuk pada madhi untuk tahqiq/taqrib dan mudhari' untuk taqlil/taktsir), huruf sin (untuk waktu dekat/tanfis), saufa (untuk waktu jauh/taswif), dan ta' ta'nits sakinah (ta' mati penanda perempuan di akhir fi'il madhi seperti qamat)."
+    },
+    {
+      "title": "Tanda Huruf ('Alamat al-Harf)",
+      "titleArabic": "عَلَامَةُ الْحَرْفِ",
+      "arabic": "وَالْحَرْفُ مَا لَا يَصْلُحُ مَعَهُ دَلِيلُ الِاسْمِ وَلَا دَلِيلُ الْفِعْلِ",
+      "translation": "Adapun huruf ialah kata yang tidak layak dimasuki tanda-tanda isim maupun tanda-tanda fi'il. Syarih menjelaskan bahwa ketiadaan tanda itulah yang justru menjadi tanda khusus bagi huruf (seperti tanda al-jim dan al-kha' yang dibedakan dari titik, sedangkan ha' tanpa titik)."
+    },
+    {
+      "title": "Bab Al-I'rab (Definisi I'rab)",
+      "titleArabic": "بَابُ الْإِعْرَابِ",
+      "arabic": "اَلْإِعْرَابُ هُوَ تَغْيِيرُ أَوَاخِرِ الْكَلِمِ لِاخْتِلَافِ الْعَوَامِلِ الدَّاخِلَةِ عَلَيْهَا لَفْظًا أَوْ تَقْدِيرًا",
+      "translation": "I'rab ialah berubahnya akhir-akhir kalimat (dari satu keadaan ke keadaan lain, bukan dzat huruf akhirnya) disebabkan berbedanya amil-amil yang masuk padanya, baik perubahan itu secara lafazh (tampak jelas pengucapannya seperti ja'a Zaidun, ra'aitu Zaidan, marartu bi-Zaidin) ataupun secara taqdir (diperkirakan karena ada penghalang seperti ta'adzdzur pada al-fata atau tsiqal pada al-qadhi)."
+    },
+    {
+      "title": "Pembagian I'rab pada Isim dan Fi'il",
+      "titleArabic": "أَقْسَامُ الْإِعْرَابِ",
+      "arabic": "وَأَقْسَامُهُ أَرْبَعَةٌ: رَفْعٌ وَنَصْبٌ وَخَفْضٌ وَجَزْمٌ؛ فَلِلْأَسْمَاءِ مِنْ ذَلِكَ الرَّفْعُ وَالنَّصْبُ وَالْخَفْضُ وَلَا جَزْمَ فِيهَا، وَلِلْأَفْعَالِ مِنْ ذَلِكَ الرَّفْعُ وَالنَّصْبُ وَالْجَزْمُ وَلَا خَفْضَ فِيهَا",
+      "translation": "Pembagian i'rab ada empat: rafa', nashab, khafadh (jar), dan jazm. Maka bagi isim dari keempat bagian itu ialah rafa', nashab, dan khafadh, dan tidak ada jazm pada isim. Sedangkan bagi fi'il (khususnya fi'il mudhari') ialah rafa', nashab, dan jazm, dan tidak ada khafadh pada fi'il."
+    },
+    {
+      "title": "Bab Mengenal Tanda-Tanda I'rab: Tanda Rafa'",
+      "titleArabic": "بَابُ مَعْرِفَةِ عَلَامَاتِ الْإِعْرَابِ: عَلَامَاتُ الرَّفْعِ",
+      "arabic": "لِلرَّفْعِ أَرْبَعُ عَلَامَاتٍ: الضَّمَّةُ وَالْوَاوُ وَالْأَلِفُ وَالنُّونُ",
+      "translation": "Bagi i'rab rafa' terdapat empat tanda: dhammah (sebagai tanda asli), serta wawu, alif, dan nun (sebagai tanda pengganti/niyabah)."
+    },
+    {
+      "title": "Tempat-Tempat Dhammah sebagai Tanda Rafa'",
+      "titleArabic": "مَوَاضِعُ الضَّمَّةِ",
+      "arabic": "فَأَمَّا الضَّمَّةُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي أَرْبَعَةِ مَوَاضِعَ: فِي الِاسْمِ الْمُفْرَدِ وَجَمْعِ التَّكْسِيرِ وَجَمْعِ الْمُؤَنَّثِ السَّالِمِ وَالْفِعْلِ الْمُضَارِعِ الَّذِي لَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ",
+      "translation": "Adapun dhammah menjadi tanda bagi rafa' pada empat tempat: (1) Isim mufrad (bukan mutsanna, jamak, maupun asmaul khamsah), (2) Jamak taksir (yang berubah dari bentuk mufradnya), (3) Jamak mu'annats salim (yang dijamakkan dengan tambahan alif dan ta'), dan (4) Fi'il mudhari' yang akhirnya tidak bersambung dengan sesuatu (seperti alif tatsniyah, wawu jamak, ya' mu'annatsah mukhathabah, nun taukid, atau nun niswah)."
+    },
+    {
+      "title": "Tempat-Tempat Wawu sebagai Tanda Rafa'",
+      "titleArabic": "مَوَاضِعُ الْوَاوِ فِي الرَّفْعِ",
+      "arabic": "وَأَمَّا الْوَاوُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي مَوْضِعَيْنِ: فِي جَمْعِ الْمُذَكَّرِ السَّالِمِ وَفِي الْأَسْمَاءِ الْخَمْسَةِ وَهِيَ: أَبُوكَ وَأَخُوكَ وَحَمُوكَ وَفُوكَ وَذُو مَالٍ",
+      "translation": "Adapun wawu menjadi tanda bagi rafa' pada dua tempat: (1) Jamak mudzakkar salim (seperti ja'a az-Zaiduna) dan (2) Asmaul khamsah (isim yang lima), yaitu abuka, akhuka, hamuka, fuka, dan dzu malin (dengan syarat mufrad, mukabbarah, mudhaf selain kepada ya' mutakallim)."
+    },
+    {
+      "title": "Tempat Alif dan Tempat Nun sebagai Tanda Rafa'",
+      "titleArabic": "مَوْضِعُ الْأَلِفِ وَمَوْضِعُ النُّونِ فِي الرَّفْعِ",
+      "arabic": "وَأَمَّا الْأَلِفُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي تَثْنِيَةِ الْأَسْمَاءِ خَاصَّةً، وَأَمَّا النُّونُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي الْفِعْلِ الْمُضَارِعِ إِذَا اتَّصَلَ بِهِ ضَمِيرُ تَثْنِيَةٍ أَوْ ضَمِيرُ جَمْعٍ أَوْ ضَمِيرُ الْمُؤَنَّثَةِ الْمُخَاطَبَةِ",
+      "translation": "Adapun alif menjadi tanda bagi rafa' pada isim tatsniyah (mutsanna) saja (seperti ja'a az-Zaidani). Sedangkan nun (tetapnya nun) menjadi tanda bagi rafa' pada fi'il mudhari' apabila bersambung dengan dhamir tatsniyah (yaf'alani/taf'alani), dhamir jamak mudzakkar (yaf'aluna/taf'aluna), atau dhamir mu'annatsah mukhathabah (taf'alina), yang dikenal dengan Af'alul Khamsah."
+    },
+    {
+      "title": "Tanda-Tanda Nashab dan Tempat-Tempat Fathah",
+      "titleArabic": "عَلَامَاتُ النَّصْبِ وَمَوَاضِعُ الْفَتْحَةِ",
+      "arabic": "وَلِلنَّصْبِ خَمْسُ عَلَامَاتٍ: الْفَتْحَةُ وَالْأَلِفُ وَالْكَسْرَةُ وَالْيَاءُ وَحَذْفُ النُّونِ؛ فَأَمَّا الْفَتْحَةُ فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الِاسْمِ الْمُفْرَدِ وَجَمْعِ التَّكْسِيرِ وَالْفِعْلِ الْمُضَارِعِ إِذَا دَخَلَ عَلَيْهِ نَاصِبٌ وَلَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ",
+      "translation": "Bagi i'rab nashab terdapat lima tanda: fathah (tanda asli), alif, kasrah, ya', dan membuang nun (tanda pengganti). Adapun fathah menjadi tanda nashab pada tiga tempat: isim mufrad, jamak taksir, dan fi'il mudhari' yang kemasukan amil nashab serta akhirnya tidak bersambung dengan sesuatu."
+    },
+    {
+      "title": "Tempat Alif, Kasrah, Ya', dan Hadzfun Nun dalam Nashab",
+      "titleArabic": "مَوَاضِعُ الْأَلِفِ وَالْكَسْرَةِ وَالْيَاءِ وَحَذْفِ النُّونِ",
+      "arabic": "وَأَمَّا الْأَلِفُ فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي الْأَسْمَاءِ الْخَمْسَةِ نَحْوَ: رَأَيْتُ أَبَاكَ وَأَخَاكَ وَمَا أَشْبَهَ ذَلِكَ؛ وَأَمَّا الْكَسْرَةُ فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي جَمْعِ الْمُؤَنَّثِ السَّالِمِ؛ وَأَمَّا الْيَاءُ فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي التَّثْنِيَةِ وَالْجَمْعِ؛ وَأَمَّا حَذْفُ النُّونِ فَيَكُونُ عَلَامَةً لِلنَّصْبِ فِي الْأَفْعَالِ الْخَمْسَةِ الَّتِي رَفْعُهَا بِثَبَاتِ النُّونِ",
+      "translation": "Alif menjadi tanda nashab pada Asmaul Khamsah (contoh: ra'aitu abaka wa akhaka). Kasrah menjadi tanda nashab pada jamak mu'annats salim (contoh: khalaqallahu as-samawati). Ya' menjadi tanda nashab pada isim tatsniyah (yang huruf sebelum ya' berfathah) dan jamak mudzakkar salim (yang huruf sebelum ya' berkasrah). Sedangkan membuang nun menjadi tanda nashab pada Af'alul Khamsah yang ketika rafa' bertanda tetapnya nun."
+    },
+    {
+      "title": "Tanda-Tanda Khafadh dan Tempat-Tempat Kasrah",
+      "titleArabic": "عَلَامَاتُ الْخَفْضِ وَمَوَاضِعُ الْكَسْرَةِ",
+      "arabic": "وَلِلْخَفْضِ ثَلَاثُ عَلَامَاتٍ: الْكَسْرَةُ وَالْيَاءُ وَالْفَتْحَةُ؛ فَأَمَّا الْكَسْرَةُ فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الِاسْمِ الْمُفْرَدِ الْمُنْصَرِفِ وَجَمْعِ التَّكْسِيرِ الْمُنْصَرِفِ وَفِي جَمْعِ الْمُؤَنَّثِ السَّالِمِ",
+      "translation": "Bagi i'rab khafadh (jar) terdapat tiga tanda: kasrah (tanda asli), ya', dan fathah (tanda pengganti). Adapun kasrah menjadi tanda khafadh pada tiga tempat: isim mufrad munsharif (yang menerima tanwin), jamak taksir munsharif, dan jamak mu'annats salim."
+    },
+    {
+      "title": "Tempat Ya' dan Fathah dalam Khafadh (Isim Ghairu Munsharif)",
+      "titleArabic": "مَوَاضِعُ الْيَاءِ وَالْفَتْحَةِ فِي الْخَفْضِ",
+      "arabic": "وَأَمَّا الْيَاءُ فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الْأَسْمَاءِ الْخَمْسَةِ وَفِي التَّثْنِيَةِ وَالْجَمْعِ؛ وَأَمَّا الْفَتْحَةُ فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي الِاسْمِ الَّذِي لَا يَنْصَرِفُ",
+      "translation": "Ya' menjadi tanda khafadh pada tiga tempat: Asmaul Khamsah, isim tatsniyah, dan jamak mudzakkar salim. Adapun fathah menjadi tanda khafadh pada Isim Ghairu Munsharif (isim yang tidak menerima tanwin karena memiliki dua illat far'iyyah atau satu illat yang menduduki dua illat, seperti Ahmad dan masajid, selama tidak kemasukan Al atau tidak di-idhafahkan)."
+    },
+    {
+      "title": "Tanda-Tanda Jazm (Sukun dan Hadzf)",
+      "titleArabic": "عَلَامَاتُ الْجَزْمِ",
+      "arabic": "وَلِلْجَزْمِ عَلَامَتَانِ: السُّكُونُ وَالْحَذْفُ؛ فَأَمَّا السُّكُونُ فَيَكُونُ عَلَامَةً لِلْجَزْمِ فِي الْفِعْلِ الْمُضَارِعِ الصَّحِيحِ الْآخِرِ، وَأَمَّا الْحَذْفُ فَيَكُونُ عَلَامَةً لِلْجَزْمِ فِي الْفِعْلِ الْمُضَارِعِ الْمُعْتَلِّ الْآخِرِ وَفِي الْأَفْعَالِ الْخَمْسَةِ الَّتِي رَفْعُهَا بِثَبَاتِ النُّونِ",
+      "translation": "Bagi i'rab jazm terdapat dua tanda: sukun dan membuang (hadzf). Sukun menjadi tanda jazm pada fi'il mudhari' yang shahih akhirnya (seperti lam yadhrib). Sedangkan membuang menjadi tanda jazm pada dua tempat: membuang huruf illat pada fi'il mudhari' mu'tal akhir (seperti lam yakhsy, lam yarmi, lam yaghzu) dan membuang nun pada Af'alul Khamsah (seperti lam yadhriba)."
+    },
+    {
+      "title": "Fashl: Al-Mu'rabat (Yang Di-i'rab dengan Harakat dan Huruf)",
+      "titleArabic": "فَصْلٌ: الْمُعْرَبَاتُ",
+      "arabic": "فَصْلٌ: الْمُعْرَبَاتُ قِسْمَانِ: قِسْمٌ يُعْرَبُ بِالْحَرَكَاتِ، وَقِسْمٌ يُعْرَبُ بِالْحُرُوفِ؛ فَالَّذِي يُعْرَبُ بِالْحَرَكَاتِ أَرْبَعَةُ أَنْوَاعٍ: الِاسْمُ الْمُفْرَدُ وَجَمْعُ التَّكْسِيرِ وَجَمْعُ الْمُؤَنَّثِ السَّالِمِ وَالْفِعْلُ الْمُضَارِعُ الَّذِي لَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ",
+      "translation": "Pasal ringkasan (ikhtisar): Kata-kata yang mu'rab terbagi dua: bagian yang di-i'rab dengan harakat (4 macam: isim mufrad, jamak taksir, jamak mu'annats salim, dan fi'il mudhari' shahih akhir yang tidak bersambung sesuatu; semuanya dirafa' dengan dhammah, dinashab dengan fathah, dikhafadh dengan kasrah, dijazm dengan sukun, kecuali tiga pengecualian: jamak mu'annats salim dinashab dengan kasrah, isim ghairu munsharif dikhafadh dengan fathah, dan fi'il mudhari' mu'tal akhir dijazm dengan membuang huruf illat) dan bagian yang di-i'rab dengan huruf (4 macam: tatsniyah, jamak mudzakkar salim, asmaul khamsah, dan af'alul khamsah)."
+    },
+    {
+      "title": "Bab Al-Af'al (Macam-Macam Fi'il dan Hukumnya)",
+      "titleArabic": "بَابُ الْأَفْعَالِ",
+      "arabic": "اَلْأَفْعَالُ ثَلَاثَةٌ: مَاضٍ وَمُضَارِعٌ وَأَمْرٌ، نَحْوَ: ضَرَبَ وَيَضْرِبُ وَاضْرِبْ؛ فَالْمَاضِي مَفْتُوحُ الْآخِرِ أَبَدًا، وَالْأَمْرُ مَجْزُومٌ أَبَدًا، وَالْمُضَارِعُ مَا كَانَ فِي أَوَّلِهِ إِحْدَى الزَّوَائِدِ الْأَرْبَعِ الَّتِي يَجْمَعُهَا قَوْلُكَ «أَنَيْتُ» وَهُوَ مَرْفُوعٌ أَبَدًا حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ أَوْ جَازِمٌ",
+      "translation": "Fi'il itu ada tiga: Madhi, Mudhari', dan Amr, contohnya: dharaba, yadhribu, idhrib. Fi'il madhi hukumnya mabni fathah akhirnya selamanya (baik secara lafazh maupun taqdir seperti dharabu dan dharabtu menurut pendapat yang diikuti matan). Fi'il amr dihukumi majzum selamanya (menurut madzhab Kufah yang dipilih pengarang matan, atau mabni atas tanda jazm-nya menurut Bashrah). Fi'il mudhari' ialah fi'il yang di awalnya terdapat salah satu dari empat huruf tambahan yang terhimpun dalam ucapan 'anaitu' (hamzah, nun, ya', ta'), dan hukumnya dirafa' selamanya hingga kemasukan amil nashab atau amil jazm."
+    },
+    {
+      "title": "Nawashib al-Mudhari' (10 Amil Nashab)",
+      "titleArabic": "نَوَاصِبُ الْمُضَارِعِ",
+      "arabic": "فَالنَّوَاصِبُ عَشَرَةٌ وَهِيَ: أَنْ وَلَنْ وَإِذَنْ وَكَيْ وَلَامُ كَيْ وَلَامُ الْجُحُودِ وَحَتَّى وَالْجَوَابُ بِالْفَاءِ وَالْوَاوِ وَأَوْ",
+      "translation": "Amil-amil yang menashabkan fi'il mudhari' ada sepuluh: an (mashdariyah), lan (nafi dan ta'bid/penegas peniadaan masa depan), idzan (jawab dan jaza'), kai (ta'lil), lam kai (lam ta'lil, yang menurut Bashrah menashabkan dengan an mudhmarah jawazan), lam juhud (yang didahului ma kana atau lam yakun), hatta (bermakna ila atau kai), jawab dengan fa' (fa' sababiyyah), jawab dengan wawu (wawu ma'iyyah), dan au (bermakna ila an atau illa an)."
+    },
+    {
+      "title": "Jawazim al-Mudhari' (18 Amil Jazm)",
+      "titleArabic": "جَوَازِمُ الْمُضَارِعِ",
+      "arabic": "وَالْجَوَازِمُ ثَمَانِيَةَ عَشَرَ وَهِيَ: لَمْ وَلَمَّا وَأَلَمْ وَأَلَمَّا وَلَامُ الْأَمْرِ وَالدُّعَاءِ وَ«لَا» فِي النَّهْيِ وَالدُّعَاءِ وَإِنْ وَمَا وَمَنْ وَمَهْمَا وَإِذْمَا وَأَيٌّ وَمَتَى وَأَيَّانَ وَأَيْنَ وَأَنَّى وَحَيْثُمَا وَكَيْفَمَا وَإِذًا فِي الشِّعْرِ خَاصَّةً",
+      "translation": "Amil-amil yang menjazmkan fi'il mudhari' ada delapan belas. Enam yang pertama menjazmkan satu fi'il: lam, lamma, alam, alamma, lam amr/du'a, dan la nahyi/du'a. Dua belas sisanya menjazmkan dua fi'il (fi'il syarat dan jawab syarat): in, ma, man, mahma, idzma, ayyun, mata, ayyana, aina, anna, haitsuma, kaifama, serta idzan khusus dalam syair."
+    },
+    {
+      "title": "Bab Marfu'at al-Asma' (Ringkasan Isim yang Dibaca Rafa')",
+      "titleArabic": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ",
+      "arabic": "اَلْمَرْفُوعَاتُ سَبْعَةٌ وَهِيَ: الْفَاعِلُ وَالْمَفْعُولُ الَّذِي لَمْ يُسَمَّ فَاعِلُهُ وَالْمُبْتَدَأُ وَخَبَرُهُ وَاسْمُ كَانَ وَأَخَوَاتِهَا وَخَبَرُ إِنَّ وَأَخَوَاتِهَا وَالتَّابِعُ لِلْمَرْفُوعِ وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ وَالْعَطْفُ وَالتَّوْكِيدُ وَالْبَدَلُ",
+      "translation": "Isim-isim yang dibaca rafa' (marfu'at) ada tujuh golongan (atau sepuluh jika tawabi' dihitung terpisah): (1) Fa'il, (2) Maf'ul yang tidak disebutkan fa'il-nya (na'ibul fa'il), (3) Mubtada', (4) Khabar mubtada', (5) Isim kana dan saudara-saudaranya, (6) Khabar inna dan saudara-saudaranya, dan (7) Tabi' (pengikut) bagi lafazh yang rafa', yang terdiri dari empat macam: na'at, 'athaf, taukid, dan badal."
+    },
+    {
+      "title": "Bab Al-Fa'il (Definisi serta Pembagian Zhahir dan Mudhmar)",
+      "titleArabic": "بَابُ الْفَاعِلِ",
+      "arabic": "اَلْفَاعِلُ هُوَ الِاسْمُ الْمَرْفُوعُ الْمَذْكُورُ قَبْلَهُ فِعْلُهُ؛ وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٌ وَمُضْمَرٌ",
+      "translation": "Fa'il ialah isim yang dibaca rafa' yang disebutkan fi'il-nya sebelumnya (seperti qama Zaidun). Fa'il terbagi dua: isim zhahir (kata benda tampak dalam segala bentuk mufrad, mutsanna, jamak, mudzakkar, dan mu'annats beserta fi'il madhi dan mudhari'-nya) dan isim mudhmar (kata ganti yang berjumlah dua belas, dari dharabtu hingga dharabna)."
+    },
+    {
+      "title": "Bab Al-Maf'ul alladzi lam Yusamma Fa'iluhu (Na'ibul Fa'il)",
+      "titleArabic": "بَابُ الْمَفْعُولِ الَّذِي لَمْ يُسَمَّ فَاعِلُهُ",
+      "arabic": "وَهُوَ الِاسْمُ الْمَرْفُوعُ الَّذِي لَمْ يُذْكَرْ مَعَهُ فَاعِلُهُ؛ فَإِنْ كَانَ الْفِعْلُ مَاضِيًا ضُمَّ أَوَّلُهُ وَكُسِرَ مَا قَبْلَ آخِرِهِ، وَإِنْ كَانَ مُضَارِعًا ضُمَّ أَوَّلُهُ وَفُتِحَ مَا قَبْلَ آخِرِهِ",
+      "translation": "Na'ibul fa'il (maf'ul yang tidak disebutkan fa'il-nya) ialah isim yang dibaca rafa' yang tidak disebutkan fa'il-nya bersamanya, sehingga maf'ul menempati kedudukan fa'il. Cara memajhulkan fi'il: jika fi'il madhi maka huruf pertamanya didhammah dan huruf sebelum akhirnya dikasrah (dhuriba); jika fi'il mudhari' maka huruf pertamanya didhammah dan huruf sebelum akhirnya difathah (yudhrabu). Pembagiannya juga ada dua: zhahir dan mudhmar."
+    },
+    {
+      "title": "Bab Al-Mubtada' wal Khabar (Definisi dan Pembagian Mubtada')",
+      "titleArabic": "بَابُ الْمُبْتَدَأِ وَالْخَبَرِ",
+      "arabic": "اَلْمُبْتَدَأُ هُوَ الِاسْمُ الْمَرْفُوعُ الْعَارِي عَنِ الْعَوَامِلِ اللَّفْظِيَّةِ، وَالْخَبَرُ هُوَ الِاسْمُ الْمَرْفُوعُ الْمُسْنَدُ إِلَيْهِ نَحْوُ قَوْلِكَ: زَيْدٌ قَائِمٌ وَالزَّيْدَانِ قَائِمَانِ وَالزَّيْدُونَ قَائِمُونَ",
+      "translation": "Mubtada' ialah isim yang dibaca rafa' yang sunyi (terbebas) dari amil-amil lafzhiyyah (karena dirafa' oleh amil ma'nawi yaitu ibtida'). Khabar ialah isim yang dibaca rafa' yang disandarkan kepada mubtada'. Mubtada' terbagi dua: zhahir dan mudhmar (12 kata ganti terpisah: ana, nahnu, anta, hingga hunna)."
+    },
+    {
+      "title": "Pembagian Khabar (Mufrad dan Ghairu Mufrad)",
+      "titleArabic": "أَقْسَامُ الْخَبَرِ",
+      "arabic": "وَالْخَبَرُ قِسْمَانِ: مُفْرَدٌ وَغَيْرُ مُفْرَدٍ؛ فَالْمُفْرَدُ نَحْوُ: زَيْدٌ قَائِمٌ، وَغَيْرُ الْمُفْرَدِ أَرْبَعَةُ أَشْيَاءَ: الْجَارُّ وَالْمَجْرُورُ وَالظَّرْفُ وَالْفِعْلُ مَعَ فَاعِلِهِ وَالْمُبْتَدَأُ مَعَ خَبَرِهِ",
+      "translation": "Khabar terbagi dua: mufrad (bukan berupa jumlah dan bukan syibhul jumlah, meskipun bermakna tatsniyah atau jamak seperti az-Zaidani qa'imani) dan ghairu mufrad, yang terdiri dari empat macam: jar-majrur (Zaidun fid-dari), zharaf (Zaidun 'indaka), fi'il beserta fa'il-nya (Zaidun qama abuhu), serta mubtada' beserta khabar-nya (Zaidun jariyatuhu dzahibatun)."
+    },
+    {
+      "title": "Al-'Awamil ad-Dakhilah 'alal Mubtada' wal Khabar: Kana wa Akhawatiha",
+      "titleArabic": "الْعَوَامِلُ الدَّاخِلَةُ عَلَى الْمُبْتَدَأِ وَالْخَبَرِ: كَانَ وَأَخَوَاتُهَا",
+      "arabic": "وَهِيَ ثَلَاثَةُ أَشْيَاءَ: كَانَ وَأَخَوَاتُهَا وَإِنَّ وَأَخَوَاتُهَا وَظَنَنْتُ وَأَخَوَاتُهَا؛ فَأَمَّا كَانَ وَأَخَوَاتُهَا فَإِنَّهَا تَرْفَعُ الِاسْمَ وَتَنْصِبُ الْخَبَرَ",
+      "translation": "Amil-amil yang masuk pada mubtada' dan khabar (nawasikh) ada tiga kelompok. Pertama: Kana dan saudara-saudaranya, yang bertugas merafa'kan isim (asalnya mubtada') dan menashabkan khabar. Saudara-saudaranya meliputi: kana, amsa, ashbaha, adh-ha, zhalla, bata, shara, laisa, ma zala, manfakka, ma fati'a, ma bariha, ma dama, beserta bentuk tashrifnya."
+    },
+    {
+      "title": "Inna wa Akhawatiha",
+      "titleArabic": "إِنَّ وَأَخَوَاتُهَا",
+      "arabic": "وَأَمَّا إِنَّ وَأَخَوَاتُهَا فَإِنَّهَا تَنْصِبُ الِاسْمَ وَتَرْفَعُ الْخَبَرَ وَهِيَ: إِنَّ وَأَنَّ وَلَكِنَّ وَكَأَنَّ وَلَيْتَ وَلَعَلَّ",
+      "translation": "Kedua: Inna dan saudara-saudaranya, yang beramal menashabkan isim dan merafa'kan khabar. Jumlahnya ada enam huruf: inna dan anna (untuk taukid), lakinna (istidrak), ka'anna (tasybih), laita (tamanni/harapan mustahil atau sulit), dan la'alla (tarajji/harapan dan tawaqqu'/kekhawatiran)."
+    },
+    {
+      "title": "Zhanna wa Akhawatiha",
+      "titleArabic": "ظَنَنْتُ وَأَخَوَاتُهَا",
+      "arabic": "وَأَمَّا ظَنَنْتُ وَأَخَوَاتُهَا فَإِنَّهَا تَنْصِبُ الْمُبْتَدَأَ وَالْخَبَرَ عَلَى أَنَّهُمَا مَفْعُولَانِ لَهَا وَهِيَ: ظَنَنْتُ وَحَسِبْتُ وَخِلْتُ وَزَعَمْتُ وَرَأَيْتُ وَعَلِمْتُ وَوَجَدْتُ وَاتَّخَذْتُ وَجَعَلْتُ وَسَمِعْتُ",
+      "translation": "Ketiga: Zhanantu dan saudara-saudaranya (af'alul qulub dan tashyir), yang beramal menashabkan mubtada' dan khabar keduanya sekaligus sebagai dua maf'ul baginya. Di antaranya: zhanantu, hasibtu, khiltu, za'amtu, ra'aitu, 'alimtu, wajadtu, ittakhadztu, ja'altu, dan sami'tu (contoh: zhanantu Zaidan qa'iman)."
+    },
+    {
+      "title": "Bab An-Na't (Sifat dan Hukum Tabi')",
+      "titleArabic": "بَابُ النَّعْتِ",
+      "arabic": "اَلنَّعْتُ تَابِعٌ لِلْمَنْعُوتِ فِي رَفْعِهِ وَنَصْبِهِ وَخَفْضِهِ وَتَعْرِيفِهِ وَتَنْكِيرِهِ، تَقُولُ: قَامَ زَيْدٌ الْعَاقِلُ وَرَأَيْتُ زَيْدًا الْعَاقِلَ وَمَرَرْتُ بِزَيْدٍ الْعَاقِلِ",
+      "translation": "Na'at (kata sifat) ialah lafazh yang mengikuti man'ut (yang disifati) dalam rafa', nashab, khafadh, ma'rifat, dan nakirah-nya (untuk na'at haqiqi ditambah kesesuaian pada ifrad, tatsniyah, jamak, mudzakkar, dan mu'annats). Contohnya: qama Zaidun al-'aqilu, ra'aitu Zaidan al-'aqila, marartu bi-Zaidin al-'aqili."
+    },
+    {
+      "title": "Al-Ma'rifah dan An-Nakirah",
+      "titleArabic": "الْمَعْرِفَةُ وَأَقْسَامُهَا وَالنَّكِرَةُ",
+      "arabic": "وَالْمَعْرِفَةُ خَمْسَةُ أَشْيَاءَ: الِاسْمُ الْمُضْمَرُ نَحْوُ أَنَا وَأَنْتَ، وَالِاسْمُ الْعَلَمُ نَحْوُ زَيْدٍ وَمَكَّةَ، وَالِاسْمُ الْمُبْهَمُ نَحْوُ هَذَا وَهَذِهِ وَهَؤُلَاءِ، وَالِاسْمُ الَّذِي فِيهِ الْأَلِفُ وَاللَّامُ نَحْوُ الرَّجُلُ وَالْغُلَامُ، وَمَا أُضِيفَ إِلَى وَاحِدٍ مِنْ هَذِهِ الْأَرْبَعَةِ؛ وَالنَّكِرَةُ كُلُّ اسْمٍ شَائِعٍ فِي جِنْسِهِ لَا يَخْتَصُّ بِهِ وَاحِدٌ دُونَ آخَرَ",
+      "translation": "Isim ma'rifat (kata khusus/tertentu) ada lima: (1) Isim mudhmar (seperti ana, anta), (2) Isim 'alam/nama diri (seperti Zaid, Makkah), (3) Isim mubham mencakup isim isyarah dan isim maushul (seperti hadza, hadzihi, ha'ula'i), (4) Isim yang dimasuki Al (seperti ar-rajul, al-ghulam), dan (5) Isim yang di-idhafahkan kepada salah satu dari empat macam di atas (seperti ghulamu Zaidin). Sedangkan isim nakirah ialah setiap isim yang umum dalam jenisnya, tidak khusus bagi satu individu saja (dan cirinya dapat menerima Al, seperti rajulun -> ar-rajulu)."
+    },
+    {
+      "title": "Bab Al-'Athf (10 Huruf 'Athf dan Hukumnya)",
+      "titleArabic": "بَابُ الْعَطْفِ",
+      "arabic": "وَحُرُوفُ الْعَطْفِ عَشَرَةٌ وَهِيَ: الْوَاوُ وَالْفَاءُ وَثُمَّ وَأَوْ وَأَمْ وَإِمَّا وَبَلْ وَلَا وَلَكِنْ وَحَتَّى فِي بَعْضِ الْمَوَاضِعِ",
+      "translation": "Huruf-huruf 'athaf (kata penghubung) ada sepuluh: wawu (mutlaqul jam'i), fa' (tartib dan ta'qib), tsumma (tartib dan tarakhi), au (takhyir/ibahah/syak), am (thalab at-ta'yin), imma (dengan syarat didahului imma sebelumnya), bal (idhrab), la (nafi setelah itsbat), lakin (istidrak setelah nafi/nahi), dan hatta (ghayah pada sebagian tempat). Ma'thuf mengikuti i'rab ma'thuf 'alaih dalam rafa', nashab, khafadh, dan jazm."
+    },
+    {
+      "title": "Bab At-Taukid (Penguat dan Lafazh-Lafazhnya)",
+      "titleArabic": "بَابُ التَّوْكِيدِ",
+      "arabic": "اَلتَّوْكِيدُ تَابِعٌ لِلْمُؤَكَّدِ فِي رَفْعِهِ وَنَصْبِهِ وَخَفْضِهِ وَتَعْرِيفِهِ، وَيَكُونُ بِأَلْفَاظٍ مَعْلُومَةٍ وَهِيَ: النَّفْسُ وَالْعَيْنُ وَكُلُّ وَأَجْمَعُ وَتَوَابِعُ أَجْمَعَ وَهِيَ: أَكْتَعُ وَأَبْتَعُ وَأَبْصَعُ",
+      "translation": "Taukid (dalam bab ini taukid ma'nawi) mengikuti mu'akkad-nya dalam rafa', nashab, khafadh, dan ma'rifat-nya. Taukid menggunakan lafazh-lafazh tertentu: an-nafs, al-'ain (harus di-idhafahkan kepada dhamir yang sesuai mu'akkad), kullu, ajma'u, serta pengikut ajma'u yaitu akta'u, abta'u, dan absha'u (contoh: qama Zaidun nafsuhu, ra'aitu al-qauma kullahum)."
+    },
+    {
+      "title": "Bab Al-Badal (4 Macam Badal)",
+      "titleArabic": "بَابُ الْبَدَلِ",
+      "arabic": "إِذَا أُبْدِلَ اسْمٌ مِنِ اسْمٍ أَوْ فِعْلٌ مِنْ فِعْلٍ تَبِعَهُ فِي جَمِيعِ إِعْرَابِهِ؛ وَهُوَ عَلَى أَرْبَعَةِ أَقْسَامٍ: بَدَلُ الشَّيْءِ مِنَ الشَّيْءِ، وَبَدَلُ الْبَعْضِ مِنَ الْكُلِّ، وَبَدَلُ الِاشْتِمَالِ، وَبَدَلُ الْغَلَطِ",
+      "translation": "Apabila suatu isim dijadikan badal (pengganti) dari isim lain, atau fi'il dari fi'il lain, maka ia mengikuti seluruh i'rab-nya. Badal terbagi empat: (1) Badal syai' min syai' / muthabiq (seperti qama Zaidun akhuka), (2) Badal ba'dh min kull (seperti akaltu ar-raghifa tsulutsahu), (3) Badal isytimal (seperti nafa'ani Zaidun 'ilmuhu), dan (4) Badal ghalath/keliru ucap (seperti ra'aitu Zaidan al-farasa)."
+    },
+    {
+      "title": "Bab Manshubat al-Asma' (Ringkasan 15 Isim yang Dibaca Nashab)",
+      "titleArabic": "بَابُ مَنْصُوبَاتِ الْأَسْمَاءِ",
+      "arabic": "اَلْمَنْصُوبَاتُ خَمْسَةَ عَشَرَ وَهِيَ: الْمَفْعُولُ بِهِ وَالْمَصْدَرُ وَظَرْفُ الزَّمَانِ وَظَرْفُ الْمَكَانِ وَالْحَالُ وَالتَّمْيِيزُ وَالْمُسْتَثْنَى وَاسْمُ لَا وَالْمُنَادَى وَالْمَفْعُولُ مِنْ أَجْلِهِ وَالْمَفْعُولُ مَعَهُ وَخَبَرُ كَانَ وَأَخَوَاتِهَا وَاسْمُ إِنَّ وَأَخَوَاتِهَا وَالتَّابِعُ لِلْمَنْصُوبِ وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ وَالْعَطْفُ وَالتَّوْكِيدُ وَالْبَدَلُ",
+      "translation": "Isim-isim yang dibaca nashab (manshubat) ada lima belas: maf'ul bih, mashdar (maf'ul muthlaq), zharaf zaman, zharaf makan, hal, tamyiz, mustatsna, isim la, munada, maf'ul min ajlih, maf'ul ma'ah, khabar kana wa akhawatiha, isim inna wa akhawatiha, (serta dalam sebagian susunan: dua maf'ul zhanna) dan tabi' bagi isim manshub (4 macam: na'at, 'athaf, taukid, badal)."
+    },
+    {
+      "title": "Bab Al-Maf'ul Bihi (Zhahir dan Mudhmar)",
+      "titleArabic": "بَابُ الْمَفْعُولِ بِهِ",
+      "arabic": "وَهُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يَقَعُ بِهِ الْفِعْلُ نَحْوُ: ضَرَبْتُ زَيْدًا وَرَكِبْتُ الْفَرَسَ؛ وَهُوَ قِسْمَانِ: ظَاهِرٌ وَمُضْمَرٌ",
+      "translation": "Maf'ul bih (objek) ialah isim manshub yang menjadi sasaran pekerjaan fa'il, contoh: dharabtu Zaidan dan rakibtu al-farasa. Maf'ul bih terbagi dua: zhahir dan mudhmar. Mudhmar terbagi dua lagi: muttashil (12 bentuk: dharabani hingga dharabana) dan munfashil (12 bentuk: iyyaya hingga iyyana)."
+    },
+    {
+      "title": "Bab Al-Mashdar / Al-Maf'ul al-Muthlaq",
+      "titleArabic": "بَابُ الْمَصْدَرِ",
+      "arabic": "اَلْمَصْدَرُ هُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يَجِيءُ ثَالِثًا فِي تَصْرِيفِ الْفِعْلِ نَحْوُ: ضَرَبَ يَضْرِبُ ضَرْبًا؛ وَهُوَ قِسْمَانِ: لَفْظِيٌّ وَمَعْنَوِيٌّ",
+      "translation": "Mashdar (maf'ul muthlaq) ialah isim manshub yang menempati urutan ketiga dalam tashrif fi'il (dharaba-yadhribu-dharban). Ia terbagi dua: lafzhi (lafazhnya sama dengan fi'il-nya, seperti qataltuhu qatlan) dan ma'nawi (maknanya sama dengan fi'il-nya namun lafazhnya berbeda, seperti jalastu qu'udan dan qumtu wuqufan)."
+    },
+    {
+      "title": "Bab Zharf az-Zaman wa Zharf al-Makan",
+      "titleArabic": "بَابُ ظَرْفِ الزَّمَانِ وَظَرْفِ الْمَكَانِ",
+      "arabic": "ظَرْفُ الزَّمَانِ هُوَ اسْمُ الزَّمَانِ الْمَنْصُوبُ بِتَقْدِيرِ «فِي»، وَظَرْفُ الْمَكَانِ هُوَ اسْمُ الْمَكَانِ الْمَنْصُوبُ بِتَقْدِيرِ «فِي»",
+      "translation": "Zharaf zaman ialah isim waktu yang dinashabkan dengan memperkirakan makna 'fi' (di/pada), seperti al-yauma, al-lailata, ghadwatan, bukratan, saharan, ghadan, 'atamatan, shabahan, masa'an, abadan, amadan, hinan. Sedangkan zharaf makan ialah isim tempat yang dinashabkan dengan memperkirakan makna 'fi', seperti amama, khalfa, quddama, wara'a, fauqa, tahta, 'inda, ma'a, izza'a, hidza'a, tilqa'a, tsamma, huna (syarat zharaf makan agar bisa dinashabkan secara mutlak ialah harus mubham/tidak terbatas)."
+    },
+    {
+      "title": "Bab Al-Hal (Definisi dan Syarat-Syaratnya)",
+      "titleArabic": "بَابُ الْحَالِ",
+      "arabic": "اَلْحَالُ هُوَ الِاسْمُ الْمَنْصُوبُ الْمُفَسِّرُ لِمَا انْبَهَمَ مِنَ الْهَيْئَاتِ نَحْوُ: جَاءَ زَيْدٌ رَاكِبًا؛ وَلَا يَكُونُ الْحَالُ إِلَّا نَكِرَةً وَلَا يَكُونُ إِلَّا بَعْدَ تَمَامِ الْكَلَامِ وَلَا يَكُونُ صَاحِبُهَا إِلَّا مَعْرِفَةً",
+      "translation": "Hal ialah isim manshub yang menjelaskan keadaan yang masih samar (seperti ja'a Zaidun rakiban, rakibtu al-farasa musrajan, laqitu 'Abdallahi rakiban). Tiga syarat hal yang disebutkan dalam matan: (1) Hal wajib berupa isim nakirah (atau ditakwil nakirah), (2) Terletak setelah sempurnanya kalam (fadhlah), dan (3) Shahibul hal (pemilik keadaan) wajib berupa isim ma'rifat (kecuali ada musawwigh/alasan yang membolehkan nakirah)."
+    },
+    {
+      "title": "Bab At-Tamyiz (Definisi dan Syarat-Syaratnya)",
+      "titleArabic": "بَابُ التَّمْيِيزِ",
+      "arabic": "اَلتَّمْيِيزُ هُوَ الِاسْمُ الْمَنْصُوبُ الْمُفَسِّرُ لِمَا انْبَهَمَ مِنَ الذَّوَاتِ نَحْوُ: تَصَبَّبَ زَيْدٌ عَرَقًا وَتَفَقَّأَ بَكْرٌ شَحْمًا؛ وَلَا يَكُونُ إِلَّا نَكِرَةً وَلَا يَكُونُ إِلَّا بَعْدَ تَمَامِ الْكَلَامِ",
+      "translation": "Tamyiz ialah isim manshub yang menjelaskan dzat atau nisbat yang masih samar (contoh: tashabbaba Zaidun 'araqan, isytaraitu 'isyrina ghulaman, akramu minka aban). Syarat tamyiz: wajib berupa isim nakirah dan terletak setelah sempurnanya kalam. Syarih menjelaskan perbedaan hal dan tamyiz, yaitu hal menjelaskan keadaan (hai'at) sedangkan tamyiz menjelaskan dzat/benda."
+    },
+    {
+      "title": "Bab Al-Istitsna' (Huruf-Huruf Istitsna' dan Hukum Mustatsna)",
+      "titleArabic": "بَابُ الِاسْتِثْنَاءِ",
+      "arabic": "وَحُرُوفُ الِاسْتِثْنَاءِ ثَمَانِيَةٌ وَهِيَ: إِلَّا وَغَيْرُ وَسِوًى وَسُوًى وَسَوَاءٌ وَخَلَا وَعَدَا وَحَاشَا",
+      "translation": "Perangkat istitsna' (pengecualian) ada delapan: illa (huruf), ghairu, siwa, suwa, sawa'un (isim yang selalu di-jar-kan mudhaf ilaihnya), khala, 'ada, dan hasya (bisa menashabkan jika dianggap fi'il atau men-jar-kan jika dianggap huruf jar). Mustatsna dengan illa wajib nashab jika kalamnya tam mujab; boleh badal atau nashab jika tam manfi; dan mengikuti amil sebelum illa jika kalamnya naqish (mufarragh)."
+    },
+    {
+      "title": "Bab La (La an-Nafiyah lil Jinsi)",
+      "titleArabic": "بَابُ لَا",
+      "arabic": "اِعْلَمْ أَنَّ «لَا» تَنْصِبُ النَّكِرَاتِ بِغَيْرِ تَنْوِينٍ إِذَا بَاشَرَتِ النَّكِرَةَ وَلَمْ تَتَكَرَّرْ «لَا» نَحْوُ: لَا رَجُلَ فِي الدَّارِ",
+      "translation": "Ketahuilah bahwa 'la' (nafi lil jinsi) beramal seperti inna, menashabkan isim nakirah tanpa tanwin (yakni mabni fathah bila mufrad) dengan syarat: isimnya nakirah, bersambung langsung dengan la tanpa pemisah, dan la tidak diulang. Jika tidak langsung bersambung maka wajib rafa' dan mengulang la (la fid-dari rajulun wala imra'atun). Jika la diulang maka boleh beramal (la rajula fid-dari wala imra'ata) atau dibatalkan amalnya (la rajulun fid-dari wala imra'atun)."
+    },
+    {
+      "title": "Bab Al-Munada (5 Macam Munada dan Hukumnya)",
+      "titleArabic": "بَابُ الْمُنَادَى",
+      "arabic": "اَلْمُنَادَى خَمْسَةُ أَنْوَاعٍ: الْمُفْرَدُ الْعَلَمُ وَالنَّكِرَةُ الْمَقْصُودَةُ وَالنَّكِرَةُ غَيْرُ الْمَقْصُودَةِ وَالْمُضَافُ وَالشَّبِيهُ بِالْمُضَافِ؛ فَأَمَّا الْمُفْرَدُ الْعَلَمُ وَالنَّكِرَةُ الْمَقْصُودَةُ فَيُبْنَيَانِ عَلَى الضَّمِّ مِنْ غَيْرِ تَنْوِينٍ، وَالثَّلَاثَةُ الْبَاقِيَةُ مَنْصُوبَةٌ لَا غَيْرُ",
+      "translation": "Munada (kata yang dipanggil dengan ya atau saudaranya) ada lima macam: (1) Mufrad 'alam (ya Zaidu), (2) Nakirah maqshudah/tertentu (ya rajulu) — keduanya dimabnikan atas tanda rafa'-nya (dhammah) tanpa tanwin dalam mahal nashab; (3) Nakirah ghairu maqshudah (ya rajulan khudz biyadi), (4) Mudhaf (ya 'Abdallahi), dan (5) Syabih bil mudhaf (ya thali'an jabalan) — ketiga jenis terakhir ini hukumnya wajib nashab."
+    },
+    {
+      "title": "Bab Al-Maf'ul min Ajlih (Maf'ul Lah)",
+      "titleArabic": "بَابُ الْمَفْعُولِ مِنْ أَجْلِهِ",
+      "arabic": "وَهُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يُذْكَرُ بَيَانًا لِسَبَبِ وُقُوعِ الْفِعْلِ نَحْوُ قَوْلِكَ: قَامَ زَيْدٌ إِجْلَالًا لِعَمْرٍو وَقَصَدْتُكَ ابْتِغَاءَ مَعْرُوفِكَ",
+      "translation": "Maf'ul min ajlih (maf'ul lah) ialah isim (mashdar qalbi) yang dibaca nashab yang disebutkan untuk menjelaskan sebab/alasan terjadinya fi'il, dengan syarat bersatu dalam waktu dan pelaku dengan fi'il-nya. Contohnya: qama Zaidun ijlalan li-'Amrin (Zaid berdiri karena memuliakan Amr) dan qashadtuka ibtigha'a ma'rufika (Aku mendatangimu karena mengharap kebaikanmu)."
+    },
+    {
+      "title": "Bab Al-Maf'ul Ma'ah",
+      "titleArabic": "بَابُ الْمَفْعُولِ مَعَهُ",
+      "arabic": "وَهُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يُذْكَرُ لِبَيَانِ مَنْ فُعِلَ مَعَهُ الْفِعْلُ نَحْوُ قَوْلِكَ: جَاءَ الْأَمِيرُ وَالْجَيْشَ وَاسْتَوَى الْمَاءُ وَالْخَشَبَةَ",
+      "translation": "Maf'ul ma'ah ialah isim manshub (setelah wawu ma'iyyah yang bermakna bersama) yang disebutkan untuk menjelaskan pihak yang menyertai terjadinya pekerjaan, contohnya: ja'a al-amiru wal jaisya (Pemimpin itu datang bersama pasukan) dan istawa al-ma'u wal khasyabata (Air itu telah sejajar bersama kayu pengukur)."
+    },
+    {
+      "title": "Penutup Manshubat (Khabar Kana, Isim Inna, dan Tawabi' lil Manshub)",
+      "titleArabic": "خَاتِمَةُ الْمَنْصُوبَاتِ",
+      "arabic": "وَأَمَّا خَبَرُ كَانَ وَأَخَوَاتِهَا وَاسْمُ إِنَّ وَأَخَوَاتِهَا فَقَدْ تَقَدَّمَ ذِكْرُهُمَا فِي الْمَرْفُوعَاتِ، وَكَذَلِكَ التَّوَابِعُ فَقَدْ تَقَدَّمَتْ هُنَاكَ",
+      "translation": "Adapun khabar kana dan saudara-saudaranya serta isim inna dan saudara-saudaranya telah dijelaskan pembahasannya pada bab Marfu'at (di bawah sub-bab Al-'Awamil ad-Dakhilah 'alal Mubtada' wal Khabar), demikian pula tawabi' (na'at, 'athaf, taukid, badal) bagi isim yang manshub telah diterangkan di sana."
+    },
+    {
+      "title": "Bab Makhfudhat al-Asma' (Ringkasan 3 Macam Khafadh)",
+      "titleArabic": "بَابُ مَخْفُوضَاتِ الْأَسْمَاءِ",
+      "arabic": "اَلْمَخْفُوضَاتُ ثَلَاثَةُ أَنْوَاعٍ: مَخْفُوضٌ بِالْحَرْفِ، وَمَخْفُوضٌ بِالْإِضَافَةِ، وَتَابِعٌ لِلْمَخْفُوضِ",
+      "translation": "Isim-isim yang dibaca khafadh/jar (makhfudhat) terbagi menjadi tiga jenis: (1) Yang dikhafadhkan oleh huruf jar, (2) Yang dikhafadhkan oleh idhafah (penyandaran kata), dan (3) Yang mengikuti isim yang dikhafadhkan (tawabi' lil makhfudh)."
+    },
+    {
+      "title": "Al-Makhfudh bil Harf dan Al-Makhfudh bil Idhafah",
+      "titleArabic": "الْمَخْفُوضُ بِالْحَرْفِ وَالْمَخْفُوضُ بِالْإِضَافَةِ",
+      "arabic": "فَأَمَّا الْمَخْفُوضُ بِالْحَرْفِ فَهُوَ مَا يُخْفَضُ بِمِنْ وَإِلَى وَعَنْ وَعَلَى وَفِي وَرُبَّ وَالْبَاءِ وَالْكَافِ وَاللَّامِ وَبِحُرُوفِ الْقَسَمِ وَبِوَاوِ رُبَّ وَبِمُذْ وَمُنْذُ؛ وَأَمَّا مَا يُخْفَضُ بِالْإِضَافَةِ فَنَحْوُ قَوْلِكَ: غُلَامُ زَيْدٍ، وَهُوَ عَلَى قِسْمَيْنِ: مَا يُقَدَّرُ بِاللَّامِ وَمَا يُقَدَّرُ بِمِنْ",
+      "translation": "Isim yang dikhafadhkan dengan huruf ialah isim yang didahului huruf khafadh (min, ila, 'an, 'ala, fi, rubba, ba', kaf, lam, huruf qasam, wawu rubba, mudz, mundzu). Sedangkan isim yang dikhafadhkan dengan idhafah (seperti ghulamu Zaidin) terbagi dua dalam matan: (1) Yang diperkirakan dengan makna Lam (untuk kepemilikan/pengkhususan, seperti ghulamu Zaidin = budak milik Zaid), dan (2) Yang diperkirakan dengan makna Min (bila mudhaf bagian/jenis dari mudhaf ilaih, seperti tsaubu khazzin = pakaian dari sutra). Syarih juga menyinggung makna Fi (untuk waktu/tempat, seperti makrul laili = makar di malam hari) menurut mayoritas ahli nahwu."
+    },
+    {
+      "title": "Al-Makhfudh bit Taba'iyyah dan Khatimah Kitab",
+      "titleArabic": "الْمَخْفُوضُ بِالتَّبَعِيَّةِ وَخَاتِمَةُ الْكِتَابِ",
+      "arabic": "وَأَمَّا التَّابِعُ لِلْمَخْفُوضِ فَقَدْ تَقَدَّمَ ذِكْرُهُ. وَاللهُ أَعْلَمُ بِالصَّوَابِ. [تَمَّتِ الْآجُرُّومِيَّةُ؛ وَلِخَاتِمَةِ الشَّارِحِ السَّيِّدِ أَحْمَدَ زَيْنِي دَحْلَانَ الدُّعَاءُ وَالتَّأْرِيخُ - رُوجِعَ الْكِتَابُ الْأَصْلِيُّ]",
+      "translation": "Adapun isim yang dikhafadhkan karena mengikuti (tabi' bagi makhfudh: na'at, 'athaf, taukid, badal) telah dijelaskan pada bab Tawabi' sebelumnya. Pada bagian khatimah (penutup) Syarh Mukhtashar Jiddan, Sayyid Ahmad Zaini Dahlan menutup kitabnya dengan memuji Allah SWT, bershalawat kepada Nabi Muhammad SAW beserta keluarga dan sahabatnya, serta memohon agar kitab ringkas ini bermanfaat bagi para penuntut ilmu dengan rahmat dan kemurahan Allah Ta'ala."
+    }
+  ]
+}
