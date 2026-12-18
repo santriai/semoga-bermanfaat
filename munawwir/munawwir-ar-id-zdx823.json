@@ -1,0 +1,64 @@
+{
+  "arabic": "الصَّلَاةُ",
+  "arabicHarokat": "صَلَّى - يُصَلِّي - صَلَاةً",
+  "latin": "as-shalaatu",
+  "wordType": "isim",
+  "wordTypeIndo": "Isim Masdar dari fi'il shalat (shalla), berfungsi sebagai isim mufrad",
+  "root": "ص - ل - و",
+  "wazan": "فَعْلَةٌ (pada bentuk masdar)",
+  "page": "802",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "صَلَّى",
+    "mudhari": "يُصَلِّي",
+    "mashdar": "صَلَاةً",
+    "fail": "مُصَلٍّ",
+    "maful": "مُصَلًّى",
+    "amr": "صَلِّ",
+    "nahyi": "لَا تُصَلِّ"
+  },
+  "singular": "صَلَاةٌ",
+  "plural": "صَلَوَاتٌ",
+  "gender": "muannats",
+  "transitivity": "lazim",
+  "meanings": [
+    "Doa atau permohonan kebaikan",
+    "Ibadah ritual yang terdiri dari perkataan dan perbuatan tertentu yang dimulai dengan takbir dan diakhiri dengan salam",
+    "Rahmat dari Allah SWT (jika disandarkan kepada Allah)",
+    "Istighfar atau permohonan ampun (jika disandarkan kepada Malaikat)"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "صَلَّى عَلَى",
+      "arabicPhrase": "صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+      "meaning": "Memberikan rahmat dan pujian (kepada Nabi)"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "أَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ",
+      "latin": "aqiimush-shalaata wa aatuz-zakaah",
+      "translation": "Dirikanlah shalat dan tunaikanlah zakat",
+      "context": "QS. Al-Baqarah: 43"
+    }
+  ],
+  "synonyms": [
+    "دُعَاءٌ",
+    "عِبَادَةٌ"
+  ],
+  "antonyms": [],
+  "derivedWords": [
+    {
+      "arabic": "مُصَلًّى",
+      "meaning": "Tempat shalat / Mushalla",
+      "type": "Isim Makan"
+    },
+    {
+      "arabic": "مُصَلِّي",
+      "meaning": "Orang yang shalat",
+      "type": "Isim Fa'il"
+    }
+  ],
+  "notes": "Secara etimologi (lughatan), shalat berarti doa. Secara terminologi syara', shalat adalah ibadah yang diawali takbiratul ihram dan diakhiri salam. Perubahan huruf 'wawu' menjadi 'alif' pada kata 'shalaah' terjadi karena mengikuti kaidah i'lal (tashrif mu'tal)."
+}
