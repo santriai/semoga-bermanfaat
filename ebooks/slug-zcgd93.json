@@ -1,0 +1,386 @@
+{
+  "profile": {
+    "name": "التوحيد",
+    "originalTitle": "كِتَابُ التَّوْحِيدِ",
+    "author": "الإِمَامُ أَبُو مَنْصُورٍ مُحَمَّدُ بْنُ مُحَمَّدِ بْنِ مَحْمُودٍ الْمَاتُرِيدِيُّ السَّمَرْقَنْدِيُّ الْحَنَفِيُّ (إِمَامُ الْهُدَى)",
+    "field": "Ilmu Tauhid / Ushuluddin / Ilmu Kalam (Manhaj Ahlus Sunnah wal Jama'ah - Maturidiyyah)",
+    "about": "Kitāb al-Tawḥīd karya Imām Abū Manṣūr al-Māturīdī adalah salah satu karya induk paling awal dan paling fundamental dalam tradisi teologi rasional Ahlus Sunnah wal Jama'ah bermazhab Ḥanafī-Māturīdī. Kitab ini membangun fondasi akidah Islam secara sistematis mulai dari epistemologi (tiga sumber pengetahuan: indra, kabar, dan akal), pembuktian kebaharuan alam dan wujud Pencipta, sifat-sifat azali Allah (termasuk sifat takwīn yang membedakannya dari aliran lain), sanggahan komprehensif terhadap aliran-aliran materialis, dualis, skeptis, Mu'tazilah, dan penolak kenabian, hingga persoalan qadar, perbuatan hamba, hikmah ilahi, kenabian, eskatologi, serta hakikat iman. Naskah kitab ini diketahui bertahan melalui satu manuskrip unik di Perpustakaan Universitas Cambridge dan ditahkik antara lain oleh Fathalla Kholeif serta Bekir Topaloğlu dan Muhammed Aruçi [rincian nomor katalog, halaman, dan tahun cetak spesifik belum terverifikasi, rujuk kitab asli/Perpus Digital]. Catatan Kejujuran Ilmiah: Karena kitab aslinya sangat panjang dan berstruktur prosa kalam klasik yang padat, seluruh redaksi Arab pada entri bab di bawah ini adalah taqrīr/mukhtaṣar 'ilmī (rekonstruksi sistematis gagasan inti dan argumentasi asli al-Māturīdī dengan syakal akurat, disertai dalil Al-Qur'an dan terminologi muallif), BUKAN penyalinan verbatim seluruh halaman manuskrip asli. Untuk verifikasi redaksi harfiah manuskrip, pembaca diwajibkan merujuk edisi tahkik asli Kitāb al-Tawḥīd.",
+    "authorBorn": "Māturīd (kawasan pinggiran Samarqand, Transoksiana); tahun lahir pasti tidak tercatat secara definitif dalam sumber paling awal, diperkirakan pertengahan abad ke-3 H [angka pasti belum terverifikasi, rujuk biografi asli]",
+    "authorDied": "333 H / 944 M di Samarqand (dimakamkan di pemakaman Chokardiza)",
+    "authorCentury": "Abad ke-3–4 H / Abad ke-9–10 M"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah: Pembatalan Taklid dalam Urusan Agama",
+      "titleArabic": "الْمُقَدِّمَةُ: إِبْطَالُ التَّقْلِيدِ فِي الدِّينِ",
+      "arabic": "إِنَّ الدِّينَ لَمَّا كَانَ أَصْلُهُ التَّقْلِيدُ مُعَارَضًا بَيْنَ الْفِرَقِ وَالْمِلَلِ، وَلِكُلِّ طَائِفَةٍ دَعْوَى أَنَّ الْحَقَّ مَعَهَا، وَجَبَ إِبْطَالُ التَّقْلِيدِ فِي مَعْرِفَةِ حَقِيقَةِ الدِّينِ، وَالْمَصِيرُ إِلَى الْحُجَّةِ وَالْبُرْهَانِ. إِذْ لَوْ كَانَ التَّقْلِيدُ سَبِيلًا لِلْعِلْمِ، لَصَحَّتْ مَذَاهِبُ الْخُصُومِ كُلِّهَا مَعَ تَنَاقُضِهَا. فَلَا بُدَّ مِنْ إِقَامَةِ الدَّلِيلِ الْعَقْلِيِّ وَالشَّرْعِيِّ لِتَمْيِيزِ الْحَقِّ مِنَ الْبَاطِلِ.",
+      "translation": "Sesungguhnya ketika landasan beragama hanya bertumpu pada taklid sementara berbagai golongan dan agama saling bertentangan dan masing-masing mengklaim kebenaran berada di pihaknya, maka wajib membatalkan taklid dalam mengenali hakikat agama serta kembali kepada hujah dan bukti (burhān). Sebab, seandainya taklid merupakan jalan menuju ilmu yang pasti, niscaya seluruh mazhab yang saling bertentangan itu akan dianggap benar. Oleh karena itu, menegakkan dalil akal dan syariat adalah keniscayaan untuk membedakan kebenaran dari kebatilan. [Ringkasan taqrīr ilmiah gagasan pembuka al-Māturīdī; rujuk tahkik asli untuk redaksi harfiah]"
+    },
+    {
+      "title": "Tiga Sumber dan Jalan Pengetahuan (Madārik al-Ma'rifah)",
+      "titleArabic": "بَيَانُ سُبُلِ الْمَعْرِفَةِ وَمَدَارِكِ الْحَقَائِقِ",
+      "arabic": "الْأَصْلُ الَّذِي تُدْرَكُ بِهِ حَقَائِقُ الْأَشْيَاءِ ثَلَاثَةُ أَوْجُهٍ: الْعِيَانُ، وَالْأَخْبَارُ، وَالنَّظَرُ. فَكُلُّ مَنْ أَبْطَلَ وَاحِدًا مِنْ هَذِهِ الثَّلَاثَةِ فَقَدْ فَتَحَ بَابَ السَّفْسَطَةِ وَأَبْطَلَ الْحَقَائِقَ. وَإِنَّمَا تَسْتَقِيمُ الْمَعْرِفَةُ إِذَا اسْتُعْمِلَ كُلُّ طَرِيقٍ فِي مَوْضِعِهِ الَّذِي جُعِلَ لَهُ.",
+      "translation": "Dasar utama untuk mencapai hakikat segala sesuatu terbagi dalam tiga jalan: al-'iyān (penginderaan langsung), al-akhbār (kabar atau riwayat yang sahih), dan an-naẓar (penalaran akal). Barang siapa menafikan salah satu dari ketiga jalan ini, berarti ia telah membuka pintu skeptisisme (sofisme) dan membatalkan hakikat pengetahuan. Pengetahuan akan tegak secara lurus manakala setiap sarana tersebut digunakan sesuai bidang dan tempat yang telah ditetapkan baginya. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Jalan Pertama: Penginderaan Langsung (Al-'Iyān)",
+      "titleArabic": "الطَّرِيقُ الْأَوَّلُ: الْعِيَانُ وَالْحَوَاسُّ",
+      "arabic": "أَمَّا الْعِيَانُ فَهُوَ مَا يُدْرَكُ بِالْحَوَاسِّ السَّلِيمَةِ عِنْدَ زَوَالِ الْمَوَانِعِ، وَيُفِيدُ الْعِلْمَ الضَّرُورِيَّ الَّذِي لَا يَتَمَكَّنُ الْعَاقِلُ مِنْ جَحْدِهِ. وَلَوْ لَمْ يَكُنْ لِلْحَوَاسِّ ثَبَاتٌ، لَمَا اسْتَقَرَّ لِلْإِنْسَانِ عِلْمٌ بِوُجُودِ نَفْسِهِ وَلَا بِمَا يُحِيطُ بِهِ، وَلَكِنَّ الْغَلَطَ قَدْ يَعْرِضُ لَهَا بِسَبَبِ آفَةٍ أَوْ بُعْدِ مَسَافَةٍ فَيُمَيِّزُ الْعَقْلُ ذَلِكَ.",
+      "translation": "Adapun al-'iyān adalah apa yang ditangkap oleh pancaindra yang sehat ketika berbagai penghalang telah tiada. Ia menghasilkan ilmu yang pasti (ḍarūrī) sehingga orang berakal tidak mampu mengingkarinya. Andaikata indra tidak memiliki ketetapan, niscaya manusia tidak akan memiliki kepastian tentang wujud dirinya maupun hal-hal di sekitarnya. Meskipun kekeliruan sesekali menimpa penginderaan akibat cacat indra atau jarak yang jauh, akal mampu mengoreksi dan membedakan hal tersebut. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Jalan Kedua: Kabar Mutawatir (Al-Khabar al-Mutawātir)",
+      "titleArabic": "الطَّرِيقُ الثَّانِي: الْخَبَرُ الْمُتَوَاتِرُ",
+      "arabic": "الْأَخْبَارُ أَحَدُ أَسْبَابِ الْعِلْمِ، وَأَعْلَاهَا الْخَبَرُ الْمُتَوَاتِرُ الَّذِي يَنْقُلُهُ جَمْعٌ يَسْتَحِيلُ تَوَاطُؤُهُمْ عَلَى الْكَذِبِ عَادَةً. وَهَذَا النَّوْعُ يُوجِبُ الْعِلْمَ الضَّرُورِيَّ، كَالْعِلْمِ بِالْبُلْدَانِ النَّائِيَةِ وَالْأُمَمِ السَّالِفَةِ. وَمَنْ أَنْكَرَ حُجِّيَّةَ الْخَبَرِ الْمُتَوَاتِرِ هَدَمَ أُسُسَ التَّارِيخِ وَأَصْلَ النَّقْلِ الشَّرْعِيِّ.",
+      "translation": "Kabar (riwayat) merupakan salah satu sebab diperolehnya ilmu, dan tingkat tertingginya adalah kabar mutawatir yang diriwayatkan oleh sejumlah besar orang yang menurut kebiasaan mustahil bersepakat dalam kebohongan. Jenis kabar ini menghasilkan ilmu yang pasti (ḍarūrī), sebagaimana pengetahuan kita tentang negeri-negeri yang jauh dan umat-umat terdahulu. Barang siapa mengingkari keabsahan kabar mutawatir, ia meruntuhkan fondasi sejarah dan sumber penukilan syariat. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Kabar Rasul dan Berita Ahad",
+      "titleArabic": "خَبَرُ الرَّسُولِ وَخَبَرُ الْوَاحِدِ",
+      "arabic": "وَأَمَّا خَبَرُ الرَّسُولِ الْمُؤَيَّدِ بِالْمُعْجِزَاتِ فَهُوَ مُوجِبٌ لِلْعِلْمِ الصَّادِقِ بِشَهَادَةِ اللَّهِ لَهُ بِالصِّدْقِ، وَمَنِ ارْتَابَ فِيهِ فَقَدْ جَحَدَ دَلَالَةَ الْآيَاتِ. وَأَمَّا خَبَرُ الْآحَادِ فَلَا يَصِحُّ أَنْ يُعَارِضَ الْعِيَانَ أَوِ الْمُتَوَاتِرَ، بَلْ يُلْزَمُ الْبَحْثُ عَنْ عَدَالَةِ رَاوِيهِ وَصِحَّةِ مَتْنِهِ وَمُوَافَقَتِهِ لِلْأُصُولِ الثَّابِتَةِ.",
+      "translation": "Adapun kabar dari seorang rasul yang dikuatkan dengan mukjizat wajib mendatangkan ilmu yang benar berkat kesaksian Allah atas kejujurannya; siapa pun yang meragukannya berarti mengingkari petunjuk ayat-ayat Ilahi. Sementara itu, kabar ahad tidak dibenarkan bertentangan dengan bukti indra maupun kabar mutawatir, melainkan harus diteliti keadilan perawinya, kesahihan matannya, serta kesesuaiannya dengan prinsip-prinsip pokok yang telah mapan. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Jalan Ketiga: Penalaran Akal (An-Naẓar wa al-'Aql)",
+      "titleArabic": "الطَّرِيقُ الثَّالِثُ: النَّظَرُ وَالِاسْتِدْلَالُ الْعَقْلِيُّ",
+      "arabic": "النَّظَرُ ضَرُورَةٌ لَا بُدَّ مِنْهُ لِمَعْرِفَةِ الْحَقَائِقِ الْغَائِبَةِ عَنِ الْحِسِّ، وَبِهِ يُثْبَتُ حُدُوثُ الْعَالَمِ وَوُجُودُ الصَّانِعِ وَصِدْقُ الرُّسُلِ، وَبِهِ يُمَيَّزُ بَيْنَ الصَّادِقِ وَالْكَاذِبِ فِي الْأَخْبَارِ. فَلَوْلَا النَّظَرُ، لَتَسَاوَى الْمُحِقُّ وَالْمُبْطِلُ. وَالْأَمْرُ بِالنَّظَرِ وَالِاعْتِبَارِ مُتَكَرِّرٌ فِي كِتَابِ اللَّهِ تَعَالَى.",
+      "translation": "Penalaran akal (an-naẓar) merupakan keniscayaan untuk mengetahui hakikat-hakikat yang tidak terjangkau secara langsung oleh indra. Melaluinya ditetapkan kebaharuan alam, wujud Sang Pencipta, dan kebenaran para rasul; dengannya pula dibedakan antara kabar yang jujur dan yang dusta. Andaikata tidak ada penalaran, niscaya orang yang berada di atas kebenaran dan kebatilan menjadi sama kedudukannya. Perintah untuk bernalar dan mengambil pelajaran pun berulang kali ditegaskan dalam Al-Qur'an. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bantahan terhadap Kaum Sofis dan Skeptis (As-Sūfisṭā'iyya)",
+      "titleArabic": "الرَّدُّ عَلَى السُّوفَسْطَائِيَّةِ وَالْمُعَانِدَةِ",
+      "arabic": "ذَهَبَتِ السُّوفَسْطَائِيَّةُ إِلَى إِنْكَارِ حَقَائِقِ الْأَشْيَاءِ أَوِ الشَّكِّ فِيهَا. وَالرَّدُّ عَلَيْهِمْ أَنَّ قَوْلَهُمْ مُنَاقِضٌ لِنَفْسِهِ: إِذْ إِنْ جَزَمُوا بِأَنَّهُ لَا حَقِيقَةَ لِشَيْءٍ فَقَدْ أَثْبَتُوا حَقِيقَةً هِيَ نَفْيُ الْحَقَائِقِ، وَإِنْ شَكُّوا فَلَا يُنَاظَرُ الشَّاكُّ فِي وُجُودِهِ بَلْ يُلْزَمُ بِحَالِهِ عِنْدَ تَعَرُّضِهِ لِلْأَذَى وَالْأَلَمِ، وَهُوَ دَلِيلٌ عَلَى عِنَادِهِ لَا عَلَى حُجَّتِهِ.",
+      "translation": "Kaum Sofis berpandangan menolak hakikat segala sesuatu atau selalu meragukannya. Bantahan atas mereka adalah bahwa pernyataan tersebut berkontradiksi dengan dirinya sendiri: jika mereka memastikan tidak ada hakikat apa pun, berarti mereka justru menetapkan suatu hakikat yaitu ketiadaan hakikat; dan jika mereka sekadar ragu, maka tidak ada gunanya berdebat dengan orang yang meragukan eksistensinya sendiri, melainkan cukup ditunjukkan respons alaminya saat terkena rasa sakit dan bahaya, yang membuktikan sikap membangkang (mu'ānadah), bukan kekuatan hujah. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bukti Kebaharuan Alam Semesta (Ḥudūth al-'Ālam)",
+      "titleArabic": "الْقَوْلُ فِي حُدُوثِ الْعَالَمِ",
+      "arabic": "الْعَالَمُ بِجَمِيعِ أَجْزَائِهِ مُحْدَثٌ مَخْلُوقٌ كَانَ بَعْدَ أَنْ لَمْ يَكُنْ. وَالدَّلِيلُ عَلَيْهِ أَنَّ الْعَالَمَ لَا يَخْلُو عَنِ الْجَوَاهِرِ وَالْأَعْرَاضِ، وَالْحَسُّ وَالنَّظَرُ يَشْهَدَانِ بِأَنَّ كُلَّ عَيْنٍ فِيهِ مَوْصُوفَةٌ بِالتَّغَيُّرِ وَالِاجْتِمَاعِ وَالِافْتِرَاقِ، وَالْحَرَكَةِ وَالسُّكُونِ. وَمَا لَا يَنْفَكُّ عَنِ الْحَوَادِثِ فَهُوَ حَادِثٌ مِثْلُهَا.",
+      "translation": "Alam semesta dengan seluruh bagiannya adalah sesuatu yang baharu (muḥdath) dan diciptakan, ada setelah sebelumnya tiada. Dalilnya adalah bahwa alam tidak terlepas dari substansi (jawāhir) dan sifat aksidental (a'rāḍ). Indra dan akal sama-sama menyaksikan bahwa setiap benda di dalamnya disifati perubahan, penyatuan dan perpisahan, serta gerak dan diam. Segala sesuatu yang tidak dapat terlepas dari hal-hal baharu pasti bersifat baharu pula. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Kebaharuan Jirim dan 'Arad",
+      "titleArabic": "حُدُوثُ الْأَعْيَانِ وَالْأَعْرَاضِ",
+      "arabic": "أَثْبَتَ الْمَاتُرِيدِيُّ أَنَّ الْأَعْيَانَ (الْجَوَاهِرَ) لَا تَنْفَكُّ عَنِ الْأَعْرَاضِ مِنْ لَوْنٍ وَطَعْمٍ وَرِيحٍ وَحَرَكَةٍ وَسُكُونٍ. وَلَمَّا ثَبَتَ حُدُوثُ الْأَعْرَاضِ بِمُشَاهَدَةِ زَوَالِهَا وَتَبَدُّلِهَا، وَاسْتِحَالَةِ تَقَدُّمِ الْجَوْهَرِ عَلَيْهَا، ثَبَتَ بِالضَّرُورَةِ حُدُوثُ الْأَعْيَانِ. وَهَذِهِ الْحُجَّةُ تَقُومُ عَلَى ثَلَاثِ دَلَالَاتٍ: الْحِسِّ، وَالْخَبَرِ، وَالنَّظَرِ.",
+      "translation": "Al-Māturīdī menegaskan bahwa benda-benda fisik (al-a'yān / al-jawāhir) tidak pernah terpisah dari sifat-sifat aksidental (al-a'rāḍ) seperti warna, rasa, bau, gerak, dan diam. Ketika kebaharuan 'araḍ terbukti melalui pengamatan akan lenyap dan bergantinya sifat-sifat itu, serta mustahilnya substansi mendahului sifat-sifat tersebut, maka secara pasti terbuktilah kebaharuan substansi itu sendiri. Argumen ini ditopang oleh tiga bukti sekaligus: indra, kabar, dan penalaran. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Pembatalan Pendapat Qadimnya Alam",
+      "titleArabic": "إِبْطَالُ الْقَوْلِ بِقِدَمِ الْعَالَمِ",
+      "arabic": "لَوْ كَانَ الْعَالَمُ قَدِيمًا، لَامْتَنَعَ تَغَيُّرُهُ، وَلَا بُدَّ أَنْ يَكُونَ مُسْتَغْنِيًا عَنْ غَيْرِهِ. لَكِنَّ الْعَقْلَ وَالْحِسَّ يَشْهَدَانِ بِحَاجَةِ كُلِّ جُزْءٍ مِنْهُ إِلَى غَيْرِهِ، وَبِتَعَاقُبِ الْأَضْدَادِ عَلَيْهِ كَالنُّورِ وَالظُّلْمَةِ وَالْحَيَاةِ وَالْمَوْتِ. وَلَوْ جَازَ قِدَمُ الْمُتَحَرِّكِ، لَوَجَبَ أَنْ لَا يُوجَدَ حَادِثٌ أَبَدًا لِاسْتِحَالَةِ تَسَلْسُلِ الْحَوَادِثِ إِلَى غَيْرِ نِهَايَةٍ.",
+      "translation": "Seandainya alam bersifat qadim (tanpa permulaan), niscaya ia mustahil berubah dan pasti tidak membutuhkan pihak lain. Namun akal dan indra menyaksikan ketergantungan setiap bagian alam kepada selainnya serta silih bergantinya hal-hal yang berlawanan padanya seperti cahaya dan kegelapan, hidup dan mati. Apabila sesuatu yang berubah itu boleh bersifat qadim, niscaya tidak akan pernah ada kejadian baharu karena mustahilnya rangkaian sebab-akibat yang tanpa ujung (tasalsul). [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Penetapan Adanya Pencipta bagi Alam",
+      "titleArabic": "إِثْبَاتُ أَنَّ لِلْعَالَمِ مُحْدِثًا",
+      "arabic": "إِذَا ثَبَتَ حُدُوثُ الْعَالَمِ، اسْتَحَالَ أَنْ يَكُونَ قَدْ أَحْدَثَ نَفْسَهُ لِأَنَّ الْعَدَمَ لَا يَفْعَلُ، وَاسْتَحَالَ أَنْ يَظْهَرَ مِنَ الصُّدْفَةِ مَعَ مَا فِيهِ مِنَ الْإِتْقَانِ وَالنِّظَامِ. فَلَا بُدَّ مِنْ مُحْدِثٍ قَدِيمٍ لَيْسَ مِنْ جِنْسِ الْحَوَادِثِ، عَالِمٍ قَادِرٍ حَكِيمٍ، هُوَ اللَّهُ رَبُّ الْعَالَمِينَ.",
+      "translation": "Setelah terbukti kebaharuan alam, mustahil ia mengadakan dirinya sendiri karena ketiadaan tidak mampu berbuat sesuatu, dan mustahil pula ia muncul karena kebetulan mengingat kesempurnaan dan keteraturan yang ada padanya. Oleh sebab itu, pasti terdapat Pencipta Yang Qadim yang bukan dari jenis makhluk, Maha Mengetahui, Maha Kuasa, lagi Maha Bijaksana, yaitu Allah Rabb semesta alam. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Hikmah di Balik Penciptaan Alam",
+      "titleArabic": "الْمَسْأَلَةُ فِي: لِمَ خَلَقَ اللَّهُ الْعَالَمَ؟",
+      "arabic": "خَلَقَ اللَّهُ الْعَالَمَ لَا لِحَاجَةٍ إِلَيْهِ وَلَا لِدَفْعِ ضَرَرٍ عَنْ نَفْسِهِ، بَلْ لِإِظْهَارِ حِكْمَتِهِ وَقُدْرَتِهِ وَجُودِهِ وَإِحْسَانِهِ، وَجَعَلَهُ دَلِيلًا عَلَى رُبُوبِيَّتِهِ وَوَحْدَانِيَّتِهِ. قَالَ تَعَالَى: ﴿وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ﴾ [الذاريات: ٥٦]. فَكُلُّ مَا أَوْجَدَهُ تَعَالَى مَبْنِيٌّ عَلَى الْحِكْمَةِ الْبَالِغَةِ لَا عَلَى الْعَبَثِ.",
+      "translation": "Allah menciptakan alam bukan karena kebutuhan terhadapnya atau untuk menolak mudarat dari diri-Nya, melainkan untuk menampakkan hikmah, kekuasaan, kemurahan, dan kebaikan-Nya, serta menjadikannya bukti atas ketuhanan dan keesaan-Nya. Allah Ta'ala berfirman: 'Dan tidaklah Aku menciptakan jin dan manusia melainkan supaya mereka menyembah-Ku' (QS. adh-Dhāriyāt: 56). Maka segala sesuatu yang Dia wujudkan berdiri di atas hikmah yang sempurna, bukan kesia-siaan. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Penetapan Keesaan Sang Pencipta (Waḥdāniyyat aṣ-Ṣāni')",
+      "titleArabic": "إِثْبَاتُ وَحْدَانِيَّةِ الصَّانِعِ",
+      "arabic": "يَجِبُ الْعَقْلُ وَالنَّقْلُ أَنْ يَكُونَ مُحْدِثُ الْعَالَمِ وَاحِدًا لَا شَرِيكَ لَهُ وَلَا مَثِيلَ. قَالَ تَعَالَى: ﴿قُلْ هُوَ اللَّهُ أَحَدٌ﴾ [الإخلاص: ١]. وَلَيْسَتْ وَحْدَانِيَّتُهُ وَحْدَةَ الْعَدَدِ الَّذِي يَتَقَسَّمُ أَوْ يُضَافُ إِلَيْهِ، بَلْ هِيَ وَحْدَةُ نَفْيِ الشَّرِيكِ وَالنَّظِيرِ وَالْمُرَكَّبِ.",
+      "translation": "Akal dan dalil wahyu sama-sama memastikan bahwa Pencipta alam itu Esa, tiada sekutu dan tiada tandingan bagi-Nya. Allah Ta'ala berfirman: 'Katakanlah: Dialah Allah Yang Maha Esa' (QS. al-Ikhlāṣ: 1). Keesaan-Nya bukanlah kesatuan bilangan yang dapat dibagi atau ditambah, melainkan keesaan dalam arti meniadakan sekutu, tandingan, serta susunan bagian-bagian. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Dalil Tamānu' dan Keselarasan Pengaturan Alam",
+      "titleArabic": "دَلِيلُ التَّمَانُعِ وَاتِّسَاقِ التَّدْبِيرِ",
+      "arabic": "لَوْ كَانَ لِلْعَالَمِ إِلَهَانِ، لَمَا امْتَنَعَ أَنْ يُرِيدَ أَحَدُهُمَا إِيجَادَ شَيْءٍ وَالْآخَرُ إِعْدَامَهُ، أَوْ أَحَدُهُمَا إِحْيَاءَ جِسْمٍ وَالْآخَرُ إِمَاتَتَهُ. فَإِنْ نَفَذَ مُرَادُهُمَا جَمِيعًا لَزِمَ اجْتِمَاعُ الضِّدَّيْنِ وَهُوَ مُحَالٌ، وَإِنْ لَمْ يَنْفُذْ مُرَادُهُمَا لَزِمَ عَجْزُهُمَا، وَإِنْ نَفَذَ مُرَادُ أَحَدِهِمَا دُونَ الْآخَرِ كَانَ الْعَاجِزُ غَيْرَ إِلَهٍ. وَقَدْ أَشَارَ إِلَيْهِ قَوْلُهُ تَعَالَى: ﴿لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا﴾ [الأنبياء: ٢٢].",
+      "translation": "Seandainya alam ini memiliki dua tuhan, tidak mustahil salah satunya menghendaki terwujudnya sesuatu sementara yang lain menghendaki ketiadaannya, atau yang satu menghendaki kehidupan suatu tubuh sedangkan yang lain menghendaki kematiannya. Jika kehendak keduanya terlaksana bersamaan, terjadilah penyatuan dua hal yang saling bertentangan dan itu mustahil; jika keduanya gagal, keduanya lemah; dan jika kehendak salah satu saja yang terlaksana, maka yang lemah bukanlah tuhan. Hal ini diisyaratkan oleh firman Allah Ta'ala: 'Sekiranya ada di langit dan di bumi tuhan-tuhan selain Allah, tentulah keduanya itu telah rusak binasa' (QS. al-Anbiyā': 22). [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Kesucian Allah dari Menyerupai Makhluk (Nafyu at-Tashbīh)",
+      "titleArabic": "نَفْيُ التَّشْبِيهِ عَنِ الصَّانِعِ تَعَالَى",
+      "arabic": "لَا يُشْبِهُ اللَّهُ تَعَالَى شَيْئًا مِنْ خَلْقِهِ، وَلَا يُشْبِهُهُ شَيْءٌ مِنْهُمْ، لَا فِي ذَاتِهِ وَلَا فِي صِفَاتِهِ وَلَا فِي أَفْعَالِهِ. قَالَ تَعَالَى: ﴿لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ الْبَصِيرُ﴾ [الشورى: ١١]. وَمِنْ هُنَا وَجَبَ تَنْزِيهُهُ عَنِ التَّعْطِيلِ وَالتَّشْبِيهِ جَمِيعًا: فَلَا نَنْفِي صِفَاتِهِ وَفِيهِ تَعْطِيلٌ، وَلَا نُمَثِّلُهَا بِصِفَاتِ الْخَلْقِ وَفِيهِ تَجْسِيمٌ وَتَشْبِيهٌ.",
+      "translation": "Allah Ta'ala tidak menyerupai sesuatu pun dari makhluk-Nya, dan tiada sesuatu pun yang menyerupai-Nya, baik dalam Dzat, sifat, maupun perbuatan-Nya. Allah berfirman: 'Tidak ada sesuatu pun yang serupa dengan Dia, dan Dialah Yang Maha Mendengar lagi Maha Melihat' (QS. asy-Syūrā: 11). Oleh karena itu, wajib menyucikan-Nya dari ta'ṭīl (peniadaan sifat) dan tashbīh (penyerupaan dengan makhluk) sekaligus: kita tidak menafikan sifat-sifat-Nya dan tidak pula menyerupakannya dengan sifat makhluk. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Penetapan Sifat-Sifat Azali Allah",
+      "titleArabic": "إِثْبَاتُ الصِّفَاتِ الْأَزَلِيَّةِ لِلَّهِ تَعَالَى",
+      "arabic": "اللَّهُ تَعَالَى مَوْصُوفٌ بِصِفَاتٍ قَدِيمَةٍ أَزَلِيَّةٍ قَائِمَةٍ بِذَاتِهِ، كَالْعِلْمِ، وَالْقُدْرَةِ، وَالْحَيَاةِ، وَالْإِرَادَةِ، وَالسَّمْعِ، وَالْبَصَرِ، وَالْكَلَامِ، وَالتَّكْوِينِ. وَقَوْلُنَا فِي صِفَاتِهِ إِنَّهَا لَا هِيَ هُوَ وَلَا هِيَ غَيْرُهُ: إِذْ لَا تَكُونُ عَيْنَ الذَّاتِ فَيَلْزَمُ التَّعْطِيلُ، وَلَا مُغَايِرَةً لَهُ بِالِانْفِصَالِ فَيَلْزَمُ تَعَدُّدُ الْقُدَمَاءِ.",
+      "translation": "Allah Ta'ala disifati dengan sifat-sifat qadim dan azali yang melekat pada Dzat-Nya, seperti Ilmu, Qudrah, Hayāt, Irādah, Sam', Baṣar, Kalām, dan Takwīn. Ungkapan kita tentang sifat-sifat-Nya adalah bahwa sifat-sifat itu bukanlah Dzat-Nya secara identik dan bukan pula selain-Nya: tidak identik agar tidak berujung pada peniadaan makna sifat (ta'ṭīl), dan tidak terpisah sebagai entitas lain agar tidak berujung pada banyaknya entitas qadim. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Masalah Sifat Takwīn dan Perbedaannya dengan Mukawwan",
+      "titleArabic": "مَسْأَلَةُ التَّكْوِينِ وَالْمُكَوَّنِ",
+      "arabic": "مِنْ خَصَائِصِ مَذْهَبِ الْمَاتُرِيدِيَّةِ أَنَّ التَّكْوِينَ صِفَةٌ أَزَلِيَّةٌ قَائِمَةٌ بِذَاتِ اللَّهِ تَعَالَى، غَيْرُ الْمُكَوَّنِ الَّذِي هُوَ الْمَخْلُوقُ الْحَادِثُ. وَإِنَّمَا لَزِمَ الْفَرْقُ بَيْنَهُمَا لِأَنَّ الْقَوْلَ بِحُدُوثِ التَّكْوِينِ يُؤَدِّي إِلَى قِيَامِ الْحَوَادِثِ بِذَاتِهِ، وَالْقَوْلَ بِعَيْنِيَّةِ الْمُكَوَّنِ يُؤَدِّي إِلَى قِدَمِ الْعَالَمِ. فَقَالَ تَعَالَى: ﴿إِنَّمَا أَمْرُهُ إِذَا أَرَادَ شَيْئًا أَنْ يَقُولَ لَهُ كُنْ فَيَكُونُ﴾ [يس: ٨٢].",
+      "translation": "Salah satu kekhasan utama mazhab Maturidiyyah adalah bahwa takwīn (mengadakan/menciptakan) merupakan sifat azali yang menetap pada Dzat Allah Ta'ala, berbeda dari mukawwan yaitu makhluk yang baharu. Pembedaan keduanya menjadi keharusan karena berpendapat baharunya takwīn akan menimbulkan hal baharu pada Dzat Allah, sedangkan menyamakannya dengan mukawwan akan membawa pada kesimpulan qadimnya alam. Allah berfirman: 'Sesungguhnya urusan-Nya apabila Dia menghendaki sesuatu hanyalah berkata kepadanya: Jadilah! Maka jadilah ia' (QS. Yāsīn: 82). [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Penggunaan Istilah 'Shay'' dan 'Dhāt' serta Penolakan 'Jism'",
+      "titleArabic": "إِطْلَاقُ اسْمِ الشَّيْءِ وَنَفْيُ الْجِسْمِيَّةِ",
+      "arabic": "يَجُوزُ إِطْلَاقُ اسْمِ «الشَّيْءِ» عَلَى اللَّهِ تَعَالَى بِمَعْنَى الثَّابِتِ الْمَوْجُودِ لَا كَالأَشْيَاءِ، بِدَلِيلِ قَوْلِهِ تَعَالَى: ﴿قُلْ أَيُّ شَيْءٍ أَكْبَرُ شَهَادَةً قُلِ اللَّهُ﴾ [الأنعام: ١٩]. أَمَّا إِطْلَاقُ «الْجِسْمِ» عَلَيْهِ فَبَاطِلٌ، لِأَنَّ الْجِسْمَ يَقْتَضِي التَّرْكِيبَ وَالتَّحَيُّزَ وَالطُّولَ وَالْعَرْضَ وَالْعُمْقَ، وَتَعَالَى اللَّهُ عَنْ ذَلِكَ عُلُوًّا كَبِيرًا.",
+      "translation": "Dibolehkan menggunakan sebutan 'Shay'' (Sesuatu) bagi Allah Ta'ala dalam pengertian Dzat yang nyata wujud-Nya namun tidak seperti segala sesuatu yang lain, berdasarkan firman Allah: 'Katakanlah: Siapakah yang lebih kuat persaksiannya? Katakanlah: Allah' (QS. al-An'ām: 19). Adapun menyematkan istilah 'jism' (tubuh/benda) kepada-Nya adalah batil, sebab jism menuntut susunan, penempatan ruang, panjang, lebar, dan kedalaman; Maha Tinggi Allah dari semua sifat itu. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Nama-Nama Allah (Asmā') dan Sifat-Sifat-Nya",
+      "titleArabic": "الْقَوْلُ فِي أَسْمَاءِ اللَّهِ تَعَالَى وَصِفَاتِهِ",
+      "arabic": "تُسَمَّى اللَّهُ تَعَالَى بِمَا سَمَّى بِهِ نَفْسَهُ فِي كِتَابِهِ وَمَا صَحَّ عَنْ رَسُولِهِ، وَالتَّسْمِيَةُ تَوْقِيفِيَّةٌ فِي حَقِّهِ تَعَالَى عِنْدَ الْمُحَقِّقِينَ لِئَلَّا يُوصَفَ بِمَا يُوهِمُ نَقْصًا. وَأَمَّا الْعِلْمُ بِمَعَانِي صِفَاتِهِ، فَتُفْهَمُ عَلَى مَا يَلِيقُ بِجَلَالِهِ، مِنْ غَيْرِ تَكْيِيفٍ وَلَا تَحْرِيفٍ وَلَا تَشْبِيهٍ.",
+      "translation": "Allah Ta'ala dinamai dengan nama-nama yang Dia sematkan sendiri dalam kitab-Nya dan yang sahih dari Rasul-Nya. Penamaan terhadap Allah bersifat tawqīfī (bergantung pada wahyu) di kalangan para ulama tahkik agar Dia tidak disifati dengan ungkapan yang menimbulkan kesan kekurangan. Adapun pemahaman terhadap makna sifat-sifat-Nya dibawa kepada makna yang layak bagi keagungan-Nya tanpa bertanya 'bagaimana' (takyīf), tanpa penyimpangan (taḥrīf), dan tanpa penyerupaan (tashbīh). [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Pembahasan Istiwā' atas 'Arsy dan Nash Mutasyabihat",
+      "titleArabic": "الْكَلَامُ فِي الِاسْتِوَاءِ عَلَى الْعَرْشِ وَالْمُتَشَابِهِ",
+      "arabic": "قَالَ تَعَالَى: ﴿الرَّحْمَنُ عَلَى الْعَرْشِ اسْتَوَى﴾ [طه: ٥]. وَالْأَصْلُ فِيهِ أَنَّ الْآيَاتِ الْمُتَشَابِهَةَ تُرَدُّ إِلَى الْمُحْكَمِ وَهُوَ قَوْلُهُ تَعَالَى: ﴿لَيْسَ كَمِثْلِهِ شَيْءٌ﴾. فَلَا يُحْمَلُ الِاسْتِوَاءُ عَلَى الْجُلُوسِ أَوِ التَّمَكُّنِ، إِذِ الْعَرْشُ مَخْلُوقٌ وَاللَّهُ غَنِيٌّ عَنْهُ، بَلْ يُفَوَّضُ حَقِيقَةُ مَعْنَاهُ إِلَى اللَّهِ أَوْ يُحْمَلُ عَلَى مَعْنَى الْقَهْرِ وَالِاسْتِيلَاءِ وَالْغَلَبَةِ تَنْزِيهًا لَهُ.",
+      "translation": "Allah Ta'ala berfirman: 'Tuhan Yang Maha Pemurah yang bersemayam di atas 'Arsy' (QS. Ṭāhā: 5). Prinsip utamanya adalah mengembalikan ayat-ayat mutasyābihāt kepada ayat muḥkam yaitu firman-Nya: 'Tiada sesuatu pun yang serupa dengan Dia'. Maka istiwā' tidak dipahami sebagai duduk atau bertempat, karena 'Arsy adalah makhluk sedangkan Allah Maha Tidak Membutuhkannya. Makna hakikatnya diserahkan kepada Allah (tafwīḍ) atau dimaknai sebagai penguasaan dan keagungan (istīlā'/qahr) demi menyucikan-Nya. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Melihat Allah di Akhirat (Ru'yatullāh)",
+      "titleArabic": "الْقَوْلُ فِي رُؤْيَةِ اللَّهِ تَعَالَى فِي الْآخِرَةِ",
+      "arabic": "يَجُوزُ عَقْلًا وَيَجِبُ سَمْعًا رُؤْيَةُ الْمُؤْمِنِينَ لِرَبِّهِمْ فِي الْآخِرَةِ بِلَا كَيْفٍ وَلَا جِهَةٍ وَلَا مُقَابَلَةٍ وَلَا حَصْرٍ وَلَا شُعَاعٍ، بِقَوْلِهِ تَعَالَى: ﴿وُجُوهٌ يَوْمَئِذٍ نَاضِرَةٌ إِلَى رَبِّهَا نَاظِرَةٌ﴾ [القيامة: ٢٢-٢٣]. وَلِأَنَّ كُلَّ مَوْجُودٍ يَصِحُّ أَنْ يُرَى إِذَا أَرَادَ اللَّهُ ذَلِكَ، فَإِنْكَارُ الْمُعْتَزِلَةِ لِلرُّؤْيَةِ مَبْنِيٌّ عَلَى قِيَاسِ الْغَائِبِ عَلَى الشَّاهِدِ قِيَاسًا فَاسِدًا.",
+      "translation": "Melihat Allah Ta'ala oleh kaum mukminin di akhirat adalah mungkin secara akal dan pasti berdasarkan dalil syariat, tanpa cara (bilā kayf), tanpa arah, tanpa berhadapan fisik, tanpa pembatasan, dan tanpa pantulan cahaya, sebagaimana firman Allah: 'Wajah-wajah (orang mukmin) pada hari itu berseri-seri; kepada Tuhannyalah mereka melihat' (QS. al-Qiyāmah: 22–23). Setiap yang wujud pada dasarnya sah untuk dilihat apabila Allah menghendakinya. Penolakan kaum Mu'tazilah bertumpu pada analogi keliru yang menyamakan alam gaib dengan alam nyata. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Sifat Kalam Allah Ta'ala",
+      "titleArabic": "الْقَوْلُ فِي كَلَامِ اللَّهِ تَعَالَى",
+      "arabic": "كَلَامُ اللَّهِ صِفَةٌ أَزَلِيَّةٌ قَائِمَةٌ بِذَاتِهِ، لَيْسَتْ بِحُرُوفٍ وَلَا أَصْوَاتٍ، لِأَنَّ الْحُرُوفَ وَالْأَصْوَاتَ مُتَعَاقِبَةٌ حَادِثَةٌ. قَالَ تَعَالَى: ﴿وَكَلَّمَ اللَّهُ مُوسَى تَكْلِيمًا﴾ [النساء: ١٦٤]. فَمَا يَتْلُوهُ الْقُرَّاءُ وَيُكْتَبُ فِي الْمَصَاحِفِ هُوَ الدَّالُّ عَلَى كَلَامِهِ الْأَزَلِيِّ، وَبِذَلِكَ يُجْتَنَبُ غُلُوُّ الْمُعْتَزِلَةِ الْقَائِلِينَ بِخَلْقِ الْكَلَامِ النَّفْسِيِّ وَتَشْبِيهُ مَنْ قَالَ بِأَزَلِيَّةِ الصَّوْتِ.",
+      "translation": "Kalam Allah adalah sifat azali yang menetap pada Dzat-Nya, tidak berupa huruf maupun suara, karena huruf dan suara tersusun berurutan dan bersifat baharu. Allah Ta'ala berfirman: 'Dan Allah telah berbicara kepada Musa dengan langsung' (QS. an-Nisā': 164). Adapun bacaan yang dilafalkan para pembaca dan tulisan pada mushaf adalah ungkapan yang menunjukkan Kalam azali-Nya. Dengan pembedaan ini terhindarlah penyimpangan Mu'tazilah yang menyatakan kalam Allah sebagai makhluk, serta penyerupaan pihak yang meyakini azalinya suara fisik. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Kesucian Allah dari Tempat dan Arah",
+      "titleArabic": "تَنْزِيهُ اللَّهِ تَعَالَى عَنِ الْمَكَانِ وَالْجِهَةِ",
+      "arabic": "كَانَ اللَّهُ تَعَالَى وَلَا مَكَانَ، وَخَلَقَ الْمَكَانَ وَهُوَ عَلَى مَا كَانَ قَبْلَ خَلْقِهِ، لَا يَتَغَيَّرُ وَلَا يَتَحَوَّلُ. فَالْقَوْلُ بِأَنَّ اللَّهَ فِي مَكَانٍ يَسْتَلْزِمُ الْحَاجَةَ وَالتَّحَيُّزَ وَالْمُمَاثَلَةَ لِلْأَجْسَامِ. وَإِنَّمَا أُضِيفَ الْقُرْبُ وَالْبُعْدُ وَالْعُلُوُّ فِي النُّصُوصِ إِلَى الْمَكَانَةِ وَالْقَهْرِ وَالسُّلْطَانِ لَا إِلَى الْمَسَافَةِ.",
+      "translation": "Allah Ta'ala telah ada sebelum adanya tempat, kemudian Dia menciptakan tempat dan Dia tetap sebagaimana keberadaan-Nya sebelum menciptakan tempat, tidak berubah dan tidak berpindah. Menyatakan Allah berada di suatu tempat berkonsekuensi menjadikan-Nya membutuhkan tempat, terbatas ruang, dan menyerupai benda-benda fisik. Adapun penyebutan dekat, jauh, dan tinggi dalam nas syariat merujuk pada kedudukan, keperkasaan, dan kekuasaan-Nya, bukan jarak fisik. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bantahan terhadap Naturalis (Aṣḥāb aṭ-Ṭabā'i')",
+      "titleArabic": "الرَّدُّ عَلَى أَصْحَابِ الطَّبَائِعِ",
+      "arabic": "زَعَمَ أَصْحَابُ الطَّبَائِعِ أَنَّ الْأَشْيَاءَ إِنَّمَا تَتَوَلَّدُ عَنِ الطَّبَائِعِ الْأَرْبَعِ: الْحَرَارَةِ وَالْبُرُودَةِ وَالرُّطُوبَةِ وَالْيُبُوسَةِ، بِلَا فَاعِلٍ مُخْتَارٍ. وَيُرَدُّ عَلَيْهِمْ بِأَنَّ الطَّبَائِعَ عَارِيَةٌ عَنِ الْعِلْمِ وَالْإِرَادَةِ وَمُتَضَادَّةٌ فِي ذَوَاتِهَا، وَلَوْ تُرِكَتْ وَنَفْسَهَا لَاسْتَحَالَ اجْتِمَاعُهَا فِي جِسْمٍ وَاحِدٍ عَلَى هَذَا النِّظَامِ الْبَدِيعِ. فَلَا بُدَّ مِنْ قَاهِرٍ حَكِيمٍ يَجْمَعُهَا وَيُدَبِّرُهَا.",
+      "translation": "Kaum naturalis (aṣḥāb aṭ-ṭabā'i') mengklaim bahwa segala sesuatu lahir dari empat unsur tabiat: panas, dingin, lembap, dan kering tanpa adanya Pencipta yang berkehendak bebas. Bantahannya adalah bahwa unsur-unsur tersebut tidak memiliki ilmu maupun kehendak, serta saling bertentangan sifatnya; andaikata dibiarkan sendiri, mustahil unsur-unsur itu berpadu dalam satu tubuh dengan tatanan yang menakjubkan. Maka pasti ada Dzat Yang Maha Perkasa lagi Maha Bijaksana yang menghimpun dan mengaturnya. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bantahan terhadap Kaum Materialis (Ad-Dahriyyah)",
+      "titleArabic": "الرَّدُّ عَلَى الدَّهْرِيَّةِ",
+      "arabic": "قَالَتِ الدَّهْرِيَّةُ بِقِدَمِ الْعَالَمِ وَأَنْكَرَتِ الصَّانِعَ وَزَعَمَتْ أَنَّ الدَّهْرَ وَالْحَوَادِثَ تُدَبِّرُ نَفْسَهَا. وَقَدْ أَبْطَلَ الْمَاتُرِيدِيُّ مَقَالَتَهُمْ بِإِثْبَاتِ التَّنَاهِي وَالْحَاجَةِ وَالتَّغَيُّرِ فِي أَعْيَانِ الْعَالَمِ، فَإِنَّ الدَّهْرَ نَفْسَهُ لَيْسَ إِلَّا مِقْدَارًا لِتَعَاقُبِ الْحَوَادِثِ وَلَا يَمْلِكُ قُدْرَةَ الْإِيجَادِ وَالْإِتْقَانِ.",
+      "translation": "Kaum materialis (ad-Dahriyyah) menyatakan qadimnya alam, mengingkari Sang Pencipta, dan mengklaim bahwa masa (dahr) serta peristiwa-peristiwa mengatur dirinya sendiri. Al-Māturīdī membatalkan pendapat ini dengan membuktikan keterbatasan, ketergantungan, dan perubahan pada benda-benda alam; sebab masa itu sendiri hanyalah ukuran silih bergantinya peristiwa dan sama sekali tidak memiliki daya mencipta maupun mengatur dengan sempurna. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bantahan terhadap Doktrin Materi Pertama (Al-Hayūlā)",
+      "titleArabic": "الرَّدُّ عَلَى الْقَائِلِينَ بِالْهَيُولَى",
+      "arabic": "زَعَمَ بَعْضُ الْفَلَاسِفَةِ أَنَّ الْعَالَمَ مُكَوَّنٌ مِنْ مَادَّةٍ أَصْلِيَّةٍ قَدِيمَةٍ تُسَمَّى الْهَيُولَى، لَا صُورَةَ لَهَا وَلَا كَيْفِيَّةَ. وَالرَّدُّ عَلَيْهِمْ أَنَّ وُجُودَ مَادَّةٍ عَارِيَةٍ عَنِ الصُّورَةِ وَالْأَعْرَاضِ مُسْتَحِيلٌ عَقْلًا وَحِسًّا، وَمَا قَامَ بِالْحَوَادِثِ لَا يَصِحُّ أَنْ يَكُونَ قَدِيمًا، فَقَوْلُهُمْ يُؤَدِّي إِلَى إِثْبَاتِ قَدِيمٍ مَعَ اللَّهِ وَهُوَ شِرْكٌ وَبُطْلَانٌ.",
+      "translation": "Sebagian filsuf mengklaim bahwa alam tersusun dari materi asal yang qadim bernama hayūlā yang tidak memiliki bentuk maupun kualitas. Bantahannya adalah bahwa wujud materi yang sama sekali telanjang dari bentuk dan sifat aksidental mustahil menurut akal maupun penginderaan; selain itu, apa yang ditempati kejadian-kejadian baharu tidak mungkin bersifat qadim. Pendapat mereka berujung pada penetapan entitas qadim selain Allah, sehingga batil secara akal dan akidah. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bantahan terhadap Dualisme Manikeisme (Al-Mānawiyya)",
+      "titleArabic": "الرَّدُّ عَلَى الْمَانَوِيَّةِ",
+      "arabic": "زَعَمَتِ الْمَانَوِيَّةُ أَنَّ الْأَصْلَ قَدِيمَانِ: النُّورُ وَهُوَ خَيْرٌ مَحْضٌ، وَالظُّلْمَةُ وَهِيَ شَرٌّ مَحْضٌ، وَأَنَّ الْعَالَمَ حَدَثَ مِنْ امْتِزَاجِهِمَا. وَيُرَدُّ عَلَيْهِمْ بِأَنَّ الْخَيْرَ لَوْ كَانَ عَالِمًا حَكِيمًا لَمَا قَبِلَ الِامْتِزَاجَ بِالشَّرِّ وَالْفَسَادِ، وَلَوْ غُلِبَ لَمَا كَانَ إِلَهًا. كَمَا أَنَّ النُّورَ وَالظُّلْمَةَ عَرَضَانِ حَادِثَانِ مَحْدُودَانِ يَحْتَاجَانِ إِلَى مُحْدِثٍ وَاحِدٍ.",
+      "translation": "Kaum Manikean (al-Mānawiyya) mengklaim adanya dua prinsip qadim: cahaya sebagai kebaikan murni dan kegelapan sebagai keburukan murni, serta alam tercipta dari percampuran keduanya. Bantahannya adalah jika cahaya itu Maha Tahu lagi Maha Bijaksana, ia tidak akan rela bercampur dengan keburukan dan kerusakan; jika ia kalah terpaksa, maka ia bukan tuhan. Lagipula cahaya dan kegelapan adalah sifat terbatas yang baharu sehingga keduanya membutuhkan satu Pencipta yang Esa. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bantahan terhadap Sekte Dayṣāniyyah",
+      "titleArabic": "الرَّدُّ عَلَى الدِّيصَانِيَّةِ",
+      "arabic": "نَاقَشَ الْمَاتُرِيدِيُّ الدِّيصَانِيَّةَ الَّذِينَ زَعَمُوا وُجُودَ أَصْلَيْنِ أَيِ النُّورِ وَالظُّلْمَةِ مَعَ الْقَوْلِ بِأَنَّ امْتِزَاجَهُمَا بِسَبَبِ فِعْلِ الظُّلْمَةِ لِتَلَاقِي الْحَدَّيْنِ. فَأَبْطَلَ ذَلِكَ بِأَنَّ إِثْبَاتَ الْحَدِّ وَالنِّهَايَةِ يُنَافِي الْقِدَمَ، وَإِثْبَاتَ الْعَجْزِ لِلنُّورِ عَنْ دَفْعِ الظُّلْمَةِ يُسْقِطُ إِلَهِيَّتَهُ، فَلَا يَثْبُتُ إِلَّا إِلَهٌ وَاحِدٌ مُخْتَارٌ قَادِرٌ.",
+      "translation": "Al-Māturīdī mendebat sekte Dayṣāniyyah yang mengklaim dua asal yakni cahaya dan kegelapan dengan anggapan percampurannya dipicu tindakan kegelapan pada batas pertemuan keduanya. Ia membatalkannya dengan menjelaskan bahwa adanya batas dan tepi menafikan sifat qadim, sedangkan ketidakmampuan cahaya menolak serangan kegelapan menggugurkan ketuhanannya. Dengan demikian hanya terbukti satu Tuhan yang Maha Kuasa dan Berkehendak bebas. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bantahan terhadap Sekte Marqūniyyah (Markionit)",
+      "titleArabic": "الرَّدُّ عَلَى الْمَرْقُونِيَّةِ",
+      "arabic": "أَثْبَتَتِ الْمَرْقُونِيَّةُ ثَلَاثَةَ أُصُولٍ: خَيْرًا مَحْضًا، وَشَرًّا مَحْضًا، وَمُتَوَسِّطًا بَيْنَهُمَا عَادِلًا يَمْزُجُهُمَا. وَأَوْضَحَ الْمَاتُرِيدِيُّ تَنَاقُضَ هَذَا الْقَوْلِ؛ لِأَنَّ تَعَدُّدَ الْقُدَمَاءِ يُوجِبُ التَّمَانُعَ وَالتَّفَرُّقَ فِي الْأَحْكَامِ، وَلِأَنَّ حَقِيقَةَ الْعَدْلِ وَالْفَضْلِ لَا تَسْتَقِيمُ إِلَّا مِنْ ذَاتٍ وَاحِدَةٍ حَكِيمَةٍ، وَلَا يَكُونُ الْقَاهِرُ مُحْتَاجًا إِلَى وَاسِطَةٍ.",
+      "translation": "Sekte Marqūniyyah (Markionit) menetapkan tiga prinsip: kebaikan murni, keburukan murni, dan penengah yang adil yang memadukan keduanya. Al-Māturīdī menjelaskan kontradiksi pandangan ini karena berbilangnya dzat qadim akan memicu saling menghalangi dan kekacauan hukum alam; hakikat keadilan dan karunia pun hanya tegak dari satu Dzat yang Maha Bijaksana, dan Yang Maha Perkasa tidak pernah memerlukan perantara. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bantahan terhadap Kaum Majusi",
+      "titleArabic": "الرَّدُّ عَلَى الْمَجُوسِ",
+      "arabic": "رَدَّ الْمَاتُرِيدِيُّ عَلَى الْمَجُوسِ الَّذِينَ يَجْعَلُونَ الْخَيْرَ لِيَزْدَانَ وَالشَّرَّ لِأَهْرِمَنَ. وَبَيَّنَ أَنَّهُ إِنْ كَانَ أَهْرِمَنُ مَخْلُوقًا لِيَزْدَانَ عَنِ اسْتِحْسَانٍ أَوْ شَكٍّ فَقَدْ نَسَبُوا الشَّرَّ وَالْجَهْلَ إِلَى الْإِلَهِ، وَإِنْ كَانَ قَدِيمًا مَعَهُ فَقَدْ أَقَرُّوا بِالثَّنَوِيَّةِ الْبَاطِلَةِ. وَالْحَقُّ أَنَّ الْخَيْرَ وَالشَّرَّ كِلَيْهِمَا مَخْلُوقَانِ لِلَّهِ بِحِكْمَةٍ وَامْتِحَانٍ.",
+      "translation": "Al-Māturīdī membantah kaum Majusi yang menisbahkan kebaikan kepada Yazdan dan keburukan kepada Ahriman. Ia menjelaskan bahwa jika Ahriman diciptakan Yazdan karena keraguan atau prasangka, maka mereka telah menisbahkan kebodohan dan keburukan kepada tuhan; sedangkan jika Ahriman qadim bersamanya, berarti mereka terjatuh pada dualisme batil. Kebenarannya adalah baik kebaikan maupun keburukan sama-sama diciptakan Allah berdasarkan hikmah dan ujian. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bantahan terhadap Qaramitah dan Batiniyyah",
+      "titleArabic": "الرَّدُّ عَلَى الْقَرَامِطَةِ وَالْبَاطِنِيَّةِ",
+      "arabic": "فَنَّدَ الْمَاتُرِيدِيُّ مَزَاعِمَ الْقَرَامِطَةِ وَالْبَاطِنِيَّةِ الَّذِينَ يَقُومُ مَذْهَبُهُمْ عَلَى تَأْوِيلِ الشَّرَائِعِ تَأْوِيلًا يُبْطِلُ ظَوَاهِرَهَا وَيَدَّعُونَ مَعَارِفَ سِرِّيَّةً لَا تُنَالُ إِلَّا بِتَعْلِيمِ إِمَامٍ مَعْصُومٍ. وَبَيَّنَ أَنَّ مَذْهَبَهُمْ يُؤَدِّي إِلَى التَّعْطِيلِ وَإِبْطَالِ التَّكْلِيفِ وَمُخَالَفَةِ إِجْمَاعِ الْأُمَّةِ وَحُجَّةِ الْعَقْلِ وَالنَّقْلِ.",
+      "translation": "Al-Māturīdī meruntuhkan klaim kaum Qaramitah dan Batiniyyah yang mazhabnya bertumpu pada penakwilan syariat yang membatalkan makna zahirnya serta mengklaim pengetahuan rahasia yang hanya diperoleh dari imam maksum. Ia menjelaskan bahwa aliran tersebut berujung pada pengosongan makna agama (ta'ṭīl), pembatalan kewajiban syariat, serta menyalahi ijma' umat, hujah akal, dan wahyu. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Sanggahan terhadap Al-Ka'bī dan Mu'tazilah dalam Masalah Al-Aṣlaḥ",
+      "titleArabic": "الرَّدُّ عَلَى الْكَعْبِيِّ وَالْمُعْتَزِلَةِ فِي مَسْأَلَةِ الْأَصْلَحِ",
+      "arabic": "ذَهَبَ أَبُو الْقَاسِمِ الْكَعْبِيُّ وَكَبِيرٌ مِنَ الْمُعْتَزِلَةِ إِلَى أَنَّهُ يَجِبُ عَلَى اللَّهِ فِعْلُ الْأَصْلَحِ لِلْعِبَادِ. وَرَدَّ عَلَيْهِمُ الْمَاتُرِيدِيُّ بِأَنَّ إِيجَابَ شَيْءٍ عَلَى اللَّهِ يُنَافِي حُرِّيَّةَ اخْتِيَارِهِ وَفَضْلَهُ، وَلَوْ كَانَ الْأَصْلَحُ وَاجِبًا لَمَا خَلَقَ كَافِرًا يَعْلَمُ أَنَّهُ يُصِيرُ إِلَى النَّارِ. بَلْ أَفْعَالُهُ تَعَالَى كُلُّهَا عَلَى الْحِكْمَةِ وَالْفَضْلِ وَالْعَدْلِ دُونَ إِيجَابِ مَخْلُوقٍ.",
+      "translation": "Abū al-Qāsim al-Ka'bī bersama sebagian besar kaum Mu'tazilah berpendapat bahwa Allah wajib melakukan hal yang paling baik (al-aṣlaḥ) bagi hamba-Nya. Al-Māturīdī membantah hal ini dengan menegaskan bahwa mewajibkan sesuatu atas Allah menafikan kebebasan kehendak dan karunia-Nya; seandainya al-aṣlaḥ itu wajib, niscaya Allah tidak menciptakan orang kafir yang diketahui-Nya akan masuk neraka. Sebaliknya, seluruh perbuatan Allah berdiri di atas hikmah, karunia, dan keadilan tanpa ada kewajiban yang dipaksakan makhluk. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Diskusi Kritis dengan Muḥammad ibn Shabīb",
+      "titleArabic": "مُنَاقَشَةُ مُحَمَّدِ بْنِ شَبِيبٍ فِي مَسَائِلِ التَّوْحِيدِ",
+      "arabic": "نَقَلَ الْمَاتُرِيدِيُّ فِي كِتَابِهِ طَائِفَةً مِنْ حُجَجِ مُحَمَّدِ بْنِ شَبِيبٍ فِي حُدُوثِ الْعَالَمِ وَالْعَدْلِ وَالتَّوْحِيدِ، ثُمَّ انْتَقَدَ مَا زَلَّ فِيهِ مِنْ أُصُولِ الْمُعْتَزِلَةِ، كَالْقَوْلِ بِتَحْدِيدِ اللَّهِ عَلَى قَاعِدَةِ قِيَاسِ الْغَائِبِ عَلَى الشَّاهِدِ وَنَفْيِ خَلْقِ أَفْعَالِ الْعِبَادِ وَنَفْيِ الصِّفَاتِ الزَّائِدَةِ عَلَى الذَّاتِ.",
+      "translation": "Dalam kitabnya, al-Māturīdī mengutip sejumlah argumen Muḥammad ibn Shabīb terkait kebaharuan alam, keadilan, dan tauhid, lalu mengkritisi penyimpangan-penyimpangan berlandaskan prinsip Mu'tazilah padanya, seperti menyimpulkan hukum gaib melalui analogi kasar terhadap alam nyata, menafikan penciptaan perbuatan hamba oleh Allah, serta menolak sifat-sifat azali yang melekat pada Dzat. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bantahan terhadap Kaum Nasrani dalam Doktrin Trinitas",
+      "titleArabic": "الرَّدُّ عَلَى النَّصَارَى فِي التَّثْلِيثِ وَالِاتِّحَادِ",
+      "arabic": "أَبْطَلَ الْمَاتُرِيدِيُّ مَقَالَةَ النَّصَارَى فِي الْأَقَانِيمِ الثَّلَاثَةِ وَالْقَوْلِ بِابْنِيَّةِ الْمَسِيحِ عَلَيْهِ السَّلَامُ. وَبَيَّنَ أَنَّهُ إِنْ كَانَ الِابْنُ قَدِيمًا مَعَ الْأَبِ فَهُوَ تَعَدُّدُ آلِهَةٍ، وَإِنْ كَانَ مُحْدَثًا فَكَيْفَ يُعْبَدُ الْمُحْدَثُ؟ كَمَا أَنَّ الْأَكْلَ وَالشُّرْبَ وَالْأَلَمَ وَالتَّغَيُّرَ صِفَاتُ الْبَشَرِيَّةِ الْمَخْلُوقَةِ، فَتَعَالَى اللَّهُ عَنِ الِاتِّحَادِ وَالْحُلُولِ.",
+      "translation": "Al-Māturīdī membatalkan doktrin kaum Nasrani mengenai tiga oknum (Trinitas) serta klaim keanakan al-Masīḥ 'alayhis salām. Ia menjelaskan bahwa jika sang anak bersifat qadim bersama sang bapak, maka terjadi berbilangnya tuhan; sedangkan jika ia baharu, bagaimana mungkin yang baharu disembah? Lagipula makan, minum, merasakan sakit, dan perubahan merupakan sifat kemanusiaan makhluk, maka Maha Suci Allah dari penyatuan (ittiḥād) dan penitisan (ḥulūl). [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bantahan terhadap Penolakan Nasakh Syariat oleh Ahli Kitab (Yahudi)",
+      "titleArabic": "الرَّدُّ عَلَى الْيَهُودِ وَأَهْلِ الْكِتَابِ فِي مَسْأَلَةِ النَّسْخِ",
+      "arabic": "نَاقَشَ الْمَاتُرِيدِيُّ قَوْلَ مَنْ أَنْكَرَ جَوَازَ نَسْخِ الشَّرَائِعِ، مُوَضِّحًا أَنَّ النَّسْخَ لَيْسَ بَدَاءً فِي عِلْمِ اللَّهِ، بَلْ هُوَ بَيَانُ انْتِهَاءِ أَمَدِ الْحُكْمِ السَّابِقِ الَّذِي كَانَ مَعْلُومًا فِي الْأَزَلِ، بِحَسَبِ مَا تَقْتَضِيهِ الْحِكْمَةُ وَتَغَيُّرُ أَحْوَالِ الْمُكَلَّفِينَ، كَالتَّدْرِيجِ فِي الْأَحْكَامِ بَيْنَ الرُّسُلِ.",
+      "translation": "Al-Māturīdī membantah pandangan pihak yang mengingkari bolehnya nasakh (penghapusan/penggantian hukum syariat), dengan menjelaskan bahwa nasakh bukanlah perubahan pengetahuan (badā') pada ilmu Allah, melainkan penjelasan berakhirnya masa berlaku hukum terdahulu yang sudah diketahui sejak azali, selaras dengan tuntutan hikmah dan perubahan kondisi umat manusia sebagaimana penahapan syariat antar para rasul. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Kebutuhan Manusia terhadap Para Rasul",
+      "titleArabic": "إِثْبَاتُ الْحَاجَةِ إِلَى الرُّسُلِ وَالْبَعْثَةِ",
+      "arabic": "مَعَ أَنَّ الْعَقْلَ يُدْرِكُ وُجُودَ الصَّانِعِ وَأُصُولَ الْحُسْنِ وَالْقُبْحِ، إِلَّا أَنَّهُ قَاصِرٌ عَنْ إِدْرَاكِ تَفَاصِيلِ الْعِبَادَاتِ وَالشَّرَائِعِ وَمَقَادِيرِ الثَّوَابِ وَالْعِقَابِ وَأَحْوَالِ الْمَعَادِ. فَقَدْ جَعَلَ اللَّهُ إِرْسَالَ الرُّسُلِ رَحْمَةً وَحِكْمَةً وَقَطْعًا لِلْمَعْذِرَةِ. قَالَ تَعَالَى: ﴿رُسُلًا مُبَشِّرِينَ وَمُنْذِرِينَ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَى اللَّهِ حُجَّةٌ بَعْدَ الرُّسُلِ﴾ [النساء: ١٦٥].",
+      "translation": "Meskipun akal mampu mengenali wujud Pencipta serta prinsip dasar baik dan buruk, akal tetap terbatas dalam mengetahui rincian ibadah, hukum syariat, takaran pahala dan siksa, serta keadaan akhirat. Karena itulah Allah menjadikan pengutusan para rasul sebagai rahmat, hikmah, sekaligus pemutus alasan manusia. Allah Ta'ala berfirman: 'Mereka adalah rasul-rasul pembawa berita gembira dan pemberi peringatan agar supaya tidak ada alasan bagi manusia membantah Allah sesudah diutusnya rasul-rasul itu' (QS. an-Nisā': 165). [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Bantahan terhadap Kaum Barahima dan Pengingkar Kenabian",
+      "titleArabic": "الرَّدُّ عَلَى الْبَرَاهِمَةِ وَمُنْكِرِي النُّبُوَّةِ",
+      "arabic": "زَعَمَتِ الْبَرَاهِمَةُ وَشِبْهُهُمْ أَنَّ الْعَقْلَ كَافٍ، فَلَا حَاجَةَ إِلَى الرُّسُلِ؛ إِذْ إِنْ جَاءَ الرَّسُولُ بِمَا يُوَافِقُ الْعَقْلَ فَهُوَ تَكْرَارٌ، وَإِنْ جَاءَ بِمَا يُخَالِفُهُ فَهُوَ مَرْفُوضٌ. وَأَجَابَ الْمَاتُرِيدِيُّ بِأَنَّ الرَّسُولَ لَا يَأْتِي بِمَا يَسْتَحِيلُ عَقْلًا، بَلْ يَأْتِي بِمَا يُؤَكِّدُ دَلَالَةَ الْعَقْلِ وَبِمَا يَقْصُرُ الْعَقْلُ عَنْهُ مِنَ الْغَيْبِ وَالْمَنَاسِكِ وَالْمَصَالِحِ الْمُخْتَلِفَةِ، كَحَاجَةِ الْبَدَنِ إِلَى الطَّبِيبِ.",
+      "translation": "Kaum Barahima dan kalangan pengingkar kenabian mengklaim bahwa akal sudah mencukupi sehingga tidak diperlukan rasul: jika rasul membawa hal yang sesuai akal maka hanyalah pengulangan, dan jika bertentangan maka wajib ditolak. Al-Māturīdī menjawab bahwa rasul tidak pernah membawa sesuatu yang mustahil secara akal, melainkan membawa penguat bagi petunjuk akal serta hal-hal yang tidak mampu dijangkau akal sendiri berupa urusan gaib, tata cara ibadah, dan kemaslahatan khusus, layaknya tubuh yang tetap membutuhkan seorang tabib. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Tanda-Tanda Kenabian dan Hakikat Mukjizat",
+      "titleArabic": "بَيَانُ دَلَائِلِ النُّبُوَّةِ وَحَقِيقَةِ الْمُعْجِزَةِ",
+      "arabic": "الْمُعْجِزَةُ أَمْرٌ خَارِقٌ لِلْعَادَةِ يَظْهَرُ عَلَى يَدِ مُدَّعِي النُّبُوَّةِ مَقْرُونًا بِالتَّحَدِّي مَعَ عَدَمِ الْمُعَارَضَةِ. وَإِنَّمَا تَدُلُّ عَلَى صِدْقِ الرَّسُولِ لِأَنَّهَا بِمَثَابَةِ تَصْدِيقِ اللَّهِ تَعَالَى لَهُ بِالْفِعْلِ؛ إِذْ لَوْ أَظْهَرَ اللَّهُ الْخَارِقَ عَلَى يَدِ كَاذِبٍ لَزِمَ الْتِبَاسُ الْحَقِّ بِالْبَاطِلِ وَهُوَ مُخَالِفٌ لِلْحِكْمَةِ.",
+      "translation": "Mukjizat adalah peristiwa luar biasa yang menyalahi kebiasaan alam, tampak melalui tangan orang yang mengaku nabi, disertai tantangan (taḥaddī), dan tidak mampu ditandingi oleh siapa pun. Mukjizat membuktikan kejujuran seorang rasul karena ia berkedudukan sebagai pembenaran Allah secara perbuatan; sebab andaikata Allah menampakkan mukjizat melalui tangan pendusta, niscaya kebenaran akan bercampur dengan kebatilan dan hal itu bertentangan dengan hikmah-Nya. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Penetapan Kenabian Nabi Muhammad ﷺ",
+      "titleArabic": "إِثْبَاتُ نُبُوَّةِ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+      "arabic": "ثَبَتَتْ نُبُوَّةُ سَيِّدِنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِوُجُوهٍ مُتَعَدِّدَةٍ: بِأَخْلَاقِهِ الْكَرِيمَةِ وَصِدْقِهِ قَبْلَ الْبَعْثَةِ، وَبِشَرِيعَتِهِ الْكَامِلَةِ الْمُوَافِقَةِ لِلْفِطْرَةِ وَالْعَقْلِ السَّلِيمِ، وَبِانْتِشَارِ دَعْوَتِهِ عَلَى وَجْهٍ لَمْ يُعْهَدْ مِثْلُهُ، وَبِمُعْجِزَاتِهِ الْمُتَوَاتِرَةِ وَفِي مُقَدِّمَتِهَا الْقُرْآنُ الْكَرِيمُ.",
+      "translation": "Kenabian Nabi Muhammad ﷺ terbukti melalui beragam sisi: kemuliaan akhlak dan kejujurannya sebelum masa kenabian, kesempurnaan syariatnya yang selaras dengan fitrah dan akal sehat, tersebarnya dakwahnya secara luar biasa, serta mukjizat-mukjizatnya yang mutawatir dan yang paling agung adalah Al-Qur'an al-Karim. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Kemukjizatan Al-Qur'an (I'jāz al-Qur'ān)",
+      "titleArabic": "إِعْجَازُ الْقُرْآنِ الْكَرِيمِ وَدَلَالَتُهُ",
+      "arabic": "الْقُرْآنُ مُعْجِزَةٌ خَالِدَةٌ تَحَدَّى بِهِ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فُصَحَاءَ الْعَرَبِ أَنْ يَأْتُوا بِمِثْلِهِ أَوْ بِعَشْرِ سُوَرٍ أَوْ بِسُورَةٍ مِّنْ مِّثْلِهِ فَعَجَزُوا مَعَ شِدَّةِ حِرْصِهِمْ عَلَى إِبْطَالِهِ. وَوُجُوهُ إِعْجَازِهِ تَشْمَلُ بَلَاغَتَهُ الْفَائِقَةَ، وَنَظْمَهُ الْعَجِيبَ، وَإِخْبَارَهُ عَنِ الْغُيُوبِ، وَكَمَالَ حِكَمِهِ وَتَشْرِيعَاتِهِ مَعَ أُمِّيَّةِ الرَّسُولِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+      "translation": "Al-Qur'an adalah mukjizat abadi yang dengannya Nabi ﷺ menantang para ahli sastra Arab agar mendatangkan yang semisal dengannya, sepuluh surah, atau bahkan satu surah saja, namun mereka tidak mampu melakukannya meski sangat berhasrat mematahkan dakwah beliau. Aspek kemukjizatannya meliputi ketinggian balaghah, susunan bahasanya yang menakjubkan, pemberitaannya tentang hal-hal gaib, serta kesempurnaan hikmah dan syariatnya di tengah kondisi ummi sang Rasul ﷺ. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Karamah Para Wali dan Perbedaannya dengan Mukjizat",
+      "titleArabic": "الْفَرْقُ بَيْنَ الْمُعْجِزَةِ وَالْكَرَامَةِ",
+      "arabic": "كَرَامَاتُ الْأَوْلِيَاءِ حَقٌّ ثَابِتٌ عِنْدَ أَهْلِ السُّنَّةِ وَالْجَمَاعَةِ تَكْرِيمًا لِأَهْلِ الصَّلَاحِ وَتَأْيِيدًا لِدِينِ نَبِيِّهِمْ. وَالْفَرْقُ بَيْنَهَا وَبَيْنَ الْمُعْجِزَةِ أَنَّ الْمُعْجِزَةَ تَكُونُ مَقْرُونَةً بِدَعْوَى النُّبُوَّةِ وَالتَّحَدِّي، بِخِلَافِ الْكَرَامَةِ الَّتِي تَظْهَرُ عَلَى يَدِ وَلِيٍّ مُتَّبِعٍ لِنَبِيِّهِ وَلَا يَدَّعِي النُّبُوَّةَ، فَهِيَ فِي الْحَقِيقَةِ مُعْجِزَةٌ لِلنَّبِيِّ الَّذِي يَتَّبِعُهُ.",
+      "translation": "Karamah para wali merupakan kebenaran yang ditetapkan di kalangan Ahlus Sunnah wal Jama'ah sebagai pemuliaan bagi orang-orang saleh sekaligus penguat agama nabi mereka. Perbedaannya dengan mukjizat adalah bahwa mukjizat disertai pengakuan kenabian dan tantangan (taḥaddī), sedangkan karamah tampak melalui seorang wali yang mengikuti nabinya tanpa mengaku nabi; maka pada hakikatnya karamah itu sendiri adalah mukjizat bagi nabi yang diikutinya. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Konsep Qada dan Qadar dalam Mazhab Maturidi",
+      "titleArabic": "الْقَوْلُ فِي الْقَضَاءِ وَالْقَدَرِ",
+      "arabic": "الْقَضَاءُ إِحْكَامُ اللَّهِ وَإِيجَادُهُ لِلْأَشْيَاءِ عَلَى وَفْقِ عِلْمِهِ وَحِكْمَتِهِ، وَالْقَدَرُ تَقْدِيرُهُ لِكُلِّ مَخْلُوقٍ بِحَدِّهِ الَّذِي يُوجَدُ عَلَيْهِ مِنْ حُسْنٍ وَقُبْحٍ وَنَفْعٍ وَضَرٍّ وَزَمَانٍ وَمَكَانٍ. فَمَا كَانَ وَمَا يَكُونُ فَهُوَ بِقَضَاءِ اللَّهِ وَقَدَرِهِ وَعِلْمِهِ الْأَزَلِيِّ، وَلَيْسَ فِي ذَلِكَ جَبْرٌ يَسْلُبُ الْعَبْدَ كَسْبَهُ وَاخْتِيَارَهُ.",
+      "translation": "Qada adalah penetapan dan perwujudan segala sesuatu oleh Allah sesuai ilmu dan hikmah-Nya, sedangkan qadar adalah penentuan ukuran setiap makhluk menurut batas yang telah ditetapkan baginya berupa baik-buruk, manfaat-mudarat, waktu, dan tempat. Segala yang telah dan akan terjadi berlangsung dengan qada, qadar, dan ilmu azali Allah, namun hal itu bukanlah paksaan mutlak (jabr) yang merampas daya ikhtiar dan usaha hamba. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Penciptaan Perbuatan Hamba (Khalq Af'āl al-'Ibād)",
+      "titleArabic": "خَلْقُ أَفْعَالِ الْعِبَادِ",
+      "arabic": "أَفْعَالُ الْعِبَادِ مَخْلُوقَةٌ لِلَّهِ تَعَالَى خَلْقًا وَإِيجَادًا، وَمَكْسُوبَةٌ لِلْعِبَادِ فِعْلًا وَاخْتِيَارًا. قَالَ تَعَالَى: ﴿اللَّهُ خَالِقُ كُلِّ شَيْءٍ﴾ [الزمر: ٦٢]، وَقَالَ تَعَالَى: ﴿وَاللَّهُ خَلَقَكُمْ وَمَا تَعْمَلُونَ﴾ [الصافات: ٩٦]. وَبِهَذَا تَوَسَّطَ أَهْلُ السُّنَّةِ بَيْنَ الْجَبْرِيَّةِ الَّذِينَ سَلَبُوا الْعَبْدَ فِعْلَهُ، وَالْقَدَرِيَّةِ الْمُعْتَزِلَةِ الَّذِينَ زَعَمُوا أَنَّ الْعَبْدَ يَخْلُقُ فِعْلَهُ.",
+      "translation": "Perbuatan-perbuatan hamba adalah ciptaan Allah Ta'ala dari sisi penciptaan dan perwujudannya (khalqan wa ījādan), sekaligus merupakan perolehan hamba dari sisi pelaksanaannya dan pilihan bebasnya (kasban wa ikhtiyāran). Allah Ta'ala berfirman: 'Allah pencipta segala sesuatu' (QS. az-Zumar: 62) dan 'Padahal Allah-lah yang menciptakan kamu dan apa yang kamu perbuat itu' (QS. aṣ-Ṣāffāt: 96). Dengan demikian Ahlus Sunnah mengambil jalan tengah antara Jabariyyah yang merampas peran hamba dan Qadariyyah/Mu'tazilah yang mengklaim hamba menciptakan perbuatannya sendiri. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Konsep Kasb dan Kebebasan Ikhtiar Hamba",
+      "titleArabic": "مَسْأَلَةُ الْكَسْبِ وَاخْتِيَارِ الْعَبْدِ",
+      "arabic": "مَيَّزَ الْمَاتُرِيدِيُّ بِوُضُوحٍ بَيْنَ جِهَةِ الْخَلْقِ وَجِهَةِ الْكَسْبِ: فَالسُّجُودُ أَوِ الْكُفْرُ مِنْ حَيْثُ هُوَ جِرْمٌ أَوْ حَرَكَةٌ مُحْدَثَةٌ مَخْلُوقٌ لِلَّهِ، وَمِنْ حَيْثُ هُوَ صَادِرٌ عَنْ قَصْدِ الْعَبْدِ وَعَزْمِهِ وَمَيْلِهِ الْمُخْتَارِ يُنْسَبُ إِلَى الْعَبْدِ كَسْبًا، وَعَلَيْهِ يَقَعُ الْأَمْرُ وَالنَّهْيُ وَالْمَدْحُ وَالذَّمُّ وَالثَّوَابُ وَالْعِقَابُ.",
+      "translation": "Al-Māturīdī membedakan secara tegas antara sisi penciptaan (khalq) dan sisi perolehan (kasb): perbuatan seperti sujud atau kekafiran dipandang dari wujud gerak baharunya adalah ciptaan Allah, namun dipandang dari lahirnya melalui maksud, tekad, dan kecenderungan bebas hamba (al-'azm al-muṣammam) dinisbahkan kepada hamba sebagai kasb. Pada ranah pilihan bebas inilah berlaku perintah dan larangan, pujian dan celaan, serta pahala dan siksa. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Perbedaan Irādah, Mashī'ah, Riḍā, dan Maḥabbah",
+      "titleArabic": "الْفَرْقُ بَيْنَ الْإِرَادَةِ وَالْمَشِيئَةِ وَالرِّضَا وَالْمَحَبَّةِ",
+      "arabic": "جَمِيعُ مَا فِي الْكَوْنِ مِنْ خَيْرٍ وَشَرٍّ وَإِيمَانٍ وَكُفْرٍ يَقَعُ بِإِرَادَةِ اللَّهِ وَمَشِيئَتِهِ الْكَوْنِيَّةِ إِيجَادًا؛ إِذْ لَا يَكُونُ فِي مُلْكِهِ مَا لَا يُرِيدُهُ. لَكِنَّ اللَّهَ تَعَالَى لَا يَرْضَى الْكُفْرَ وَلَا يُحِبُّ الْمَعَاصِيَ، وَإِنَّمَا يَرْضَى الْإِيمَانَ وَالطَّاعَةَ وَيَأْمُرُ بِهِمَا. فَالْمَشِيئَةُ تَتَعَلَّقُ بِالْإِيجَادِ وَالرِّضَا يَتَعَلَّقُ بِالِاسْتِحْسَانِ وَالْمَحَبَّةِ.",
+      "translation": "Segala hal yang terjadi di alam semesta berupa kebaikan maupun keburukan, iman maupun kekufuran, terjadi dengan irādah dan mashī'ah (kehendak penciptaan) Allah, sebab tidak mungkin terjadi sesuatu di dalam kerajaan-Nya di luar kehendak-Nya. Akan tetapi, Allah Ta'ala tidak meridai kekafiran dan tidak mencintai kemaksiatan; Dia hanya meridai serta mencintai keimanan dan ketaatan. Maka mashī'ah berkaitan dengan perwujudan eksistensi, sementara riḍā dan maḥabbah berkaitan dengan kerelaan dan perintah syariat. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Kemampuan Hamba (Al-Istiṭā'a)",
+      "titleArabic": "الْقَوْلُ فِي الِاسْتِطَاعَةِ وَقُدْرَةِ الْعَبْدِ",
+      "arabic": "الِاسْتِطَاعَةُ عِنْدَ الْمَاتُرِيدِيَّةِ نَوْعَانِ: اسْتِطَاعَةُ سَلَامَةِ الْأَسْبَابِ وَالْآلَاتِ وَالْجَوَارِحِ، وَهِيَ قَبْلَ الْفِعْلِ وَبِهَا يَصِحُّ التَّكْلِيفُ، كَالصِّحَّةِ وَالسَّعَةِ. وَاسْتِطَاعَةُ الْفِعْلِ وَهِيَ الْقُدْرَةُ الْمُؤَثِّرَةُ الْمُقْتَرِنَةُ بِالْفِعْلِ لَا تَتَقَدَّمُهُ وَلَا تَتَأَخَّرُ عَنْهُ، وَتَتَعَلَّقُ بِالطَّاعَةِ إِنْ صُرِفَتْ فِيهَا وَبِالْمَعْصِيَةِ إِنْ صُرِفَتْ فِيهَا.",
+      "translation": "Kemampuan (istiṭā'ah) dalam pandangan Maturidiyyah terbagi menjadi dua: pertama, kemampuan berupa keselamatan sebab, sarana, dan anggota tubuh yang ada sebelum perbuatan dan menjadi syarat sahnya beban syariat (seperti kesehatan dan kelapangan); kedua, kemampuan aktualisasi perbuatan yang menyertai terjadinya perbuatan secara bersamaan, tidak mendahuluinya dan tidak tertinggal darinya, serta mengarah pada ketaatan atau kemaksiatan sesuai pilihan hamba. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Pembebanan di Luar Kemampuan (Taklīf mā lā Yuṭāq)",
+      "titleArabic": "الْمَسْأَلَةُ فِي التَّكْلِيفِ بِمَا لَا يُطَاقُ",
+      "arabic": "ذَهَبَ الْمَاتُرِيدِيُّ إِلَى أَنَّ اللَّهَ تَعَالَى لَا يُكَلِّفُ الْعِبَادَ بِمَا لَا يُطِيقُونَ وَلَا يَسَعُهُمْ، لِمُخَالَفَةِ ذَلِكَ لِلْحِكْمَةِ الْإِلَهِيَّةِ وَلِصَرِيحِ قَوْلِهِ تَعَالَى: ﴿لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا﴾ [البقرة: ٢٨٦]. فَمَنْ عَجَزَ عَنِ الْقِيَامِ صَلَّى قَاعِدًا، وَالتَّعَلُّلُ بِالْمَشِيئَةِ لَا يَمْنَعُ كَوْنَ التَّكْلِيفِ بِالْمُحَالِ قَبِيحًا حِكْمَةً.",
+      "translation": "Al-Māturīdī berpendapat bahwa Allah Ta'ala tidak membebani hamba-Nya dengan sesuatu yang tidak mampu mereka pikul, karena hal itu menyalahi hikmah Ilahi dan bertentangan dengan firman Allah secara tegas: 'Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya' (QS. al-Baqarah: 286). Karena itu, orang yang tak mampu berdiri salat dengan duduk. Adapun berdalih dengan kemutlakan kehendak tidak menghilangkan buruknya pembebanan perkara yang mustahil dalam timbangan hikmah. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Hikmah Ilahi dan Masalah Kebaikan serta Keburukan",
+      "titleArabic": "مَسْأَلَةُ الْحِكْمَةِ وَالْخَيْرِ وَالشَّرِّ",
+      "arabic": "كُلُّ مَا خَلَقَهُ اللَّهُ تَعَالَى وَإِنْ وُصِفَ بَعْضُهُ بِالشَّرِّ بِالنِّسْبَةِ إِلَى الْمَخْلُوقِ لِتَعَرُّضِهِ لِلْأَلَمِ وَالضَّرَرِ، فَهُوَ فِي نَفْسِ خَلْقِ اللَّهِ حِكْمَةٌ وَصَوَابٌ، وَإِنْ خَفِيَ وَجْهُهَا عَلَى عَقْلِ الْإِنْسَانِ. فَالْحِكْمَةُ هِيَ وَضْعُ كُلِّ شَيْءٍ فِي مَوْضِعِهِ، وَلَا يَفْعَلُ اللَّهُ عَبَثًا وَلَا سَفَهًا.",
+      "translation": "Segala sesuatu yang diciptakan Allah Ta'ala, sekalipun sebagiannya disebut keburukan dari sudut pandang makhluk karena mendatangkan sakit atau mudarat, namun pada hakikat penciptaan Allah seluruhnya mengandung hikmah dan ketepatan meskipun akal manusia tidak selalu mengetahuinya. Hikmah adalah meletakkan segala sesuatu tepat pada tempatnya; Allah tidak pernah berbuat sia-sia maupun serampangan. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Baik dan Buruk menurut Akal (Al-Ḥusn wa al-Qubḥ al-'Aqliyyān)",
+      "titleArabic": "الْحُسْنُ وَالْقُبْحُ الْعَقْلِيَّانِ فِي مَذْهَبِ الْمَاتُرِيدِيَّةِ",
+      "arabic": "تُوَسَّطَ الْمَاتُرِيدِيُّ فَأَثْبَتَ أَنَّ الْعَقْلَ يُدْرِكُ حُسْنَ بَعْضِ الْأَشْيَاءِ وَقُبْحَهَا، كَحُسْنِ الصِّدْقِ وَشُكْرِ الْمُنْعِمِ وَقُبْحِ الظُّلْمِ وَالْكَذِبِ، بَلْ وَيَجِبُ الْإِيمَانُ بِاللَّهِ عَقْلًا وَلَوْ قَبْلَ وُرُودِ الشَّرْعِ؛ لَكِنَّ تَفَاصِيلَ الشَّرَائِعِ وَتَرَتُّبَ الثَّوَابِ وَالْعِقَابِ الْأُخْرَوِيِّ مَرْهُونَةٌ بِالْوَحْيِ، خِلَافًا لِلْمُعْتَزِلَةِ الَّذِينَ أَوْجَبُوا ذَلِكَ عَلَى اللَّهِ.",
+      "translation": "Al-Māturīdī menempuh jalan tengah dengan menetapkan bahwa akal mampu mengenali kebaikan dan keburukan dasar sebagian perkara, seperti kebaikan kejujuran dan bersyukur kepada pemberi nikmat, serta keburukan kezaliman dan dusta; bahkan meyakini wujud Allah wajib secara akal sekalipun sebelum datangnya rasul. Namun rincian hukum syariat serta ketetapan pahala dan siksa akhirat bergantung sepenuhnya pada wahyu, berbeda dari Mu'tazilah yang mewajibkan hal tersebut atas Allah. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Hidayah, Kesesatan, dan Taufik",
+      "titleArabic": "الْقَوْلُ فِي الْهُدَى وَالضَّلَالِ",
+      "arabic": "الْهُدَى بِمَعْنَى الْبَيَانِ وَالدَّعْوَةِ عَامٌّ لِلْمُؤْمِنِ وَالْكَافِرِ، وَأَمَّا الْهُدَى بِمَعْنَى التَّوْفِيقِ وَخَلْقِ الِاهْتِدَاءِ فِي الْقَلْبِ فَهُوَ خَاصٌّ بِمَنْ يَصْرِفُ اخْتِيَارَهُ نَحْوَ الْحَقِّ. وَالْإِضْلَالُ خِذْلَانٌ مِنْهُ تَعَالَى وَخَلْقٌ لِلضَّلَالِ فِي قَلْبِ مَنْ اخْتَارَ الْكُفْرَ وَالْعِنَادَ عَدْلًا مِنْهُ تَعَالَى لَا ظُلْمًا.",
+      "translation": "Hidayah dalam arti penjelasan dan seruan diberikan secara umum kepada mukmin maupun kafir. Adapun hidayah dalam arti taufik dan penciptaan petunjuk di dalam hati dikhususkan bagi orang yang mengarahkan pilihannya kepada kebenaran. Sementara itu, penyesatan (iḍlāl) merupakan pencabutan pertolongan (khidhlān) dan penciptaan kesesatan di hati orang yang memang memilih kekufuran dan pembangkangan sebagai wujud keadilan Allah, bukan kezaliman. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Masalah Rezeki dan Ajal",
+      "titleArabic": "مَسْأَلَةُ الرِّزْقِ وَالْأَجَلِ",
+      "arabic": "كُلُّ مَا يَنْتَفِعُ بِهِ الْحَيُّ وَيَتَغَذَّى بِهِ فَهُوَ رِزْقٌ، سَوَاءٌ كَانَ حَلَالًا أَمْ حَرَامًا؛ إِذِ الْحَرَامُ يَسُمَّى رِزْقًا فِي إِطْلَاقِ اللُّغَةِ وَالتَّرْقِيَةِ لَكِنَّهُ مَحْظُورٌ التَّنَاوُلُ شَرْعًا. وَكَذَلِكَ الْأَجَلُ وَاحِدٌ مَقْدُورٌ لِلَّهِ تَعَالَى، وَالْمَقْتُولُ مَاتَ بِأَجَلِهِ الَّذِي كُتِبَ لَهُ، مَعَ بَقَاءِ وِزْرِ الْقَتْلِ عَلَى الْقَاتِلِ لِاعْتِدَائِهِ.",
+      "translation": "Segala sesuatu yang dimanfaatkan dan menjadi makanan makhluk hidup disebut rezeki, baik halal maupun haram; perkara haram tetap disebut rezeki dalam pengertian pemberian fisik, namun dilarang untuk diambil menurut hukum syariat. Demikian pula ajal hanya satu sebagaimana telah ditetapkan Allah Ta'ala: orang yang terbunuh tetap wafat tepat pada ajalnya yang telah tertulis, sementara dosa pembunuhan tetap ditanggung pelaku karena tindakan melampaui batas. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Janji dan Ancaman Allah (Al-Wa'd wa al-Wa'īd)",
+      "titleArabic": "الْقَوْلُ فِي الْوَعْدِ وَالْوَعِيدِ",
+      "arabic": "اللَّهُ تَعَالَى لَا يُخْلِفُ وَعْدَهُ بِالثَّوَابِ لِلطَّائِعِينَ، لِأَنَّ الْإِخْلَافَ فِي الْوَعْدِ كَذِبٌ وَنَقْصٌ. وَأَمَّا الْوَعِيدُ بِالْعِقَابِ لِلْعُصَاةِ مِنَ الْمُؤْمِنِينَ، فَلِلَّهِ تَعَالَى أَنْ يَعْفُوَ عَنْهُمْ بِفَضْلِهِ وَكَرَمِهِ، وَلَا يُعَدُّ ذَلِكَ خُلْفًا مَذْمُومًا بَلْ هُوَ جُودٌ وَرَحْمَةٌ مُمْتَدَحَانِ.",
+      "translation": "Allah Ta'ala pasti tidak pernah mengingkari janji pahala-Nya bagi orang-orang yang taat, sebab mengingkari janji merupakan kedustaan dan kekurangan. Adapun ancaman siksa (wa'īd) bagi kaum mukminin yang bermaksiat, Allah berwenang penuh untuk mengampuni mereka berkat karunia dan kemurahan-Nya; hal tersebut bukanlah pengingkaran yang tercela, melainkan kedermawanan dan rahmat yang terpuji. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Hukum Pelaku Dosa Besar (Murtaqib al-Kabīra)",
+      "titleArabic": "حُكْمُ مُرْتَكِبِ الْكَبِيرَةِ مِنْ أَهْلِ الْقِبْلَةِ",
+      "arabic": "مُرْتَكِبُ الْكَبِيرَةِ مِنَ الْمُؤْمِنِينَ لَا يَخْرُجُ مِنَ الْإِيمَانِ مَا لَمْ يَسْتَحِلَّهَا، وَلَا يَكُونُ فِي مَنْزِلَةٍ بَيْنَ الْمَنْزِلَتَيْنِ كَمَا تَزْعُمُ الْمُعْتَزِلَةُ، بَلْ هُوَ مُؤْمِنٌ عَاصٍ أَوْ فَاسِقٌ. وَأَمْرُهُ فِي الْآخِرَةِ إِلَى مَشِيئَةِ اللَّهِ: إِنْ شَاءَ عَفَا عَنْهُ وَإِنْ شَاءَ عَذَّبَهُ بِقَدْرِ ذَنْبِهِ. قَالَ تَعَالَى: ﴿إِنَّ اللَّهَ لَا يَغْفِرُ أَنْ يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَلِكَ لِمَنْ يَشَاءُ﴾ [النساء: ٤٨].",
+      "translation": "Pelaku dosa besar dari kalangan orang beriman tidak keluar dari keimanan selama ia tidak menghalalkan perbuatan itu, serta tidak berada di suatu posisi di antara dua posisi (manzilah bayn al-manzilatayn) sebagaimana klaim Mu'tazilah; ia tetap seorang mukmin yang bermaksiat atau fasik. Urusannya di akhirat diserahkan kepada kehendak Allah: jika Dia menghendaki Dia mengampuninya, dan jika Dia menghendaki Dia menyiksanya seimbang dengan dosanya. Allah Ta'ala berfirman: 'Sesungguhnya Allah tidak akan mengampuni dosa syirik, dan Dia mengampuni segala dosa selain itu bagi siapa yang dikehendaki-Nya' (QS. an-Nisā': 48). [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Syafaat bagi Pelaku Dosa Besar",
+      "titleArabic": "الْقَوْلُ فِي الشَّفَاعَةِ لِأَهْلِ الْكَبَائِرِ",
+      "arabic": "ثَبَتَتْ شَفَاعَةُ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لِأَهْلِ الْكَبَائِرِ مِنْ أُمَّتِهِ بِالْأَحَادِيثِ الْمُسْتَفِيضَةِ، خِلَافًا لِلْمُعْتَزِلَةِ وَالْخَوَارِجِ الَّذِينَ أَنْكَرُوهَا بِنَاءً عَلَى أَصْلِهِمُ الْفَاسِدِ فِي وَجُوبِ تَنْفِيذِ الْوَعِيدِ. وَمَا يَجُوزُ أَنَّمَا يَكُونُ بِإِذْنِ اللَّهِ وَلَا يَسْتَتْبِعُ كَرَامَةً لِلْكَافِرِينَ.",
+      "translation": "Syafaat Nabi ﷺ bagi para pelaku dosa besar dari umatnya terbukti kuat melalui hadis-hadis yang tersebar luas (mustafīḍah) [nomor hadis dan teks perawi spesifik belum terverifikasi, rujuk kitab hadis/Perpus Digital], menyalahi kaum Mu'tazilah dan Khawarij yang mengingkarinya berdasarkan prinsip keliru mereka soal keharusan terlaksananya ancaman siksa. Syafaat tersebut berlangsung sepenuhnya dengan izin Allah dan tidak berlaku bagi orang-orang kafir. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Kekekalan Orang Kafir dan Keluarnya Mukmin dari Neraka",
+      "titleArabic": "الْخُلُودُ لِلْكُفَّارِ وَإِخْرَاجُ الْعُصَاةِ مِنَ الْمُؤْمِنِينَ",
+      "arabic": "الْكُفَّارُ مُخَلَّدُونَ فِي النَّارِ لِأَنَّهُمْ أَسَّسُوا كُفْرَهُمْ عَلَى الْعَزْمِ الدَّائِمِ عَلَى الْجُحُودِ لَوْ بَقُوا أَبَدًا. وَأَمَّا الْمُؤْمِنُ الْعَاصِي فَلَا يُخَلَّدُ فِي النَّارِ وَلَوْ مَاتَ قَبْلَ التَّوْبَةِ، إِذْ أَصْلُ إِيمَانِهِ مُسْتَمِرٌّ وَمَآلُهُ الْجَنَّةُ بِفَضْلِ اللَّهِ أَوْ بِالشَّفَاعَةِ بَعْدَ التَّطْهِيرِ.",
+      "translation": "Orang-orang kafir kekal di dalam neraka karena mereka membangun kekafiran di atas tekad permanen untuk terus mengingkari Allah seandainya mereka hidup selamanya. Sebaliknya, orang mukmin yang bermaksiat tidak akan kekal di dalam neraka sekalipun meninggal sebelum bertobat, karena pokok keimanannya tetap ada dan ujung perjalanannya adalah surga dengan karunia Allah atau melalui syafaat setelah menjalani penyucian. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Hakikat Iman: Pembenaran dalam Hati (At-Taṣdīq)",
+      "titleArabic": "حَقِيقَةُ الْإِيمَانِ: التَّصْدِيقُ بِالْقَلْبِ",
+      "arabic": "حَقِيقَةُ الْإِيمَانِ عِنْدَ الْمَاتُرِيدِيِّ هِيَ التَّصْدِيقُ بِالْقَلْبِ بِمَا جَاءَ بِهِ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ عِنْدِ اللَّهِ، وَإِنَّمَا الْإِقْرَارُ بِاللِّسَانِ شَرْطٌ لِإِجْرَاءِ أَحْكَامِ الدُّنْيَا، وَإِذَا عَجَزَ عَنْهُ لِإِكْرَاهٍ أَوْ خَرَسٍ بَقِيَ الْإِيمَانُ صَحِيحًا عِنْدَ اللَّهِ. فَلَا يَكُونُ الْإِيمَانُ مَجْمُوعَ الْمَعْرِفَةِ الْمُجَرَّدَةِ؛ إِذْ إِنَّ أَهْلَ الْكِتَابِ كَانُوا يَعْرِفُونَ النَّبِيَّ وَلَمْ يُؤْمِنُوا.",
+      "translation": "Hakikat iman menurut al-Māturīdī adalah pembenaran dengan hati (at-taṣdīq bi al-qalb) terhadap seluruh ajaran yang dibawa Nabi ﷺ dari sisi Allah. Adapun pengakuan lisan (iqrār) hanyalah syarat untuk memberlakukan hukum-hukum duniawi; apabila seseorang terhalang mengucapkannya akibat paksaan atau kebisuan, imannya tetap sah di sisi Allah. Iman pun bukan sekadar pengetahuan (ma'rifah), karena Ahli Kitab dahulu mengenali kenabian Muhammad namun enggan membenarkannya. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Pemisahan Amal dari Hakikat Iman",
+      "titleArabic": "الْفَرْقُ بَيْنَ الْإِيمَانِ وَالْعَمَلِ الصَّالِحِ",
+      "arabic": "الْأَعْمَالُ الصَّالِحَةُ لَيْسَتْ جُزْءًا مِنْ حَقِيقَةِ الْإِيمَانِ بَلْ هِيَ ثَمَرَتُهُ وَمُقْتَضَاهُ. وَالدَّلِيلُ أَنَّ الْقُرْآنَ يَعْطِفُ الْأَعْمَالَ عَلَى الْإِيمَانِ كَقَوْلِهِ تَعَالَى: ﴿الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ﴾، وَيُسَمِّي الْعَاصِيَ مُؤْمِنًا. وَلَوْ كَانَ الْعَمَلُ رُكْنًا فِي الْإِيمَانِ، لَزَالَ الْإِيمَانُ بِتَرْكِ بَعْضِ الْفُرُوضِ أَوِ ارْتِكَابِ الْكَبَائِرِ.",
+      "translation": "Amal-amal saleh bukanlah bagian dari esensi hakikat iman, melainkan buah dan konsekuensinya. Buktinya, Al-Qur'an membedakan penyebutan amal dengan iman seperti ungkapan 'orang-orang yang beriman dan beramal saleh', serta tetap menyebut pelaku maksiat dengan sebutan mukmin. Seandainya amal menjadi rukun dalam hakikat iman, niscaya iman akan lenyap begitu seseorang meninggalkan sebagian kewajiban atau terjatuh dalam dosa besar. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Hubungan antara Iman dan Islam",
+      "titleArabic": "الْفَرْقُ وَالتَّلَازُمُ بَيْنَ الْإِيمَانِ وَالْإِسْلَامِ",
+      "arabic": "يُفَرِّقُ أَهْلُ السُّنَّةِ بَيْنَ الْإِيمَانِ وَالْإِسْلَامِ لُغَةً، فَالْإِيمَانُ هُوَ التَّصْدِيقُ، وَالْإِسْلَامُ هُوَ الِانْقِيَادُ وَالِاسْتِسْلَامُ. وَأَمَّا حُكْمًا فَهُمَا مُتَلَازِمَانِ لَا يَنْفَكُّ أَحَدُهُمَا عَنِ الْآخَرِ فِي الْمُكَلَّفِ الْمُخْلِصِ؛ وَقَوْلُهُ تَعَالَى: ﴿قَالَتِ الْأَعْرَابُ آمَنَّا قُلْ لَمْ تُؤْمِنُوا وَلَكِنْ قُولُوا أَسْلَمْنَا﴾ [الحجرات: ١٤] مَحْمُولٌ عَلَى إِسْلَامِ الظَّاهِرِ وَالِاسْتِسْلَامِ الصُّورِيِّ.",
+      "translation": "Ahlus Sunnah membedakan antara iman dan Islam secara bahasa: iman bermakna pembenaran batin (taṣdīq), sedangkan Islam bermakna ketundukan dan kepasrahan (inqiyād). Namun secara hukum syariat pada seorang mukallaf yang tulus, keduanya saling melazimi dan tidak terpisahkan. Adapun firman Allah: 'Orang-orang Arab Badui itu berkata: Kami telah beriman. Katakanlah: Kamu belum beriman, tetapi katakanlah: Kami telah tunduk/Islam' (QS. al-Ḥujurāt: 14) dipahami dalam arti ketundukan lahiriah semata. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Persoalan Bertambah dan Berkurangnya Iman",
+      "titleArabic": "مَسْأَلَةُ زِيَادَةِ الْإِيمَانِ وَنُقْصَانِهِ",
+      "arabic": "أَصْلُ التَّصْدِيقِ الْقَلْبِيِّ وَمَا يَجِبُ الْإِيمَانُ بِهِ لَا يَزِيدُ وَلَا يَنْقُصُ فِي حَقِيقَتِهِ عِنْدَ الْمَاتُرِيدِيَّةِ؛ إِذْ إِنَّ التَّصْدِيقَ لَوْ قَبِلَ النَّقْصَ لَأَشْبَهَ الشَّكَّ. وَأَمَّا الَّذِي يُوَرَدُ فِي الْقُرْآنِ مِنْ زِيَادَةِ الْإِيمَانِ فَيُحْمَلُ عَلَى زِيَادَةِ الثَّبَاتِ وَالْيَقِينِ وَالنُّورِ وَالثَّمَرَةِ وَقُوَّةِ الْمُجَاهَدَةِ، وَعَلَى التَّوَسُّعِ فِي الْأَحْكَامِ زَمَنَ التَّشْرِيعِ.",
+      "translation": "Pokok pembenaran hati (taṣdīq) dan perkara-perkara yang wajib diimani pada esensinya tidak bertambah dan tidak berkurang menurut pandangan Maturidiyyah; sebab seandainya pembenaran itu berkurang, ia akan mendekati keraguan. Adapun ayat-ayat Al-Qur'an yang menyebut bertambahnya iman dimaknai sebagai bertambahnya keteguhan, keyakinan, cahaya, buah amal saleh, kekuatan mujahadah, serta bertambahnya rincian syariat pada masa turunnya wahyu. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Hukum Istithnā' dalam Iman ('Ana Mu'min In Shā' Allāh')",
+      "titleArabic": "مَسْأَلَةُ الِاسْتِثْنَاءِ فِي الْإِيمَانِ",
+      "arabic": "يَرَى الْمَاتُرِيدِيَّةُ عَدَمَ جَوَازِ الِاسْتِثْنَاءِ فِي أَصْلِ الْإِيمَانِ الْحَاضِرِ، فَلَا يَقُولُ الْمُسْلِمُ «أَنَا مُؤْمِنٌ إِنْ شَاءَ اللَّهُ» عَلَى وَجْهِ الشَّكِّ فِي حَالِهِ، بَلْ يَقُولُ «أَنَا مُؤْمِنٌ حَقًّا». لِأَنَّ الشَّكَّ فِي التَّصْدِيقِ الْحَاضِرِ يُنَافِي التَّصْدِيقَ. أَمَّا إِنْ قُصِدَ بِالِاسْتِثْنَاءِ خَاتِمَةُ الْأَجَلِ وَعَدَمُ الزَّكَاةِ أَوِ التَّبَرُّكِ فَجَائِزٌ.",
+      "translation": "Kalangan Maturidiyyah memandang tidak dibolehkan melakukan pengecualian (istithnā') pada pokok keimanan masa kini; seorang muslim tidak sepatutnya berkata 'saya mukmin insya Allah' dengan maksud meragukan kondisi imannya sekarang, melainkan mengatakan 'saya mukmin yang sebenarnya (ḥaqqan)', karena keraguan menafikan pembenaran hati. Namun apabila pengecualian tersebut dimaksudkan pada akhir hayat (husnul khatimah), menghindari penyucian diri, atau sekadar mengambil berkah, maka hal itu dibolehkan. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Iman Orang Taklid dan Iman Saat Sakaratul Maut",
+      "titleArabic": "إِيمَانُ الْمُقَلِّدِ وَإِيمَانُ الْبَأْسِ وَالْيَأْسِ",
+      "arabic": "صَحَّحَ الْمَاتُرِيدِيُّ إِيمَانَ الْمُقَلِّدِ إِذَا جَزَمَ قَلْبُهُ بِالتَّصْدِيقِ وَلَوْ لَمْ يُتْقِنِ الْأَدِلَّةَ الْكَلَامِيَّةَ، مَعَ تَأْثِيمِهِ بِتَرْكِ النَّظَرِ وَالِاسْتِدْلَالِ إِنْ كَانَ قَادِرًا عَلَيْهِمَا. أَمَّا إِيمَانُ الْيَأْسِ عِنْدَ مُعَايَنَةِ الْعَذَابِ وَغَرْغَرَةِ الرُّوحِ فَلَا يَنْفَعُ صَاحِبَهُ، لِانْقِطَاعِ زَمَنِ الِاخْتِيَارِ وَصَيْرُورَةِ الْغَيْبِ شَهَادَةً.",
+      "translation": "Al-Māturīdī menilai sah imannya seorang mukallid apabila hatinya mantap membenarkan ajaran agama sekalipun belum menguasai dalil-dalil ilmu kalam, namun ia berdosa karena meninggalkan penalaran dan pencarian dalil apabila ia mampu melakukannya. Adapun iman dalam keadaan putus asa (īmān al-ya's) saat telah menyaksikan siksa atau ketika roh berada di kerongkongan tidak lagi bermanfaat bagi pelakunya, karena masa ujian dan pilihan bebas telah berakhir serta yang gaib telah berubah menjadi nyata. [Ringkasan taqrīr ilmiah; rujuk tahkik asli]"
+    },
+    {
+      "title": "Khatimah: Ringkasan Manhaj Ahlus Sunnah al-Maturidiyyah",
+      "titleArabic": "خَاتِمَةُ الْكِتَابِ: خُلَاصَةُ مَنْهَجِ أَهْلِ السُّنَّةِ الْمَاتُرِيدِيَّةِ",
+      "arabic": "قَوَامُ مَذْهَبِ أَهْلِ السُّنَّةِ وَالْجَمَاعَةِ الَّذِي أَصَّلَهُ الْإِمَامُ أَبُو مَنْصُورٍ الْمَاتُرِيدِيُّ هُوَ الْجَمْعُ الْحَكِيمُ بَيْنَ النَّقْلِ الصَّحِيحِ وَالْعَقْلِ الصَّرِيحِ: إِثْبَاتُ الْحَقَائِقِ وَمَعْرِفَةُ اللَّهِ بِالتَّوْحِيدِ وَالتَّنْزِيهِ، وَالْإِيمَانُ بِصِفَاتِهِ الْأَزَلِيَّةِ وَالتَّكْوِينِ وَالْكَلَامِ، وَإِثْبَاتُ النُّبُوَّاتِ وَالْقَضَاءِ وَالْقَدَرِ مَعَ كَسْبِ الْعَبْدِ، وَصَوْنُ جَنَابِ الْحِكْمَةِ الْإِلَهِيَّةِ عَنِ الْجَبْرِ وَالِاعْتِزَالِ. وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
+      "translation": "Sendi utama mazhab Ahlus Sunnah wal Jama'ah yang diletakkan Imām Abū Manṣūr al-Māturīdī adalah perpaduan penuh hikmah antara wahyu yang sahih dan akal yang jernih: menetapkan hakikat ilmu, mengenal Allah dengan tauhid dan pensucian (tanzīh), meyakini sifat-sifat azali termasuk takwīn dan kalām, meneguhkan kenabian serta qada dan qadar dengan tetap mengakui kasb dan pilihan bebas hamba, serta menjaga kemurnian hikmah Ilahi dari penyimpangan Jabariyyah maupun Mu'tazilah. Segala puji bagi Allah Rabb semesta alam. [Ringkasan penutup taqrīr ilmiah; rujuk edisi tahkik Kitāb al-Tawḥīd untuk kajian teks harfiah manuskrip lengkap]"
+    }
+  ]
+}
