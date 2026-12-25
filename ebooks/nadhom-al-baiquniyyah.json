@@ -1,212 +1,176 @@
 {
   "profile": {
     "name": "Nadhom Al-Baiquniyyah",
-    "originalTitle": "المَنْظُومَةُ البَيْقُونِيَّةُ فِي مُصْطَلَحِ الحَدِيثِ",
-    "author": "Syaikh Umar (dikenal pula dengan Thaha) bin Muhammad bin Fattuh Al-Baiquni Ad-Dimasyqi Asy-Syafi'i",
-    "field": "Musthalah Hadits (Ilmu Hadits)",
-    "about": "Manzhumah Al-Baiquniyyah adalah kitab matan nazham klasik yang sangat ringkas dan masyhur dalam bidang Ilmu Musthalah Hadits, terdiri dari 34 bait bersajak bahar Rajaz. Kitab ini merupakan salah satu kurikulum dasar paling populer di pesantren dan majelis ilmu Ahlussunnah wal Jama'ah untuk memperkenalkan istilah-istilah pembagian hadits beserta definisinya secara ringkas dan mudah dihafal. Di dalamnya tercakup lebih dari 30 istilah ilmu hadits mulai dari hadits Shahih, Hasan, Dha'if, hingga klasifikasi sanad, matan, dan sifat perawi. Karena keringkasan dan kejelasan bahasanya, banyak ulama menulis syarah dan hasyiyah atas nazham ini, seperti Syarah Az-Zarqani, Syarah Al-Ajhuri, dan Syarah Al-Baijuri.",
-    "authorBorn": "Tahun kelahiran tidak tercatat secara pasti dalam sumber biografi klasik",
-    "authorDied": "Wafat sekitar tahun 1080 H / 1669 M di Damaskus, Suriah",
+    "originalTitle": "الْمَنْظُومَةُ الْبَيْقُونِيَّةُ فِي مُصْطَلَحِ الْحَدِيثِ",
+    "author": "Syeikh Thaha (atau 'Umar) bin Muhammad bin Fattuh Al-Baiquni Ad-Dimasyqi Asy-Syafi'i",
+    "field": "Ilmu Musthalah Hadits (Ulumul Hadits)",
+    "about": "Al-Manzhumah Al-Baiquniyyah adalah kitab matan dasar berupa syair (nadhom) bahar Rajaz sebanyak 34 bait yang membahas definisi istilah-istilah pokok dalam ilmu Musthalah Hadits. Kitab ini disusun dengan bahasa yang sangat ringkas, padat, dan mudah dihafal sehingga menjadi kurikulum wajib tingkat pemula di berbagai pesantren Nusantara dan lembaga kajian Islam di dunia. Meskipun ringkas, nadhom ini mencakup pembagian hadits dari segi kualitas (Shahih, Hasan, Dha'if), ujung sanad (Marfu', Mauquf, Maqthu'), ketersambungan dan keterputusan sanad (Musnad, Muttashil, Munqathi', Mu'dhal, Mursal, Mudallas), hingga berbagai bentuk kecacatan dan keunikan periwayatan (Syadz, Munkar, Maudhu', Mudraj, dan lainnya). Kepopulerannya melahirkan banyak kitab syarah dari para ulama, di antaranya syarah Syekh Muhammad bin 'Abdil Baqi Az-Zarqani, Syekh 'Athiyyah Al-Ajhuri, hingga Syekh Hasan Al-Masysyath. Kitab ini menjadi pintu gerbang penting sebelum santri melangkah ke kitab hadits tingkat lanjut seperti Nukhbatul Fikar atau Alfiyyah Al-'Iraqi.",
+    "authorBorn": "Tidak tercatat secara pasti dalam sumber biografi klasik",
+    "authorDied": "Sekitar tahun 1080 H / 1669 M (di Damaskus)",
     "authorCentury": "Abad ke-11 Hijriah / Abad ke-17 Masehi"
   },
   "chapters": [
     {
-      "title": "Muqaddimah (Pendahuluan)",
-      "titleArabic": "المُقَدِّمَةُ",
-      "arabic": "أَبْدَأُ بِالْحَمْدِ مُصَلِّيًا عَلَى * مُحَمَّدٍ خَيْرِ نَبِيٍّ أُرْسِلَا\nوَذِي مِنَ اقْسَامِ الْحَدِيثِ عِدَّةْ * وَكُلُّ وَاحِدٍ أَتَى وَحَدَّهْ",
-      "translation": "Aku memulai (nazham ini) dengan memuji Allah seraya bershalawat kepada Nabi Muhammad, sebaik-baik nabi yang diutus. Dan inilah beberapa pembagian hadits, yang masing-masingnya datang disertai batasannya (definisinya)."
+      "title": "Muqaddimah (Pembukaan Nadhom)",
+      "titleArabic": "الْمُقَدِّمَةُ",
+      "arabic": "أَبْدَأُ بِالْحَمْدِ مُصَلِّيًا عَلَى * مُحَمَّدٍ خَيْرِ نَبِيٍّ أُرْسِلَا\nوَذِي مِنَ أَقْسَامِ الْحَدِيثِ عِدَّهْ * وَكُلُّ وَاحِدٍ أَتَى وَحَدَّهْ",
+      "translation": "Aku memulai (nadhom ini) dengan memuji Allah seraya bershalawat atas Nabi Muhammad, sebaik-baik nabi yang diutus. Inilah sebagian dari macam-macam hadits yang terbilang, dan masing-masing telah datang beserta definisinya."
     },
     {
       "title": "Hadits Shahih",
-      "titleArabic": "الحَدِيثُ الصَّحِيحُ",
-      "arabic": "أَوَّلُهَا الصَّحِيحُ وَهْوَ مَا اتَّصَلْ * إِسْنَادُهُ وَلَمْ يُشَذَّ أَوْ يُعَلْ\nيَرْوِيهِ عَدْلٌ ضَابِطٌ عَنْ مِثْلِهِ * مُعْتَمَدٌ فِي ضَبْطِهِ وَنَقْلِهِ",
-      "translation": "Yang pertama adalah hadits Shahih, yaitu hadits yang sanadnya bersambung, tidak syadz (janggal), dan tidak ber-'illat (cacat tersembunyi). Diriwayatkan oleh perawi yang adil lagi dhabith (kuat hafalan atau catatannya) dari perawi yang semisal dengannya, yang dapat dipercaya dalam kedhabithan dan periwayatannya."
+      "titleArabic": "الْحَدِيثُ الصَّحِيحُ",
+      "arabic": "أَوَّلُهَا الصَّحِيحُ وَهْوَ مَا اتَّصَلْ * إِسْنَادُهُ وَلَمْ يَشُذَّ أَوْ يُعَلْ\nيَرْوِيهِ عَدْلٌ ضَابِطٌ عَنْ مِثْلِهِ * مُعْتَمَدٌ فِي ضَبْطِهِ وَنَقْلِهِ",
+      "translation": "Yang pertama adalah hadits Shahih, yaitu hadits yang bersambung sanadnya, tidak syadz (janggal), dan tidak ber-'illat (cacat tersembunyi). Diriwayatkan oleh perawi yang 'adil lagi dhabith dari perawi yang semisal dengannya, yang dapat diandalkan dalam kedhabithan dan periwayatannya."
     },
     {
       "title": "Hadits Hasan",
-      "titleArabic": "الحَدِيثُ الحَسَنُ",
-      "arabic": "وَالْحَسَنُ الْمَعْرُوفُ طُرْقًا وَغَدَتْ * رِجَالُهُ لَا كَالصَّحِيحِ اشْتَهَرَتْ",
-      "translation": "Dan hadits Hasan adalah hadits yang diketahui jalan-jalan periwayatannya, namun para perawinya tidak semasyhur (tidak sekuat derajat) para perawi hadits Shahih."
+      "titleArabic": "الْحَدِيثُ الْحَسَنُ",
+      "arabic": "وَالْحَسَنُ الْمَعْرُوفُ طُرْقًا وَغَدَتْ * رِجَالُهُ لَا كَالصَّحِيحِ اشْتَهَرَتْ",
+      "translation": "Hadits Hasan adalah hadits yang diketahui jalur-jalur periwayatannya, namun para perawinya tidak semasyhur (setingkat kekuatan hafalan) para perawi hadits Shahih."
     },
     {
       "title": "Hadits Dha'if",
-      "titleArabic": "الحَدِيثُ الضَّعِيفُ",
-      "arabic": "وَكُلُّ مَا عَنْ رُتْبَةِ الْحُسْنِ قَصُرْ * فَهْوَ الضَّعِيفُ وَهْوَ أَقْسَامًا كَثُرْ",
-      "translation": "Dan setiap hadits yang kurang dari tingkatan hadits Hasan, maka ia adalah hadits Dha'if, dan ia memiliki pembagian yang banyak."
+      "titleArabic": "الْحَدِيثُ الضَّعِيفُ",
+      "arabic": "وَكُلُّ مَا عَنْ رُتْبَةِ الْحُسْنِ قَصُرْ * فَهْوَ الضَّعِيفُ وَهْوَ أَقْسَامًا كَثُرْ",
+      "translation": "Setiap hadits yang kurang dari derajat hadits Hasan, maka ia adalah hadits Dha'if, dan pembagiannya sangatlah banyak."
     },
     {
-      "title": "Hadits Marfu'",
-      "titleArabic": "الحَدِيثُ المَرْفُوعُ",
-      "arabic": "وَمَا أُضِيفَ لِلنَّبِيِّ الْمَرْفُوعُ",
-      "translation": "Dan apa saja yang disandarkan kepada Nabi shallallahu 'alaihi wa sallam disebut hadits Marfu'."
-    },
-    {
-      "title": "Hadits Maqthu'",
-      "titleArabic": "الحَدِيثُ المَقْطُوعُ",
-      "arabic": "وَمَا لِتَابِعٍ هُوَ الْمَقْطُوعُ",
-      "translation": "Dan apa saja yang disandarkan kepada seorang Tabi'in adalah hadits Maqthu'."
+      "title": "Hadits Marfu' dan Maqthu'",
+      "titleArabic": "الْمَرْفُوعُ وَالْمَقْطُوعُ",
+      "arabic": "وَمَا أُضِيفَ لِلنَّبِيِّ الْمَرْفُوعُ * وَمَا لِتَابِعٍ هُوَ الْمَقْطُوعُ",
+      "translation": "Hadits yang disandarkan kepada Nabi shallallahu 'alaihi wa sallam disebut Marfu', sedangkan yang disandarkan kepada Tabi'in disebut Maqthu'."
     },
     {
       "title": "Hadits Musnad",
-      "titleArabic": "الحَدِيثُ المُسْنَدُ",
-      "arabic": "وَالْمُسْنَدُ الْمُتَّصِلُ الْإِسْنَادِ مِنْ * رَاوِيهِ حَتَّى الْمُصْطَفَى وَلَمْ يَبِنْ",
-      "translation": "Dan hadits Musnad adalah hadits yang sanadnya bersambung dari perawinya hingga Al-Musthafa (Nabi Muhammad shallallahu 'alaihi wa sallam) serta tidak terputus."
+      "titleArabic": "الْحَدِيثُ الْمُسْنَدُ",
+      "arabic": "وَالْمُسْنَدُ الْمُتَّصِلُ الْإِسْنَادِ مِنْ * رَاوِيهِ حَتَّى الْمُصْطَفَى وَلَمْ يَبِنْ",
+      "translation": "Hadits Musnad adalah hadits yang bersambung sanadnya dari perawinya hingga Al-Musthafa (Nabi Muhammad shallallahu 'alaihi wa sallam) dan tidak terputus."
     },
     {
       "title": "Hadits Muttashil",
-      "titleArabic": "الحَدِيثُ المُتَّصِلُ",
-      "arabic": "وَمَا بِسَمْعِ كُلِّ رَاوٍ يَتَّصِلْ * إِسْنَادُهُ لِلْمُصْطَفَى فَالْمُتَّصِلْ",
-      "translation": "Dan hadits yang sanadnya bersambung melalui pendengaran setiap perawi hingga Al-Musthafa (Nabi), maka ia disebut hadits Muttashil."
+      "titleArabic": "الْحَدِيثُ الْمُتَّصِلُ",
+      "arabic": "وَمَا بِسَمْعِ كُلِّ رَاوٍ يَتَّصِلْ * إِسْنَادُهُ لِلْمُصْطَفَى فَالْمُتَّصِلْ",
+      "translation": "Hadits yang bersambung sanadnya melalui pendengaran langsung setiap perawi hingga Al-Musthafa (atau hingga sahabat), maka disebut hadits Muttashil."
     },
     {
       "title": "Hadits Musalsal",
-      "titleArabic": "الحَدِيثُ المُسَلْسَلُ",
-      "arabic": "مُسَلْسَلٌ قُلْ مَا عَلَى وَصْفٍ أَتَى * مِثْلُ أَمَا وَاللَّهِ أَنْبَانِي الْفَتَى\nكَذَاكَ قَدْ حَدَّثَنِيهِ قَائِمَا * أَوْ بَعْدَ أَنْ حَدَّثَنِي تَبَسَّمَا",
-      "translation": "Hadits Musalsal, katakanlah, adalah hadits yang datang atas suatu sifat atau keadaan tertentu, seperti ucapan perawi: 'Demi Allah, pemuda itu memberitahuku.' Demikian pula ucapan: 'Sungguh ia telah menceritakannya kepadaku dalam keadaan berdiri,' atau 'Setelah ia menceritakannya kepadaku, ia pun tersenyum.'"
+      "titleArabic": "الْحَدِيثُ الْمُسَلْسَلُ",
+      "arabic": "مُسَلْسَلٌ قُلْ مَا عَلَى وَصْفٍ أَتَى * مِثْلُ أَمَا وَاللَّهِ أَنْبَانِي الْفَتَى\nكَذَاكَ قَدْ حَدَّثَنِيهِ قَائِمَا * أَوْ بَعْدَ أَنْ حَدَّثَنِي تَبَسَّمَا",
+      "translation": "Hadits Musalsal—katakanlah—adalah hadits yang datang atas satu sifat (atau keadaan yang terus berulang pada setiap tingkatan perawi), seperti ucapan: 'Demi Allah, pemuda itu telah memberitahuku', demikian pula seperti: 'Ia telah menceritakannya kepadaku sambil berdiri', atau 'Setelah ia menyampaikan hadits kepadaku, ia tersenyum'."
     },
     {
-      "title": "Hadits 'Aziz",
-      "titleArabic": "الحَدِيثُ العَزِيزُ",
-      "arabic": "عَزِيزُ مَرْوِيُّ اثْنَيْنِ أَوْ ثَلَاثَهْ",
-      "translation": "Hadits 'Aziz adalah hadits yang diriwayatkan oleh dua atau tiga orang perawi."
+      "title": "Hadits 'Aziz dan Masyhur",
+      "titleArabic": "الْعَزِيزُ وَالْمَشْهُورُ",
+      "arabic": "عَزِيزُ مَرْوِيُّ اثْنَيْنِ أَوْ ثَلَاثَهْ * مَشْهُورُ مَرْوِيُّ فَوْقَ مَا ثَلَاثَهْ",
+      "translation": "Hadits 'Aziz adalah hadits yang diriwayatkan oleh dua atau tiga orang perawi (pada tiap tingkatan sanad), sedangkan hadits Masyhur adalah hadits yang diriwayatkan oleh lebih dari tiga orang perawi."
     },
     {
-      "title": "Hadits Masyhur",
-      "titleArabic": "الحَدِيثُ المَشْهُورُ",
-      "arabic": "مَشْهُورُ مَرْوِيُّ فَوْقَ مَا ثَلَاثَهْ",
-      "translation": "Hadits Masyhur adalah hadits yang diriwayatkan oleh lebih dari tiga orang perawi."
-    },
-    {
-      "title": "Hadits Mu'an'an",
-      "titleArabic": "الحَدِيثُ المُعَنْعَنُ",
-      "arabic": "مُعَنْعَنٌ كَعَنْ سَعِيدٍ عَنْ كَرَمْ",
-      "translation": "Hadits Mu'an'an adalah hadits yang diriwayatkan dengan lafaz 'an (dari), seperti ungkapan 'dari Sa'id dari Karam'."
-    },
-    {
-      "title": "Hadits Mubham",
-      "titleArabic": "الحَدِيثُ المُبْهَمُ",
-      "arabic": "وَمُبْهَمٌ مَا فِيهِ رَاوٍ لَمْ يُسَمْ",
-      "translation": "Dan hadits Mubham adalah hadits yang di dalamnya terdapat seorang perawi yang tidak disebutkan namanya."
+      "title": "Hadits Mu'an'an dan Mubham",
+      "titleArabic": "الْمُعَنْعَنُ وَالْمُبْهَمُ",
+      "arabic": "مُعَنْعَنٌ كَعَنْ سَعِيدٍ عَنْ كَرَمْ * وَمُبْهَمٌ مَا فِيهِ رَاوٍ لَمْ يُسَمْ",
+      "translation": "Hadits Mu'an'an adalah hadits yang menggunakan lafaz 'an (dari), seperti 'Dari Sa'id dari Karam', sedangkan hadits Mubham adalah hadits yang di dalamnya terdapat perawi yang tidak disebutkan namanya."
     },
     {
       "title": "Hadits 'Ali dan Nazil",
-      "titleArabic": "الحَدِيثُ العَالِي وَالنَّازِلُ",
-      "arabic": "وَكُلُّ مَا قَلَّتْ رِجَالُهُ عَلَا * وَضِدُّهُ ذَاكَ الَّذِي قَدْ نَزَلَا",
-      "translation": "Dan setiap hadits yang sedikit jumlah perawi dalam sanadnya disebut hadits 'Ali (tinggi), sedangkan kebalikannya (yang banyak jumlah perawinya) adalah hadits yang disebut Nazil (rendah)."
+      "titleArabic": "الْعَالِي وَالنَّازِلُ",
+      "arabic": "وَكُلُّ مَا قَلَّتْ رِجَالُهُ عَلَا * وَضِدُّهُ ذَاكَ الَّذِي قَدْ نَزَلَا",
+      "translation": "Setiap hadits yang sedikit jumlah perawinya (dalam sanad) disebut 'Ali (tinggi), dan kebalikannya (yang banyak jumlah perawinya) adalah yang disebut Nazil (turun/rendah)."
     },
     {
       "title": "Hadits Mauquf",
-      "titleArabic": "الحَدِيثُ المَوْقُوفُ",
+      "titleArabic": "الْحَدِيثُ الْمَوْقُوفُ",
       "arabic": "وَمَا أَضَفْتَهُ إِلَى الْأَصْحَابِ مِنْ * قَوْلٍ وَفِعْلٍ فَهْوَ مَوْقُوفٌ زُكِنْ",
-      "translation": "Dan apa saja yang engkau sandarkan kepada para sahabat, baik berupa perkataan maupun perbuatan, maka ia dikenal sebagai hadits Mauquf."
+      "translation": "Hadits yang engkau sandarkan kepada para sahabat, baik berupa perkataan maupun perbuatan, maka ia dikenal sebagai hadits Mauquf."
     },
     {
-      "title": "Hadits Mursal",
-      "titleArabic": "الحَدِيثُ المُرْسَلُ",
-      "arabic": "وَمُرْسَلٌ مِنْهُ الصَّحَابِيُّ سَقَطْ",
-      "translation": "Dan hadits Mursal adalah hadits yang gugur darinya perawi dari kalangan sahabat."
-    },
-    {
-      "title": "Hadits Gharib",
-      "titleArabic": "الحَدِيثُ الغَرِيبُ",
-      "arabic": "وَقُلْ غَرِيبٌ مَا رَوَى رَاوٍ فَقَطْ",
-      "translation": "Dan katakanlah hadits Gharib adalah hadits yang hanya diriwayatkan oleh seorang perawi saja."
+      "title": "Hadits Mursal dan Gharib",
+      "titleArabic": "الْمُرْسَلُ وَالْغَرِيبُ",
+      "arabic": "وَمُرْسَلٌ مِنْهُ الصَّحَابِيُّ سَقَطْ * وَقُلْ غَرِيبٌ مَا رَوَى رَاوٍ فَقَطْ",
+      "translation": "Hadits Mursal adalah hadits yang gugur darinya perawi dari kalangan sahabat, dan katakanlah bahwa hadits Gharib adalah hadits yang hanya diriwayatkan oleh satu orang perawi saja."
     },
     {
       "title": "Hadits Munqathi'",
-      "titleArabic": "الحَدِيثُ المُنْقَطِعُ",
-      "arabic": "وَكُلُّ مَا لَمْ يَتَّصِلْ بِحَالِ * إِسْنَادُهُ مُنْقَطِعُ الْأَوْصَالِ",
-      "translation": "Dan setiap hadits yang sanadnya tidak bersambung dalam keadaan bagaimanapun, maka ia disebut hadits Munqathi' (terputus) persambungannya."
+      "titleArabic": "الْحَدِيثُ الْمُنْقَطِعُ",
+      "arabic": "وَكُلُّ مَا لَمْ يَتَّصِلْ بِحَالِ * إِسْنَادُهُ مُنْقَطِعُ الْأَوْصَالِ",
+      "translation": "Setiap hadits yang tidak bersambung sanadnya dalam keadaan bagaimanapun (terputus satu perawi atau lebih tidak berturut-turut), disebut Munqathi' (terputus ikatan sanadnya)."
     },
     {
-      "title": "Hadits Mu'dhal",
-      "titleArabic": "الحَدِيثُ المُعْضَلُ",
-      "arabic": "وَالْمُعْضَلُ السَّاقِطُ مِنْهُ اثْنَانِ",
-      "translation": "Dan hadits Mu'dhal adalah hadits yang gugur darinya dua orang perawi (secara berturut-turut)."
+      "title": "Hadits Mu'dhal dan Mudallas",
+      "titleArabic": "الْمُعْضَلُ وَالْمُدَلَّسُ",
+      "arabic": "وَالْمُعْضَلُ السَّاقِطُ مِنْهُ اثْنَانِ * وَمَا أَتَى مُدَلَّسًا نَوْعَانِ\nالْأَوَّلُ الْإِسْقَاطُ لِلشَّيْخِ وَأَنْ * يَنْقُلَ عَمَّنْ فَوْقَهُ بِعَنْ وَأَنْ\nوَالثَّانِ لَا يُسْقِطُهُ لَكِنْ يَصِفْ * أَوْصَافَهُ بِمَا بِهِ لَا يَنْعَرِفْ",
+      "translation": "Hadits Mu'dhal adalah hadits yang gugur darinya dua orang perawi (secara berurutan). Adapun hadits yang datang sebagai Mudallas terbagi dua macam: Pertama, menggugurkan nama guru (syaikh) dan menukil dari perawi di atasnya dengan lafaz 'an (dari) atau anna (bahwasanya). Kedua, tidak menggugurkan nama gurunya, tetapi menyebutkan sifat-sifatnya dengan sesuatu yang membuatnya tidak dikenali."
     },
     {
-      "title": "Hadits Mudallas",
-      "titleArabic": "الحَدِيثُ المُدَلَّسُ",
-      "arabic": "وَمَا أَتَى مُدَلَّسًا نَوْعَانِ\nالْأَوَّلُ الْإِسْقَاطُ لِلشَّيْخِ وَأَنْ * يَنْقُلَ عَمَّنْ فَوْقَهُ بِعَنْ وَأَنْ\nوَالثَّانِ لَا يُسْقِطُهُ لَكِنْ يَصِفْ * أَوْصَافَهُ بِمَا بِهِ لَا يَنْعَرِفْ",
-      "translation": "Dan hadits yang datang sebagai Mudallas ada dua macam. Yang pertama: menggugurkan gurunya dan meriwayatkan dari orang yang berada di atas gurunya menggunakan lafaz 'an (dari) atau anna (bahwasanya). Yang kedua: tidak menggugurkan gurunya, akan tetapi ia menyifati gurunya dengan sifat-sifat yang dengannya guru tersebut tidak dikenal."
-    },
-    {
-      "title": "Hadits Syadz",
-      "titleArabic": "الحَدِيثُ الشَّاذُّ",
-      "arabic": "وَمَا يُخَالِفْ ثِقَةٌ فِيهِ الْمَلَا * فَالشَّاذُّ",
-      "translation": "Dan hadits yang di dalamnya seorang perawi tsiqah (terpercaya) menyelisihi orang banyak (perawi-perawi yang lebih kuat atau lebih banyak), maka itulah hadits Syadz."
-    },
-    {
-      "title": "Hadits Maqlub",
-      "titleArabic": "الحَدِيثُ المَقْلُوبُ",
-      "arabic": "وَالْمَقْلُوبُ قِسْمَانِ تَلَا\nإِبْدَالُ رَاوٍ مَا بِرَاوٍ قِسْمُ * وَقَلْبُ إِسْنَادٍ لِمَتْنٍ قِسْمُ",
-      "translation": "Dan hadits Maqlub ada dua bagian yang mengikutinya: mengganti seorang perawi dengan perawi lainnya adalah satu bagian, dan membalikkan sanad untuk suatu matan adalah bagian yang lainnya."
+      "title": "Hadits Syadz dan Maqlub",
+      "titleArabic": "الشَّاذُّ وَالْمَقْلُوبُ",
+      "arabic": "وَمَا يُخَالِفْ ثِقَةٌ فِيهِ الْمَلَا * فَالشَّاذُّ وَالْمَقْلُوبُ قِسْمَانِ تَلَا\nإِبْدَالُ رَاوٍ مَا بِرَاوٍ قِسْمُ * وَقَلْبُ إِسْنَادٍ لِمَتْنٍ قِسْمُ",
+      "translation": "Hadits yang di dalamnya seorang perawi tsiqah menyelisihi khalayak (para perawi tsiqah lainnya) disebut hadits Syadz. Sedangkan hadits Maqlub yang mengiringinya ada dua bagian: Satu bagian berupa mengganti seorang perawi dengan perawi lainnya, dan bagian lainnya berupa membalik sanad untuk suatu matan."
     },
     {
       "title": "Hadits Fard",
-      "titleArabic": "الحَدِيثُ الفَرْدُ",
-      "arabic": "وَالْفَرْدُ مَا قَيَّدْتَهُ بِثِقَةِ * أَوْ جَمْعٍ اوْ قَصْرٍ عَلَى رِوَايَةِ",
-      "translation": "Dan hadits Fard adalah hadits yang engkau ikat kesendiriannya dengan perawi tsiqah, atau dengan suatu golongan tertentu, atau pembatasan pada satu jalur riwayat tertentu."
+      "titleArabic": "الْحَدِيثُ الْفَرْدُ",
+      "arabic": "وَالْفَرْدُ مَا قَيَّدْتَهُ بِثِقَةِ * أَوْ جَمْعٍ اوْ قَصْرٍ عَلَى رِوَايَةِ",
+      "translation": "Hadits Fard adalah hadits yang engkau batasi penyendiriannya dengan sifat tsiqah, atau dengan suatu kelompok (penduduk negeri tertentu), atau pembatasan atas satu jalur riwayat tertentu."
     },
     {
       "title": "Hadits Mu'allal",
-      "titleArabic": "الحَدِيثُ المُعَلَّلُ",
-      "arabic": "وَمَا بِعِلَّةٍ غُمُوضٍ أَوْ خَفَا * مُعَلَّلٌ عِنْدَهُمُ قَدْ عُرِفَا",
-      "translation": "Dan hadits yang mengandung 'illat (cacat) yang samar atau tersembunyi, di kalangan para ahli hadits dikenal dengan sebutan hadits Mu'allal."
+      "titleArabic": "الْحَدِيثُ الْمُعَلَّلُ",
+      "arabic": "وَمَا بِعِلَّةٍ غُمُوضٍ أَوْ خَفَا * مُعَلَّلٌ عِنْدَهُمُ قَدْ عُرِفَا",
+      "translation": "Hadits yang mengandung 'illat (cacat) yang samar atau tersembunyi, di kalangan para ulama ahli hadits dikenal dengan sebutan hadits Mu'allal."
     },
     {
       "title": "Hadits Mudhtharib",
-      "titleArabic": "الحَدِيثُ المُضْطَرِبُ",
-      "arabic": "وَذُو اخْتِلَافِ سَنَدٍ أَوْ مَتْنِ * مُضْطَرِبٌ عِنْدَ أُهَيْلِ الْفَنِّ",
-      "translation": "Dan hadits yang memiliki perbedaan (pertentangan) pada sanad atau matannya, disebut hadits Mudhtharib di kalangan para ahli ilmu hadits."
+      "titleArabic": "الْحَدِيثُ الْمُضْطَرِبُ",
+      "arabic": "وَذُو اخْتِلَافِ سَنَدٍ أَوْ مَتْنِ * مُضْطَرِبٌ عِنْدَ أُهَيْلِ الْفَنِّ",
+      "translation": "Hadits yang memiliki perbedaan (pertentangan yang tidak dapat dikompromikan) pada sanad atau matannya, disebut Mudhtharib menurut para ahli ilmu hadits."
     },
     {
       "title": "Hadits Mudraj",
-      "titleArabic": "الحَدِيثُ المُدْرَجُ",
-      "arabic": "وَالْمُدْرَجَاتُ فِي الْحَدِيثِ مَا أَتَتْ * مِنْ بَعْضِ أَلْفَاظِ الرُّوَاةِ اتَّصَلَتْ",
-      "translation": "Dan hadits-hadits Mudraj adalah sisipan dalam hadits yang berasal dari sebagian lafaz (penjelasan) para perawi yang bersambung dengan matan hadits."
+      "titleArabic": "الْمُدْرَجُ",
+      "arabic": "وَالْمُدْرَجَاتُ فِي الْحَدِيثِ مَا أَتَتْ * مِنْ بَعْضِ أَلْفَاظِ الرُّوَاةِ اتَّصَلَتْ",
+      "translation": "Hadits-hadits Mudraj adalah tambahan yang datang dari sebagian lafaz (penjelasan) para perawi yang bersambung masuk ke dalam teks hadits."
     },
     {
       "title": "Hadits Mudabbaj",
-      "titleArabic": "الحَدِيثُ المُدَبَّجُ",
-      "arabic": "وَمَا رَوَى كُلُّ قَرِينٍ عَنْ أَخِهْ * مُدَبَّجٌ فَاعْرِفْهُ حَقًّا وَانْتَخِهْ",
-      "translation": "Dan hadits yang diriwayatkan oleh masing-masing perawi yang sebaya/seangkatan dari saudaranya (sesama seangkatan) disebut hadits Mudabbaj; maka ketahuilah ia dengan sebenar-benarnya dan bersungguh-sungguhlah memahaminya."
+      "titleArabic": "الْحَدِيثُ الْمُدَبَّجُ",
+      "arabic": "وَمَا رَوَى كُلُّ قَرِينٍ عَنْ أَخِهْ * مُدَبَّجٌ فَاعْرِفْهُ حَقًّا وَانْتَخِهْ",
+      "translation": "Hadits yang diriwayatkan oleh setiap perawi yang sebaya/seangkatan (qarin) dari saudaranya (sesama qarin secara timbal balik), disebut Mudabbaj; ketahuilah ia dengan sebenar-benarnya dan jadikanlah kebanggaan dalam menguasainya."
     },
     {
-      "title": "Hadits Muttafiq dan Muftariq",
-      "titleArabic": "المُتَّفِقُ وَالمُفْتَرِقُ",
-      "arabic": "مُتَّفِقٌ لَفْظًا وَخَطًّا مُتَّفِقْ * وَضِدُّهُ فِيمَا ذَكَرْنَا الْمُفْتَرِقْ",
-      "translation": "Muttafiq adalah nama perawi yang sama dari segi lafaz (pengucapan) dan tulisannya, sedangkan kebalikannya dalam hal yang telah kami sebutkan disebut Muftariq."
+      "title": "Al-Muttafiq dan Al-Muftariq",
+      "titleArabic": "الْمُتَّفِقُ وَالْمُفْتَرِقُ",
+      "arabic": "مُتَّفِقٌ لَفْظًا وَخَطًّا مُتَّفِقْ * وَضِدُّهُ فِيمَا ذَكَرْنَا الْمُفْتَرِقْ",
+      "translation": "Muttafiq adalah nama perawi yang sama dalam lafaz (pengucapan) dan tulisannya (namun berbeda orangnya), dan kebalikannya dalam apa yang kami sebutkan disebut Muftariq."
     },
     {
-      "title": "Hadits Mu'talif dan Mukhtalif",
-      "titleArabic": "المُؤْتَلِفُ وَالمُخْتَلِفُ",
-      "arabic": "مُؤْتَلِفٌ مُتَّفِقُ الْخَطِّ فَقَطْ * وَضِدُّهُ مُخْتَلِفٌ فَاخْشَ الْغَلَطْ",
-      "translation": "Mu'talif adalah nama perawi yang sama tulisannya saja (tetapi berbeda pengucapannya), dan kebalikannya adalah Mukhtalif; maka berhati-hatilah dari kesalahan."
+      "title": "Al-Mu'talif dan Al-Mukhtalif",
+      "titleArabic": "الْمُؤْتَلِفُ وَالْمُخْتَلِفُ",
+      "arabic": "مُؤْتَلِفٌ مُتَّفِقُ الْخَطِّ فَقَطْ * وَضِدُّهُ مُخْتَلِفٌ فَاخْشَ الْغَلَطْ",
+      "translation": "Mu'talif adalah nama yang sama tulisannya saja (namun berbeda bacaan/harakatnya), dan kebalikannya adalah Mukhtalif, maka takutlah engkau akan kekeliruan dalam membacanya."
     },
     {
       "title": "Hadits Munkar",
-      "titleArabic": "الحَدِيثُ المُنْكَرُ",
-      "arabic": "وَالْمُنْكَرُ الْفَرْدُ بِهِ رَاوٍ غَدَا * تَعْدِيلُهُ لَا يَحْمِلُ التَّفَرُّدَا",
-      "translation": "Dan hadits Munkar adalah hadits yang diriwayatkan secara sendirian oleh seorang perawi, yang mana tingkat keadilan (kualitas) perawi tersebut tidak mampu menanggung kesendirian periwayatannya."
+      "titleArabic": "الْحَدِيثُ الْمُنْكَرُ",
+      "arabic": "وَالْمُنْكَرُ الْفَرْدُ بِهِ رَاوٍ غَدَا * تَعْدِيلُهُ لَا يَحْمِلُ التَّفَرُّدَا",
+      "translation": "Hadits Munkar adalah hadits yang menyendiri dalam periwayatannya oleh seorang perawi yang keadilannya (dan kedhabithannya) tidak mampu menanggung kesendirian tersebut (yakni dha'if yang menyelisihi riwayat tsiqah)."
     },
     {
       "title": "Hadits Matruk",
-      "titleArabic": "الحَدِيثُ المَتْرُوكُ",
+      "titleArabic": "الْحَدِيثُ الْمَتْرُوكُ",
       "arabic": "مَتْرُوكُهُ مَا وَاحِدٌ بِهِ انْفَرَدْ * وَأَجْمَعُوا لِضَعْفِهِ فَهْوَ كَرَدْ",
-      "translation": "Hadits Matruk adalah hadits yang hanya seorang perawi saja menyendiri dalam meriwayatkannya, sementara para ulama sepakat atas kedha'ifannya (kelemahan beratnya), maka ia bagaikan riwayat yang tertolak."
+      "translation": "Hadits Matruk adalah hadits yang diriwayatkan oleh seorang perawi secara menyendiri, sementara para ulama sepakat atas kelemahannya (karena tertuduh dusta atau sangat lemah), maka hadits tersebut tertolak."
     },
     {
       "title": "Hadits Maudhu'",
-      "titleArabic": "الحَدِيثُ المَوْضُوعُ",
-      "arabic": "وَالْكَذِبُ الْمُخْتَلَقُ الْمَصْنُوعُ * عَلَى النَّبِيِّ فَذَلِكَ الْمَوْضُوعُ",
-      "translation": "Dan kedustaan yang dibuat-buat dan direkayasa atas nama Nabi shallallahu 'alaihi wa sallam, maka itulah hadits Maudhu' (palsu)."
+      "titleArabic": "الْحَدِيثُ الْمَوْضُوعُ",
+      "arabic": "وَالْكَاذِبُ الْمُخْتَلَقُ الْمَصْنُوعُ * عَلَى النَّبِيْ فَذَلِكَ الْمَوْضُوعُ",
+      "translation": "Hadits dusta yang dibuat-buat lagi direkayasa atas nama Nabi shallallahu 'alaihi wa sallam, maka itulah yang disebut hadits Maudhu'."
     },
     {
-      "title": "Khatimah (Penutup)",
-      "titleArabic": "الخَاتِمَةُ",
-      "arabic": "وَقَدْ أَتَتْ كَالْجَوْهَرِ الْمَكْنُونِ * سَمَّيْتُهَا مَنْظُومَةَ الْبَيْقُونِي\nفَوْقَ الثَّلَاثِينَ بِأَرْبَعٍ أَتَتْ * أَقْسَامُهَا تَمَّتْ بِخَيْرٍ خُتِمَتْ",
-      "translation": "Dan sungguh nazham ini telah hadir bagaikan permata yang tersimpan rapi; aku menamainya Manzhumah Al-Baiquni. Bait-bait pembagiannya berjumlah melebihi tiga puluh dengan tambahan empat (34 bait); ia telah sempurna dengan kebaikan dan diakhiri pula dengan kebaikan."
+      "title": "Khatimah (Penutup Nadhom)",
+      "titleArabic": "الْخَاتِمَةُ",
+      "arabic": "وَقَدْ أَتَتْ كَالْجَوْهَرِ الْمَكْنُونِ * سَمَّيْتُهَا مَنْظُومَةَ الْبَيْقُونِيْ\nفَوْقَ الثَّلَاثِينَ بِأَرْبَعٍ أَتَتْ * أَبْيَاتُهَا ثُمَّ بِخَيْرٍ خُتِمَتْ",
+      "translation": "Sungguh nadhom ini telah datang bagaikan mutiara yang tersimpan rapat; aku menamainya 'Manzhumah Al-Baiquni'. Bait-baitnya datang sebanyak tiga puluh lebih empat (34 bait), kemudian dengan kebaikan nadhom ini diakhiri."
     }
   ]
 }
