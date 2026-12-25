@@ -1,0 +1,284 @@
+{
+  "profile": {
+    "name": "Al-Illal",
+    "originalTitle": "كِتَابُ الْعِلَلِ (الْعِلَلُ الصَّغِيرُ وَالْعِلَلُ الْكَبِيرُ)",
+    "author": "أَبُو عِيسَى مُحَمَّدُ بْنُ عِيسَى بْنِ سَوْرَةَ بْنِ مُوسَى بْنِ الضَّحَّاكِ السُّلَمِيُّ الْبُوغِيُّ التِّرْمِذِيُّ (Imam at-Tirmidzi)",
+    "field": "Ulumul Hadits, Musthalah al-Hadits, al-Jarh wa at-Ta'dil, dan 'Ilal al-Hadits",
+    "about": "Kitab Al-'Ilal karya Imam at-Tirmidzi merujuk pada dua karya monumental di bidang kritik sanad dan metodologi hadits dalam tradisi Ahlus Sunnah wal Jama'ah. Pertama, Al-'Ilal ash-Shaghir yang dilampirkan pada akhir Al-Jami' al-Kabir (Sunan at-Tirmidzi), berisi kaidah-kaidah metodologis Imam at-Tirmidzi dalam menyusun kitabnya, keabsahan al-jarh wa at-ta'dil, syarat tahammul wa ada', hukum riwayat bi al-ma'na, mursal, tadlis, serta definisi resmi hadits hasan dan gharib; kitab ini kemudian disyarah secara luas oleh al-Hafizh Ibn Rajab al-Hanbali dalam Syarh 'Ilal at-Tirmidzi. Kedua, Al-'Ilal al-Kabir (Al-'Ilal al-Mufrad) yang memuat kumpulan pertanyaan ilmiah Imam at-Tirmidzi kepada para gurunya—terutama Imam al-Bukhari, serta Abu Zur'ah ar-Razi dan ad-Darimi—mengenai cacat tersembunyi ('illah) dalam hadits-hadits yang tersusun menurut bab-bab fiqih hasil tartib Abu Thalib al-Qadhi. Untuk menjaga kejujuran ilmiah, dalam pemaparan berikut teks-teks pendek yang masyhur dan terverifikasi dikutip sesuai lafazhnya yang dikenal, sedangkan pembahasan panjang beserta sanad yang tidak dihafal secara harfiah disajikan dalam shiyaghah 'ilmiyyah (ringkasan isi berharakat) dengan catatan jelas agar pembaca merujuk langsung ke edisi cetak muhaqqaq atau perpustakaan digital untuk verifikasi lafazh asli, nomor hadits, juz, dan halaman.",
+    "authorBorn": "Sekitar 209 H (824 M) di Tirmidz (Bugh), wilayah Khurasan Raya/Transoxiana [sebagian riwayat biografi berbeda tipis mengenai tahun pastinya]",
+    "authorDied": "13 Rajab 279 H (892 M) di Bugh, Tirmidz",
+    "authorCentury": "Abad ke-3 Hijriah (era keemasan pembukuan Al-Kutub as-Sittah)"
+  },
+  "chapters": [
+    {
+      "title": "Muqaddimah: Pengantar Kitab Al-'Ilal ash-Shaghir dan Kedudukannya di Akhir Al-Jami'",
+      "titleArabic": "مُقَدِّمَةُ كِتَابِ الْعِلَلِ الصَّغِيرِ وَمَوْقِعُهُ فِي آخِرِ الْجَامِعِ",
+      "arabic": "قَالَ أَبُو عِيسَى مُحَمَّدُ بْنُ عِيسَى التِّرْمِذِيُّ رَحِمَهُ اللَّهُ فِي خَاتِمَةِ جَامِعِهِ: ذِكْرُ بَيَانِ الْعِلَلِ وَأَحْوَالِ الرِّجَالِ وَمَنْهَجِ الْكِتَابِ. [صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: وَضَعَ الْإِمَامُ التِّرْمِذِيُّ هَذَا الْجُزْءَ فِي آخِرِ جَامِعِهِ لِيُوَضِّحَ مَنْهَجَهُ فِي إِيرَادِ الْأَحَادِيثِ، وَتَفْسِيرِ اصْطِلَاحَاتِهِ، وَالدِّفَاعِ عَنْ مَسْلَكِ أَئِمَّةِ الْحَدِيثِ فِي نَقْدِ الرُّوَاةِ وَتَمْيِيزِ الصَّحِيحِ مِنَ السَّقِيمِ.",
+      "translation": "Abu 'Isa Muhammad bin 'Isa at-Tirmidzi rahimahullah mengakhiri kitab Al-Jami'-nya dengan pembahasan mengenai penjelasan 'ilal (cacat tersembunyi hadits), keadaan para perawi, serta metodologi penyusunan kitab. [Ringkasan ilmiah isi bab — untuk redaksi harfiah lengkap dan sanad pembuka rujuk kitab Al-Jami' al-Kabir / Syarh 'Ilal at-Tirmidzi karya Ibn Rajab; juz/halaman spesifik belum terverifikasi, rujuk kitab asli/Perpus Digital]. Secara sharaf, kata «عِلَلٌ» adalah bentuk jamak taksir dari «عِلَّةٌ» (berakar dari عَلَّ - يَعُلُّ), yang secara lughawi berarti penyakit atau sebab tersembunyi yang merusak; dalam istilah muhadditsin bermakna sebab samar lagi tersembunyi yang mencederai keabsahan suatu hadits meskipun secara lahiriah tampak selamat."
+    },
+    {
+      "title": "Keterangan tentang Pengamalan Hadits-Hadits di Dalam Al-Jami' dan Dua Pengecualian",
+      "titleArabic": "بَيَانُ الْعَمَلِ بِأَحَادِيثِ الْجَامِعِ وَاسْتِثْنَاءُ حَدِيثَيْنِ",
+      "arabic": "[نَصٌّ مَعْنَوِيٌّ مَشْهُورٌ مَعَ تَلْخِيصِ الْأَصْلِ]: ذَكَرَ أَبُو عِيسَى رَحِمَهُ اللَّهُ أَنَّ جَمِيعَ مَا فِي كِتَابِهِ «الْجَامِعِ» مِنَ الْحَدِيثِ هُوَ مَعْمُولٌ بِهِ قَدْ أَخَذَ بِهِ بَعْضُ أَهْلِ الْعِلْمِ، مَا خَلَا حَدِيثَيْنِ: حَدِيثَ ابْنِ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ جَمَعَ بَيْنَ الظُّهْرِ وَالْعَصْرِ بِالْمَدِينَةِ وَالْمَغْرِبِ وَالْعِشَاءِ مِنْ غَيْرِ خَوْفٍ وَلَا سَفَرٍ (وَفِي رِوَايَةٍ: وَلَا مَطَرٍ)، وَحَدِيثَ: «إِذَا شَرِبَ الْخَمْرَ فَاجْلِدُوهُ، فَإِنْ عَادَ فِي الرَّابِعَةِ فَاقْتُلُوهُ».",
+      "translation": "Abu 'Isa rahimahullah menjelaskan bahwa seluruh hadits yang beliau cantumkan dalam Al-Jami' adalah hadits yang ma'mul bihi (pernah diamalkan/dijadikan pegangan oleh sebagian ahli ilmu), kecuali dua hadits: pertama, hadits Ibn 'Abbas radhiyallahu 'anhuma tentang Nabi shallallahu 'alaihi wa sallam menjama' Zhuhur dan 'Ashar serta Maghrib dan 'Isya' di Madinah tanpa rasa takut dan tanpa safar (dalam redaksi lain: tanpa hujan); kedua, hadits tentang perintah membunuh peminum khamr pada kali keempatnya. Para ulama pensyarah seperti Ibn Rajab menjelaskan bahwa yang dimaksud beliau bukanlah menafikan adanya sebagian ulama yang mengamalkan jama' karena hajat tertentu, melainkan ketiadaan pengamalan mutlak secara lahiriahnya di kalangan jumhur fuqaha' pada masa itu [nomor hadits/halaman spesifik belum terverifikasi, rujuk kitab asli/Perpus Digital]."
+    },
+    {
+      "title": "Manhaj Penyebutan 'Wa fi al-Bab' dan Pengungkapan Ikhtilaf Fuqaha'",
+      "titleArabic": "مَنْهَجُ التِّرْمِذِيِّ فِي «وَفِي الْبَابِ» وَذِكْرِ مَذَاهِبِ الْفُقَهَاءِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: سَلَكَ الْإِمَامُ التِّرْمِذِيُّ فِي جَامِعِهِ طَرِيقَةَ الْإِشَارَةِ إِلَى أَسْمَاءِ الصَّحَابَةِ الَّذِينَ رَوَوْا أَحَادِيثَ فِي نَفْسِ الْبَابِ بِقَوْلِهِ: «وَفِي الْبَابِ عَنْ فُلَانٍ وَفُلَانٍ»، وَالْمُرَادُ بِهِ وُجُودُ أَصْلِ رِوَايَةٍ لَهُمْ فِي مَعْنَى الْبَابِ وَلَوْ لَمْ يَكُنْ بِلَفْظِ الْحَدِيثِ نَفْسِهِ، كَمَا عُنِيَ بِذِكْرِ مَذَاهِبِ الصَّحَابَةِ وَالتَّابِعِينَ وَالْأَئِمَّةِ كَالثَّوْرِيِّ وَمَالِكٍ وَابْنِ الْمُبَارَكِ وَالشَّافِعِيِّ وَأَحْمَدَ وَإِسْحَاقَ.",
+      "translation": "Dalam Al-Jami', Imam at-Tirmidzi menempuh metode menyebutkan nama-nama sahabat yang memiliki riwayat dalam tema yang sama dengan ungkapan «Wa fi al-bab 'an fulan wa fulan». Maksudnya ialah adanya riwayat dari mereka yang berkaitan dengan kandungan bab tersebut, meskipun tidak selalu dengan lafazh yang persis sama. Beliau juga berkhidmat besar bagi kajian fiqih muqaran (Ahlus Sunnah) dengan mencantumkan pendapat para sahabat, tabi'in, dan para imam mujtahid seperti Sufyan ats-Tsawri, Malik, Ibn al-Mubarak, asy-Syafi'i, Ahmad bin Hanbal, dan Ishaq bin Rahuyah [ringkasan metodologis; rujuk Al-'Ilal ash-Shaghir dan Syarh Ibn Rajab untuk detail lafazh asli]."
+    },
+    {
+      "title": "Legitimasi Kritik Perawi (Al-Jarh wa at-Ta'dil) sebagai Nashihah Agama",
+      "titleArabic": "مَشْرُوعِيَّةُ الْكَلَامِ فِي الرِّجَالِ وَالْجَرْحِ وَالتَّعْدِيلِ لِلنَّصِيحَةِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: ذَكَرَ التِّرْمِذِيُّ أَنَّ بَعْضَ مَنْ لَمْ يَتَبَحَّرْ فِي الْعِلْمِ قَدْ يَعِيبُ عَلَى أَهْلِ الْحَدِيثِ طَعْنَهُمْ فِي بَعْضِ الرُّوَاةِ، فَبَيَّنَ أَنَّ الْأَئِمَّةَ الْمُتَقَدِّمِينَ إِنَّمَا تَكَلَّمُوا فِي الرِّجَالِ لِلنَّصِيحَةِ فِي الدِّينِ وَصِيَانَةِ سُنَّةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنَ الْكَذِبِ وَالْغَلَطِ، وَلَا يَجُوزُ السُّكُوتُ عَنْ حَالِ مَنْ يُتَّهَمُ أَوْ يَكْثُرُ خَطَؤُهُ.",
+      "translation": "Imam at-Tirmidzi menjelaskan bahwa sebagian kalangan yang kurang mendalami ilmu hadits terkadang mencela para muhadditsin karena membicarakan kelemahan para perawi. Beliau menegaskan bahwa para imam terdahulu melakukan al-jarh wa at-ta'dil semata-mata demi nashihah (ketulusan menjaga) agama dan melindungi sunnah Nabi shallallahu 'alaihi wa sallam dari kedustaan maupun kekeliruan. Dasar prinsip tabayyun ini sejalan dengan firman Allah Ta'ala dalam QS. Al-Hujurat ayat 6 tentang kewajiban meneliti berita dari orang fasiq. [Ringkasan ilmiah dari bahasan Al-Kalam fi ar-Rijal pada Al-'Ilal ash-Shaghir; redaksi harfiah lengkap dan atsar para imam rujuk kitab asli]."
+    },
+    {
+      "title": "Perbedaan antara Ghibah yang Terlarang dan Penjelasan Cacat Perawi yang Wajib",
+      "titleArabic": "الْفَرْقُ بَيْنَ الْغِيبَةِ الْمُحَرَّمَةِ وَبَيَانِ عُيُوبِ النَّقَلَةِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: الْغِيبَةُ هِيَ ذِكْرُ أَخِيكَ بِمَا يَكْرَهُ لِغَيْرِ حَاجَةٍ شَرْعِيَّةٍ، أَمَّا الْجَرْحُ لِبَيَانِ حَالِ الرَّاوِي فَهُوَ مِمَّا أَجْمَعَ عَلَيْهِ الْعُلَمَاءُ لِضَرُورَةِ حِفْظِ الشَّرِيعَةِ، كَمَا قَالُوا لِلشَّاهِدِ الْمَجْرُوحِ فِي الْقَضَاءِ؛ بَلْ حِفْظُ الرِّوَايَةِ أَوْلَى لِأَنَّهَا دِينٌ يُعْبَدُ اللَّهُ بِهِ.",
+      "translation": "Ghibah adalah menyebut keburukan saudara seiman tanpa hajat syar'i, sedangkan al-jarh untuk menjelaskan kredibilitas perawi termasuk perkara yang disepakati kebolehannya bahkan kewajibannya oleh para ulama demi menjaga kemurnian syariat—sebagaimana diperbolehkan mencela saksi yang tidak adil dalam peradilan, bahkan penjagaan riwayat hadits lebih utama karena menyangkut agama Allah secara umum. [Ringkasan ilmiah atas argumentasi Imam at-Tirmidzi dan syarah Ibn Rajab; untuk kutipan atsar persis dari para tabi'in dan al-Bukhari rujuk kitab asli]."
+    },
+    {
+      "title": "Sikap Para Imam Salaf dalam Memisahkan Hadits Shahih dan Dha'if",
+      "titleArabic": "سِيرَةُ السَّلَفِ فِي تَمْيِيزِ الرِّوَايَاتِ وَسُؤَالِ الرِّجَالِ عَنِ الْإِسْنَادِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: كَانَ الْعُلَمَاءُ مِنَ التَّابِعِينَ فَمَنْ بَعْدَهُمْ، مِثْلَ ابْنِ سِيرِينَ وَشُعْبَةَ وَالثَّوْرِيِّ وَمَالِكٍ وَيَحْيَى بْنِ سَعِيدٍ الْقَطَّانِ وَابْنِ الْمُبَارَكِ وَأَحْمَدَ وَابْنِ مَعِينٍ، يَتَفَحَّصُونَ عَنِ الْأَسَانِيدِ وَيَسْأَلُونَ عَنْ أَحْوَالِ الرُّوَاةِ، وَلَا يَتَسَاهَلُونَ فِي الْأَخْذِ عَنْ كُلِّ أَحَدٍ.",
+      "translation": "Para ulama sejak generasi tabi'in dan sesudahnya—seperti Muhammad bin Sirin, Syu'bah bin al-Hajjaj, Sufyan ats-Tsawri, Malik bin Anas, Yahya bin Sa'id al-Qaththan, 'Abdullah bin al-Mubarak, Ahmad bin Hanbal, dan Yahya bin Ma'in—senantiasa meneliti sanad dan menguji keadaan para perawi, serta tidak bermudah-mudahan mengambil riwayat agama dari sembarang orang. [Ringkasan ilmiah; untuk nukilan perkataan masing-masing imam lengkap dengan sanad at-Tirmidzi, rujuk kitab Al-'Ilal ash-Shaghir dan Syarh Ibn Rajab]."
+    },
+    {
+      "title": "Adab Muhaddits dalam Kritik Perawi: Tidak Melampaui Batas dan Berlandaskan Bukti",
+      "titleArabic": "آدَابُ نَقْدِ الرُّوَاةِ وَالْإِنْصَافُ فِي الْجَرْحِ وَالتَّعْدِيلِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: يَنْبَغِي لِمَنْ تَكَلَّمَ فِي الرِّجَالِ أَنْ يَكُونَ عَالِمًا وَرِعًا مُنْصِفًا لَا يَحْمِلُهُ الْهَوَى وَلَا الْعَصَبِيَّةُ، وَأَنْ يَذْكُرَ سَبَبَ الْجَرْحِ مَتَى احْتِيجَ إِلَيْهِ، وَأَنْ يُفَرِّقَ بَيْنَ مَنِ اتُّهِمَ بِالْكَذِبِ وَبَيْنَ مَنْ كَانَ صَدُوقًا لَكِنَّهُ سَيِّئُ الْحِفْظِ أَوْ كَثِيرُ الْوَهْمِ.",
+      "translation": "Seorang kritikus perawi wajib memiliki ilmu mendalam, sifat wara', serta keadilan tanpa dorongan hawa nafsu atau fanatisme. Ia harus membedakan secara proporsional antara perawi yang tertuduh berdusta dengan perawi yang jujur namun lemah hafalannya atau sering keliru. [Ringkasan kaidah metodologis Ahlul Hadits sebagaimana tercermin dalam Al-'Ilal dan syarahnya; rujuk kitab asli untuk lafazh rinci]."
+    },
+    {
+      "title": "Menerima Khabar dari Tsiqah dan Menolak Riwayat Matruk serta Kadzdzab",
+      "titleArabic": "حُكْمُ قَبُولِ خَبَرِ الثِّقَةِ وَرَدِّ رِوَايَةِ الْمَتْرُوكِ وَالْكَذَّابِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: أَجْمَعَ أَئِمَّةُ الْحَدِيثِ عَلَى قَبُولِ رِوَايَةِ الثِّقَةِ الضَّابِطِ الَّذِي سَلِمَ إِسْنَادُهُ مِنَ الْعِلَّةِ وَالشُّذُوذِ، وَعَلَى رَدِّ حَدِيثِ مَنْ عُرِفَ بِالْكَذِبِ أَوْ تُرِكَ حَدِيثُهُ لِفُحْشِ غَلَطِهِ أَوْ فِسْقِهِ.",
+      "translation": "Para imam hadits bersepakat menerima riwayat perawi tsiqah yang dhabit (kuat hafalan/catatannya) selama sanadnya selamat dari 'illah dan syudzudz, serta menolak riwayat orang yang dikenal berdusta atau ditinggalkan haditsnya (matruk) karena kesalahan fatal atau kefasikannya. [Ringkasan ilmiah; untuk contoh-contoh nama perawi matruk yang dibahas at-Tirmidzi rujuk Al-'Ilal ash-Shaghir dan Syarh Ibn Rajab]."
+    },
+    {
+      "title": "Bahaya Tadlis dan Ketegasan Imam Syu'bah bin al-Hajjaj",
+      "titleArabic": "فَصْلٌ فِي التَّدْلِيسِ وَشِدَّةِ شُعْبَةَ فِيهِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: التَّدْلِيسُ هُوَ إِخْفَاءُ عَيْبٍ فِي الْإِسْنَادِ وَتَحْسِينُهُ فِي الظَّاهِرِ، كَأَنْ يَرْوِيَ الرَّاوِي عَمَّنْ لَقِيَهُ مَا لَمْ يَسْمَعْهُ مِنْهُ بِصِيغَةٍ مُوهِمَةٍ كَـ«عَنْ» أَوْ «قَالَ»، أَوْ يُسْقِطَ ضَعِيفًا بَيْنَ ثِقَتَيْنِ. وَقَدْ شَدَّدَ شُعْبَةُ بْنُ الْحَجَّاجِ فِي ذَمِّ التَّدْلِيسِ وَمَرَاقَبَةِ الرُّوَاةِ لِلتَّحَقُّقِ مِنْ سَمَاعِهِمْ.",
+      "translation": "Tadlis adalah menyembunyikan cacat dalam sanad dan memperindahnya secara lahiriah, seperti seorang perawi meriwayatkan hadits dari syaikh yang pernah dijumpainya padahal tidak mendengar langsung hadits tersebut dengan memakai shighah ambigu semisal «'an» atau «qala» (tadlis al-isnad), atau menggugurkan perawi dha'if di antara dua tsiqah (tadlis at-taswiyah). Imam Syu'bah bin al-Hajjaj sangat keras mencela perbuatan tadlis dan ketat memeriksa kepastian sama' para perawi. Secara sharaf, «تَدْلِيسٌ» adalah mashdar dari fi'il tsulatsi mazid «دَلَّسَ - يُدَلِّسُ» yang asal maknanya menyamarkan cacat barang dagangan dalam gelap («الدَّلَسُ» = kegelapan). [Ringkasan ilmiah; untuk nukilan atsar masyhur Syu'bah rujuk kitab asli]."
+    },
+    {
+      "title": "Syarat Ittishal as-Sanad dan Verifikasi Sama' antar-Perawi",
+      "titleArabic": "شَرْطُ اتِّصَالِ السَّنَدِ وَالتَّثَبُّتِ مِنَ السَّمَاعِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: لَا يَتِمُّ الْحُكْمُ بِصِحَّةِ الْحَدِيثِ حَتَّى يَتَّصِلَ إِسْنَادُهُ بِأَنْ يَسْمَعَ كُلُّ رَاوٍ مِنْ شَيْخِهِ، وَيُعْرَفَ ذَلِكَ بِالتَّصْرِيحِ بِالسَّمَاعِ أَوْ ثُبُوتِ اللِّقَاءِ مَعَ السَّلَامَةِ مِنَ التَّدْلِيسِ عَلَى مَشْرَبِ أَئِمَّةِ النَّقْدِ كَالْبُخَارِيِّ وَابْنِ الْمَدِينِيِّ، وَيُفَرِّقُونَ بَيْنَ ثُبُوتِ الْمُعَاصَرَةِ وَثُبُوتِ اللِّقَاءِ.",
+      "translation": "Hukum keshahihan sebuah hadits tidak sempurna sebelum sanadnya bersambung (muttashil), yakni setiap perawi benar-benar menerima dari syaikh di atasnya. Hal tersebut diketahui melalui penegasan sama' atau terbuktinya perjumpaan (liqa') disertai keselamatan dari tadlis menurut manhaj ketat para imam kritik seperti Imam al-Bukhari dan 'Ali bin al-Madini yang membedakan antara sekadar sezaman (mu'asharah) dengan benar-benar bertemu (liqa'). [Ringkasan ilmiah dari bahasan ittishal dan sama' pada Al-'Ilal serta syarah Ibn Rajab]."
+    },
+    {
+      "title": "Pembahasan Hadits Mursal dan Perbedaan Pendapat Ulama",
+      "titleArabic": "الْكَلَامُ فِي الْحَدِيثِ الْمُرْسَلِ وَخِلَافُ أَهْلِ الْعِلْمِ فِيهِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: الْمُرْسَلُ هُوَ مَا رَفَعَهُ التَّابِعِيُّ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ غَيْرِ ذِكْرِ الصَّحَابِيِّ. وَقَدْ ذَكَرَ الْإِمَامُ التِّرْمِذِيُّ فِي الْعِلَلِ أَنَّ الْحَدِيثَ الْمُرْسَلَ عِنْدَ أَكْثَرِ أَهْلِ الْحَدِيثِ لَيْسَ بِحُجَّةٍ مُجَرَّدًا، وَذَلِكَ خَوْفَ أَنْ يَكُونَ الْوَاسِطَةُ الْمَحْذُوفَةُ غَيْرَ صَحَابِيٍّ أَوْ رَاوِيًا ضَعِيفًا، مَعَ ذِكْرِ خِلَافِ مَنْ قَبِلَهُ مِنَ الْفُقَهَاءِ.",
+      "translation": "Hadits mursal adalah riwayat yang disandarkan langsung oleh seorang tabi'in kepada Nabi shallallahu 'alaihi wa sallam tanpa menyebutkan nama sahabat. Imam at-Tirmidzi menjelaskan bahwa menurut mayoritas ahli hadits, hadits mursal yang berdiri sendiri bukanlah hujjah yang kuat karena adanya kemungkinan perawi yang gugur bukan sahabat atau merupakan perawi lemah; sementara sebagian fuqaha' (seperti kalangan Hanafiyah dan Malikiyah pada mursal kibar at-tabi'in) menerimanya dengan ketentuan masing-masing. Secara sharaf, «مُرْسَلٌ» adalah ism maf'ul dari fi'il «أَرْسَلَ - يُرْسِلُ», bermakna yang dilepaskan (karena tabi'in melepaskan sanad langsung ke Nabi tanpa menyebut perantara). [Ringkasan ilmiah; untuk nukilan qaul asy-Syafi'i dan para imam lain rujuk Al-'Ilal ash-Shaghir dan Syarh Ibn Rajab]."
+    },
+    {
+      "title": "Syarat-Syarat Penguat Hadits Mursal (Syawahid dan 'Amal Ahlil 'Ilm)",
+      "titleArabic": "شُرُوطُ تَقْوِيَةِ الْمُرْسَلِ وَالِاعْتِضَادِ بِغَيْرِهِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: إِذَا أُيِّدَ الْحَدِيثُ الْمُرْسَلُ بِوَجْهٍ آخَرَ يُسْنِدُهُ، أَوْ بِمُرْسَلٍ آخَرَ مِنْ طَرِيقٍ مُخْتَلِفَةٍ، أَوْ بِفَتْوَى الصَّحَابَةِ أَوْ عَمَلِ عَامَّةِ أَهْلِ الْعِلْمِ، ارْتَقَى عَنْ ضَعْفِ الِانْقِطَاعِ وَصَارَ مَقْبُولًا عِنْدَ كَثِيرٍ مِنَ الْأَئِمَّةِ كَالشَّافِعِيِّ وَغَيْرِهِ.",
+      "translation": "Apabila hadits mursal diperkuat oleh jalur lain yang musnad (bersambung), atau mursal lain dari guru dan jalur yang berbeda, atau didukung fatwa sahabat dan pengamalan mayoritas ahli ilmu, maka kelemahan karena keterputusan sanadnya dapat terangkat dan diterima sebagai hujjah oleh banyak imam termasuk Imam asy-Syafi'i dalam kitab ar-Risalah. [Ringkasan ilmiah; rujuk Al-'Ilal dan Syarh Ibn Rajab untuk detail syarat-syaratnya]."
+    },
+    {
+      "title": "Pembahasan Idhthirab dalam Isnad dan Matan",
+      "titleArabic": "مَبْحَثُ الِاضْطِرَابِ فِي الْإِسْنَادِ وَالْمَتْنِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: يَقَعُ الِاضْطِرَابُ إِذَا رُوِيَ الْحَدِيثُ عَلَى أَوْجُهٍ مُخْتَلِفَةٍ مُتَسَاوِيَةٍ فِي الْقُوَّةِ لَا يُمْكِنُ الْجَمْعُ بَيْنَهَا وَلَا التَّرْجِيحُ، فَيَكُونُ ذَلِكَ دَلِيلًا عَلَى عَدَمِ ضَبْطِ الرَّاوِي وَقَادِحًا فِي صِحَّةِ الْحَدِيثِ.",
+      "translation": "Idhthirab terjadi apabila suatu hadits diriwayatkan dalam bentuk-bentuk berbeda yang sama kuat sehingga tidak dapat dikompromikan (jam') maupun diunggulkan salah satunya (tarjih). Hal ini menjadi indikasi kurangnya kedhabitan perawi dan merupakan salah satu bentuk 'illah yang mencederai keshahihan hadits. [Ringkasan ilmiah konsep idhthirab dalam kerangka 'ilal at-Tirmidzi]."
+    },
+    {
+      "title": "Pembahasan Ziyadah ats-Tsiqah (Tambahan Redaksi Perawi Terpercaya)",
+      "titleArabic": "بَابُ زِيَادَةِ الثِّقَةِ وَحُكْمِ قَبُولِهَا وَرَدِّهَا",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: إِذَا تَفَرَّدَ ثِقَةٌ بِزِيَادَةٍ فِي إِسْنَادِ حَدِيثٍ أَوْ مَتْنِهِ، يُنْظَرُ فِي حَالِهِ وَفِي مَنِ انْفَرَدَ دُونَهُمْ؛ فَإِنْ كَانَ حَافِظًا مُتْقِنًا يُعْتَمَدُ عَلَى حِفْظِهِ قُبِلَتْ زِيَادَتُهُ إِذَا لَمْ تُنَافِ مَن هُوَ أَوْثَقُ مِنْهُ وَأَكْثَرُ عَدَدًا، وَإِلَّا عُدَّتْ شَاذَّةً أَوْ مَعْلُولَةً.",
+      "translation": "Apabila seorang perawi tsiqah menyendiri dalam menambahkan lafazh pada sanad atau matan hadits, maka para ahli 'ilal meneliti kapasitas hafalannya dan membandingkannya dengan perawi lain yang tidak menyebut tambahan itu. Jika ia seorang hafizh yang mutqin dan tambahannya tidak bertentangan dengan yang lebih tsiqah atau lebih banyak jumlahnya, tambahannya diterima; jika tidak, tambahan itu dinilai syadz atau mu'allal (memiliki cacat). [Ringkasan ilmiah; kaidah ini terkait erat dengan kategori kedua hadits gharib menurut Imam at-Tirmidzi]."
+    },
+    {
+      "title": "Membedakan Kekuatan Hafalan (Hifzh) dari Kekeliruan (Wahm)",
+      "titleArabic": "التَّفْرِيقُ بَيْنَ الْحِفْظِ وَالْوَهْمِ فِي نَقْلِ الْأَحَادِيثِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: لَا يَكْفِي فِي الرَّاوِي مُجَرَّدُ الصَّلَاحِ وَالدِّيَانَةِ دُونَ الْحِفْظِ وَالْإِتْقَانِ، فَقَدْ يَرْوِي الرَّجُلُ الصَّالِحُ أَحَادِيثَ فَيَغْلَطُ فِيهَا بِسَبَبِ الْغَفْلَةِ أَوْ سُوءِ الْحِفْظِ، وَلِذَا يُعْرَفُ إِتْقَانُ الرَّاوِي بِمُقَابَلَةِ حَدِيثِهِ بِحَدِيثِ الثِّقَاتِ الْحُفَّاظِ.",
+      "translation": "Keshalehan dan ketakwaan semata tidaklah cukup bagi seorang perawi tanpa diimbangi hafalan yang kuat dan ketelitian (itqan). Banyak orang shaleh yang tidak sengaja keliru dalam meriwayatkan hadits karena kelengahan atau lemahnya daya ingat. Oleh karena itu, ketelitian perawi diukur dengan membandingkan (i'tibar/muqaranah) haditsnya terhadap riwayat para huffazh yang terpercaya. [Ringkasan ilmiah dari prinsip kritik at-Tirmidzi]."
+    },
+    {
+      "title": "Periwayatan dari Kitab (Al-Kitabah) Dibandingkan Hafalan Langsung",
+      "titleArabic": "الرِّوَايَةُ مِنَ الْكِتَابِ مُقَارَنَةً بِالرِّوَايَةِ مِنَ الْحِفْظِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: كَانَ الْعُلَمَاءُ يَسْتَحِبُّونَ التَّحْدِيثَ مِنَ الْكِتَابِ الصَّحِيحِ الْمَحْفُوظِ لِمَنْ لَا يَأْمَنُ عَلَى حِفْظِهِ، وَذَمُّوا التَّسَاهُلَ فِي الْكُتُبِ غَيْرِ الْمُقَابَلَةِ أَوِ الَّتِي تَطَرَّقَ إِلَيْهَا التَّصْحِيفُ أَوِ التَّحْرِيفُ وَإِدْخَالُ مَا لَيْسَ مِنْ حَدِيثِ الشَّيْخِ فِيهَا.",
+      "translation": "Para ulama menganjurkan menyampaikan hadits dari catatan kitab yang shahih dan terjaga bagi siapa yang khawatir hafalannya meleset, serta mencela sikap meremehkan dalam mengandalkan kitab yang tidak ditashih (muqabalah), rawan tashhif/tahrif, atau disisipi catatan asing (talqin/idkhāl). [Ringkasan ilmiah; rujuk Al-'Ilal dan Syarh Ibn Rajab untuk atsar para ulama tentang hifzh vs kitab]."
+    },
+    {
+      "title": "Tahammul wa Ada': As-Sama' min Lafzh asy-Syaikh (Tingkatan Tertinggi)",
+      "titleArabic": "طُرُقُ التَّحَمُّلِ وَالْأَدَاءِ: السَّمَاعُ مِنْ لَفْظِ الشَّيْخِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: أَعْلَى مَرَاتِبِ أَخْذِ الْحَدِيثِ السَّمَاعُ مِنْ لَفْظِ الشَّيْخِ إِمْلَاءً أَوْ تَحْدِيثًا، وَيُؤَدَّى بِقَوْلِ الرَّاوِي: «حَدَّثَنَا» أَوْ «سَمِعْتُ» أَوْ «أَخْبَرَنَا» عَلَى مَا اصْطَلَحَ عَلَيْهِ الْمُحَدِّثُونَ لِتَأْكِيدِ التَّلَقِّي الْمُبَاشِرِ.",
+      "translation": "Tingkatan tertinggi dalam penerimaan hadits (tahammul) adalah mendengar langsung dari lisan sang guru (as-sama'), baik melalui imla' maupun tahdits. Dalam penyampaiannya (ada'), perawi menggunakan lafazh «haddatsana», «sami'tu», atau «akhbarana» sesuai tradisi masing-masing kalangan muhadditsin guna menegaskan penerimaan secara langsung. [Ringkasan ilmiah bahasan thuruq at-tahammul dalam Al-'Ilal ash-Shaghir]."
+    },
+    {
+      "title": "Tahammul wa Ada': Al-Qira'ah 'ala al-'Alim ('Ardh)",
+      "titleArabic": "طُرُقُ التَّحَمُّلِ وَالْأَدَاءِ: الْقِرَاءَةُ عَلَى الْعَالِمِ (الْعَرْضُ)",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: الْقِرَاءَةُ عَلَى الشَّيْخِ—وَتُسَمَّى «الْعَرْضَ»—صَحِيحَةٌ مَقْبُولَةٌ عِنْدَ جُمْهُورِ الْعُلَمَاءِ، يَقْرَأُ الطَّالِبُ أَوْ غَيْرُهُ وَالشَّيْخُ يُصْغِي مُمْسِكًا بِأَصْلِهِ أَوْ حَافِظًا لَهُ؛ وَقَدْ فَرَّقَ بَعْضُهُمْ بَيْنَ لَفْظِ «حَدَّثَنَا» لِلسَّمَاعِ وَ«أَخْبَرَنَا» لِلْقِرَاءَةِ.",
+      "translation": "Membacakan kitab di hadapan guru—yang disebut al-'ardh—merupakan metode sah dan diterima oleh jumhur ulama, yakni murid atau seseorang membaca sedangkan guru menyimak sambil memeriksa naskah aslinya atau melalui hafalannya. Sebagian ulama (seperti Ibn al-Mubarak, asy-Syafi'i, dan lainnya) membedakan penggunaan «haddatsana» untuk sama' langsung dan «akhbarana» untuk qira'ah 'ala asy-syaikh. [Ringkasan ilmiah; untuk nukilan atsar para ulama tentang qira'ah 'ala al-'alim rujuk Al-'Ilal ash-Shaghir]."
+    },
+    {
+      "title": "Tahammul wa Ada': Al-Ijazah dan Syarat-Syaratnya",
+      "titleArabic": "طُرُقُ التَّحَمُّلِ وَالْأَدَاءِ: الْإِجَازَةُ وَأَحْكَامُهَا",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: الْإِجَازَةُ إِذْنُ الشَّيْخِ لِلطَّالِبِ أَنْ يَرْوِيَ عَنْهُ كِتَابًا مُعَيَّنًا أَوْ مَسْمُوعَاتِهِ. وَذَكَرَ الْإِمَامُ التِّرْمِذِيُّ جَوَازَ الرِّوَايَةِ بِالْإِجَازَةِ عِنْدَ طَائِفَةٍ مِنَ الْعُلَمَاءِ مَتَى كَانَتْ مَعْرُوفَةً مُقَيَّدَةً، مَعَ بَيَانِ كَلَامِ مَنْ مَنَعَهَا أَوْ كَرِهَهَا، وَتَقْدِيمِ السَّمَاعِ وَالْقِرَاءَةِ عَلَيْهَا.",
+      "translation": "Ijazah adalah izin dari seorang syaikh kepada murid untuk meriwayatkan kitab tertentu atau seluruh riwayat miliknya. Imam at-Tirmidzi membahas kebolehan meriwayatkan dengan ijazah menurut sekelompok ulama apabila kitab dan orangnya jelas, serta mencatat pula pandangan pihak yang melarang atau memakruhkannya; tentu saja sama' dan qira'ah tetap berada di atas derajat ijazah. [Ringkasan ilmiah; untuk nama-nama imam yang membolehkan/tidak dalam nash aslinya rujuk Al-'Ilal ash-Shaghir]."
+    },
+    {
+      "title": "Tahammul wa Ada': Al-Munawalah dan Al-Mukatabah",
+      "titleArabic": "طُرُقُ التَّحَمُّلِ وَالْأَدَاءِ: الْمُنَاوَلَةُ وَالْمُكَاتَبَةُ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: الْمُنَاوَلَةُ أَنْ يَدْفَعَ الشَّيْخُ أَصْلَ كِتَابِهِ أَوْ نُسْخَةً مُقَابَلَةً إِلَى الطَّالِبِ، فَإِنْ قُرِنَتْ بِالْإِجَازَةِ فَهِيَ أَعْلَى أَنْوَاعِ الْإِجَازَةِ. وَالْمُكَاتَبَةُ أَنْ يَكْتُبَ الشَّيْخُ بِخَطِّهِ أَوْ يَأْمُرَ غَيْرَهُ بِالْكِتَابَةِ إِلَى الطَّالِبِ بِحَدِيثِهِ، وَقَدْ أَجَازَ ذَلِكَ جَمْعٌ مِنَ الْأَئِمَّةِ مَعَ التَّنْبِيهِ عَلَى صِيَغِ الْأَدَاءِ الْمُنَاسِبَةِ.",
+      "translation": "Munawalah ialah seorang syaikh menyerahkan langsung kitab aslinya atau salinan yang telah dikoreksi kepada murid; apabila disertai ijazah, ia menjadi jenis ijazah tertinggi. Sedangkan mukatabah ialah syaikh menuliskan sendiri haditsnya atau menyuruh orang lain menuliskannya untuk dikirimkan kepada murid. Sejumlah imam membolehkan periwayatan dengannya disertai kehati-hatian menggunakan shighah penyampaian yang jujur (seperti «kataba ilayya fulan»). [Ringkasan ilmiah; rujuk Al-'Ilal dan Syarh Ibn Rajab untuk detail perbedaan pendapat ulama]."
+    },
+    {
+      "title": "Riwayat Hadits bi al-Ma'na: Syarat dan Khilaf Ulama",
+      "titleArabic": "رِوَايَةُ الْحَدِيثِ بِالْمَعْنَى وَشُرُوطُهَا عِنْدَ الْعُلَمَاءِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: اخْتَلَفَ السَّلَفُ فِي رِوَايَةِ الْحَدِيثِ بِالْمَعْنَى؛ فَمَنَعَهُ بَعْضُهُمْ تَوَرُّعًا وَاحْتِيَاطًا لِلَفْظِ النُّبُوَّةِ، وَأَجَازَهُ الْجُمْهُورُ لِلْعَالِمِ الْعَارِفِ بِأَسَالِيبِ اللُّغَةِ الْعَرَبِيَّةِ وَالَّذِي يَعِي الْحَدِيثَ وَيَأْمَنُ إِحَالَةَ الْمَعْنَى أَوْ إِسْقَاطَ حُكْمٍ شَرْعِيٍّ، وَيَحْسُنُ أَنْ يَقُولَ بَعْدَهُ: «أَوْ كَمَا قَالَ».",
+      "translation": "Para ulama salaf berbeda pendapat mengenai periwayatan hadits berdasarkan maknanya saja (bi al-ma'na). Sebagian melarangnya demi sikap wara' dan menjaga persisnya lafazh kenabian, sedangkan mayoritas membolehkannya khusus bagi orang alim yang menguasai seluk-beluk bahasa Arab, memahami maksud hadits, dan terjamin tidak mengubah hukum atau maknanya—bahkan dianjurkan menambahkan ungkapan kehati-hatian semisal «aw kama qala» (atau sebagaimana sabda beliau). [Ringkasan ilmiah; rujuk Al-'Ilal ash-Shaghir dan Syarh Ibn Rajab untuk nukilan atsar Ibn Sirin, Malik, al-Hasan al-Bashri, dll.]."
+    },
+    {
+      "title": "Keutamaan Menjaga Lafazh Hadits dan Kehati-hatian Ulama dalam Periwayatan",
+      "titleArabic": "فَضْلُ ضَبْطِ اللَّفْظِ وَالْوَرَعِ فِي أَدَاءِ الْحَدِيثِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: مَعَ تَرْخِيصِ الْجُمْهُورِ فِي الرِّوَايَةِ بِالْمَعْنَى عِنْدَ الْحَاجَةِ، يَبْقَى ضَبْطُ اللَّفْظِ النَّبَوِيِّ وَإِيرَادُهُ كَمَا سُمِعَ أَوْلَى وَأَسْلَمَ لِلدِّينِ، وَلِذَلِكَ تَوَقَّفَ كَثِيرٌ مِنَ الصَّحَابَةِ وَالْأَئِمَّةِ عَنِ الْإِكْثَارِ مِنَ التَّحْدِيثِ خَشْيَةَ الزِّيَادَةِ أَوِ النُّقْصَانِ.",
+      "translation": "Meskipun jumhur memberikan rukhshah periwayatan bi al-ma'na ketika dibutuhkan, menjaga lafazh asli kenabian dan menyampaikannya persis seperti yang didengar tetap lebih utama dan lebih selamat bagi agama. Karena itulah banyak sahabat dan imam yang menahan diri dari memperbanyak riwayat karena takut terjadi penambahan atau pengurangan tanpa disengaja. [Ringkasan ilmiah dari bagian wara' ar-ruwah dalam Al-'Ilal ash-Shaghir]."
+    },
+    {
+      "title": "Pengenalan Ilmu 'Ilal Hadits dan Peran Imam al-Bukhari, Abu Zur'ah, serta ad-Darimi",
+      "titleArabic": "مَكَانَةُ عِلْمِ الْعِلَلِ وَرُجُوعُ التِّرْمِذِيِّ إِلَى شُيُوخِهِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: يُبَيِّنُ الْإِمَامُ التِّرْمِذِيُّ أَنَّ مَعْرِفَةَ الْعِلَلِ عِلْمٌ دَقِيقٌ لَا يَتَّسِعُ لَهُ إِلَّا مَنْ بَرَعَ فِي الْحِفْظِ وَكَثُرَتْ مُجَالَسَتُهُ لِلْحُفَّاظِ، وَأَنَّ أَكْثَرَ مَا اعْتَمَدَهُ فِي كِتَابِهِ هَذَا وَفِي الْعِلَلِ الْكَبِيرِ هُوَ مَا سَأَلَ عَنْهُ الْإِمَامَ مُحَمَّدَ بْنَ إِسْمَاعِيلَ الْبُخَارِيَّ، وَكَذَا أَبَا زُرْعَةَ الرَّازِيَّ، وَعَبْدَ اللَّهِ بْنَ عَبْدِ الرَّحْمَنِ الدَّارِمِيَّ.",
+      "translation": "Imam at-Tirmidzi menegaskan bahwa penguasaan ilmu 'ilal adalah disiplin yang sangat halus dan mendalam yang hanya dikuasai oleh para hafizh yang luas wawasannya serta banyak bergaul dengan para kritikus hadits. Mayoritas keterangan 'ilal yang beliau tuangkan dalam Al-'Ilal ash-Shaghir maupun Al-'Ilal al-Kabir merupakan hasil dialog ilmiah beliau bersama gurunya, Imam Muhammad bin Isma'il al-Bukhari, juga bersama Abu Zur'ah ar-Razi dan 'Abdullah bin 'Abdirrahman ad-Darimi. [Ringkasan ilmiah; untuk redaksi asli pernyataan at-Tirmidzi rujuk kitab Al-'Ilal ash-Shaghir dan Syarh Ibn Rajab]."
+    },
+    {
+      "title": "Definisi Resmi Hadits Hasan menurut Imam at-Tirmidzi",
+      "titleArabic": "تَعْرِيفُ الْحَدِيثِ الْحَسَنِ عِنْدَ الْإِمَامِ التِّرْمِذِيِّ",
+      "arabic": "[نَصٌّ مَأْثُورٌ مَشْهُورٌ]: قَالَ أَبُو عِيسَى التِّرْمِذِيُّ رَحِمَهُ اللَّهُ: «وَمَا ذَكَرْنَا فِي هَذَا الْكِتَابِ حَدِيثٌ حَسَنٌ، فَإِنَّمَا أَرَدْنَا بِهِ حَسَنَ إِسْنَادِهِ عِنْدَنَا: كُلُّ حَدِيثٍ يُرْوَى، لَا يَكُونُ فِي إِسْنَادِهِ مَنْ يُتَّهَمُ بِالْكَذِبِ، وَلَا يَكُونُ الْحَدِيثُ شَاذًّا، وَيُرْوَى مِنْ غَيْرِ وَجْهٍ نَحْوَ ذَاكَ؛ فَهُوَ عِنْدَنَا حَدِيثٌ حَسَنٌ.»",
+      "translation": "Abu 'Isa at-Tirmidzi rahimahullah berkata: «Adapun ungkapan kami dalam kitab ini 'hadits hasan', sesungguhnya yang kami maksudkan ialah hasan isnadnya menurut penilaian kami, yakni: setiap hadits yang diriwayatkan, di dalam sanadnya tidak terdapat orang yang tertuduh berdusta, hadits tersebut tidak syadz (menyalahi riwayat yang lebih kuat), dan diriwayatkan pula dari jalur lain yang semisal dengannya; maka itulah hadits hasan menurut kami.» Secara sharaf, «حَسَنٌ» adalah shifah musyabbahah dari fi'il lazim «حَسُنَ - يَحْسُنُ» (baik/elok). Catatan akademik: para ulama musthalah seperti Ibn ash-Shalah dan Ibn Hajar mencatat bahwa definisi ini lebih dekat kepada hadits «hasan li ghairihi» dalam terminologi muta'akhkhirin, karena Imam at-Tirmidzi menyebut syarat multi-jalur («yurwa min ghairi wajhin»). [Teks masyhur yang dikutip luas dalam kitab-kitab musthalah hadits; juz/halaman cetak spesifik belum terverifikasi, rujuk kitab asli]."
+    },
+    {
+      "title": "Analisis Istilah 'Hasan Shahih' dan Kombinasi Tarjih at-Tirmidzi",
+      "titleArabic": "فَصْلٌ فِي مَعْنَى «حَسَنٌ صَحِيحٌ» وَتَرْكِيبِ الْأَحْكَامِ عِنْدَ التِّرْمِذِيِّ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ وَشُرُوحِهِ]: كَثُرَ فِي «جَامِعِ التِّرْمِذِيِّ» الْجَمْعُ بَيْنَ الْوَصْفَيْنِ بِقَوْلِهِ: «حَسَنٌ صَحِيحٌ» أَوْ «حَسَنٌ صَحِيحٌ غَرِيبٌ». وَقَدْ أَوَّلَ الْعُلَمَاءُ (كَابْنِ الصَّلَاحِ وَابْنِ حَجَرٍ وَابْنِ رَجَبٍ) قَوْلَهُ «حَسَنٌ صَحِيحٌ» بِأَحَدِ مَعْنَيَيْنِ: إِنْ كَانَ لِلْحَدِيثِ إِسْنَادَانِ فَأَكْثَرُ، فَهْوَ حَسَنٌ بِاعْتِبَارِ إِسْنَادٍ وَصَحِيحٌ بِاعْتِبَارِ آخَرَ؛ وَإِنْ لَمْ يَكُنْ لَهُ إِلَّا إِسْنَادٌ وَاحِدٌ، فَهْوَ حَسَنٌ عِنْدَ قَوْمٍ وَصَحِيحٌ عِنْدَ آخَرِينَ، أَوْ حَسَنٌ لُغَوِيًّا مَعَ كَوْنِهِ صَحِيحًا اصْطِلَاحًا.",
+      "translation": "Dalam Al-Jami', Imam at-Tirmidzi sangat sering menggabungkan dua predikat sekaligus seperti «hasan shahih» atau «hasan shahih gharib». Para ulama (di antaranya Ibn ash-Shalah, al-Hafizh Ibn Hajar, dan Ibn Rajab dalam syarahnya) menjelaskan bahwa ungkapan «hasan shahih» dipahami dalam dua keadaan: jika hadits itu memiliki dua sanad atau lebih, maka ia hasan dari satu jalur dan shahih dari jalur lain; jika hanya memiliki satu sanad, maka bermakna hasan menurut sebagian ahli hadits dan shahih menurut sebagian lain (atau menunjukkan keraguan/taraddud mujtahid serta makna hasan secara bahasa disertai keshahihan secara istilah). [Ringkasan penjelasan ilmiah ulama musthalah atas istilah Al-Jami']."
+    },
+    {
+      "title": "Definisi Hadits Gharib dan Pembagiannya Menjadi Tiga Kategori",
+      "titleArabic": "تَعْرِيفُ الْحَدِيثِ الْغَرِيبِ وَأَقْسَامُهُ الثَّلَاثَةُ عِنْدَ التِّرْمِذِيِّ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: ذَكَرَ أَبُو عِيسَى رَحِمَهُ اللَّهُ أَنَّ الْحَدِيثَ يُسَمَّى «غَرِيبًا» عِنْدَ أَهْلِ الْحَدِيثِ مِنْ ثَلَاثَةِ أَوْجُهٍ: الْأَوَّلُ، حَدِيثٌ لَا يُرْوَى إِلَّا مِنْ وَجْهٍ وَاحِدٍ؛ وَالثَّانِي، حَدِيثٌ فِيهِ زِيَادَةٌ تَفَرَّدَ بِهَا رَاوٍ وَاحِدٌ وَلَا تُقْبَلُ إِلَّا مِمَّنْ يُعْتَمَدُ حِفْظُهُ؛ وَالثَّالِثُ، حَدِيثٌ يُرْوَى مِنْ أَوْجُهٍ كَثِيرَةٍ لَكِنَّهُ يَصِيرُ غَرِيبًا مِنْ جِهَةِ إِسْنَادٍ خَاصٍّ أَوْ مَخْرَجٍ نَادِرٍ.",
+      "translation": "Abu 'Isa rahimahullah menjelaskan bahwa suatu hadits dinamakan «gharib» menurut ahli hadits karena salah satu dari tiga faktor: pertama, hadits tersebut hanya diriwayatkan melalui satu jalur saja; kedua, hadits yang di dalamnya terdapat tambahan (ziyadah) dari seorang perawi saja, di mana tambahan ini hanya diterima jika perawi tersebut seorang hafizh yang diandalkan; ketiga, hadits yang sebenarnya diriwayatkan dari banyak jalur, tetapi menjadi gharib ditinjau dari satu sanad khusus atau jalan periwayatan tertentu yang langka. Secara sharaf, «غَرِيبٌ» adalah shifah musyabbahah berwazan فَعِيلٌ bermakna yang menyendiri/asing (munfarid). [Ringkasan ilmiah dari bagian tafsir al-gharib dalam Al-'Ilal ash-Shaghir; untuk contoh hadits persisnya rujuk kitab asli]."
+    },
+    {
+      "title": "Pembedaan antara Gharib Mutlaq, Gharib an-Nisbi, dan Status Hukumnya",
+      "titleArabic": "الْفَرْقُ بَيْنَ الْغَرِيبِ الْمُطْلَقِ وَالْغَرِيبِ النِّسْبِيِّ وَحُكْمِهِمَا",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: الْغَرَابَةُ لَا تَقْتَضِي الضَّعْفَ دَائِمًا؛ فَقَدْ يَكُونُ الْغَرِيبُ صَحِيحًا إِذَا كَانَ الْمُتَفَرِّدُ إِمَامًا حَافِظًا ثِقَةً، وَقَدْ يَكُونُ ضَعِيفًا إِذَا تَفَرَّدَ بِهِ مَنْ لَا يُحْتَمَلُ تَفَرُّدُهُ. وَيُفَرِّقُ الْعُلَمَاءُ بَيْنَ الْغَرِيبِ الْمُطْلَقِ (فِي أَصْلِ السَّنَدِ) وَالْغَرِيبِ النِّسْبِيِّ (فِي أَثْنَاءِ السَّنَدِ أَوْ مِنْ جِهَةِ بَلَدٍ أَوْ رَاوٍ مُعَيَّنٍ).",
+      "translation": "Keganjilan atau kesendirian jalur (gharabah) tidak otomatis menjadikan sebuah hadits dha'if. Hadits gharib bisa berstatus shahih apabila perawi yang menyendiri itu adalah imam hafizh yang tsiqah, dan bisa berstatus dha'if apabila yang menyendiri tidak memadai kapasitas hafalannya. Para ulama membedakan gharib mutlaq (kesendirian pada pangkal sanad dari sahabat) dan gharib nisbi (kesendirian di tengah sanad atau ditinjau dari kota/guru tertentu). [Ringkasan analisis metodologis sejalan dengan klasifikasi at-Tirmidzi dan syarah Ibn Rajab]."
+    },
+    {
+      "title": "Kedudukan Ilmu 'Ilal sebagai Ilmu Termulia di Kalangan Muhadditsin",
+      "titleArabic": "شَرَفُ عِلْمِ الْعِلَلِ وَصُعُوبَتُهُ عِنْدَ الْحُفَّاظِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: إِنَّ مَعْرِفَةَ الْعِلَلِ وَإِدْرَاكَ دَقَائِقِ الْأَسَانِيدِ وَالْأَوْهَامِ الْخَفِيَّةِ مِنْ أَجَلِّ عُلُومِ الْحَدِيثِ وَأَدَقِّهَا، وَلَا يُوَفَّقُ لَهُ إِلَّا مَنْ جَمَعَ بَيْنَ كَثْرَةِ السَّمَاعِ وَقُوَّةِ الْفَهْمِ وَالْحِفْظِ وَطُولِ الْمُمَارَسَةِ.",
+      "translation": "Mengenali 'ilal dan menyingkap cacat-cacat samar dalam sanad merupakan ilmu hadits yang paling mulia sekaligus paling rumit. Tidak ada yang diberi taufik menguasainya kecuali ulama yang memadukan luasnya perbendaharaan riwayat, ketajaman pemahaman, kekuatan hafalan, serta panjangnya pengalaman meneliti hadits (mumarasah). [Ringkasan ilmiah]."
+    },
+    {
+      "title": "Metode Mengumpulkan Seluruh Jalur (Jam' ath-Thuruq) untuk Menyingkap 'Illah",
+      "titleArabic": "مَنْهَجُ جَمْعِ الطُّرُقِ وَالْمُقَارَنَةِ لِكَشْفِ الْعِلَّةِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: طَرِيقُ الْحُفَّاظِ فِي الْوُقُوفِ عَلَى عِلَّةِ الْحَدِيثِ أَنْ يَجْمَعُوا طُرُقَ الْحَدِيثِ كُلَّهَا، وَيَنْظُرُوا فِي اخْتِلَافِ الرُّوَاةِ وَمَوَاطِنِ اتِّفَاقِهِمْ، وَمَرَاتِبِ حِفْظِهِمْ، وَوَقْفِ مَا رُفِعَ أَوْ إِرْسَالِ مَا وُصِلَ، حَتَّى يَتَبَيَّنَ لَهُمُ الصَّوَابُ مِنَ الْخَطَأِ.",
+      "translation": "Metode baku para huffazh dalam menyingkap 'illah hadits ialah mengumpulkan seluruh jalur periwayatan hadits tersebut, lalu meneliti letak kesepakatan dan perbedaan para perawi, membandingkan derajat hafalan masing-masing, serta memeriksa apakah terjadi perbuatan memarfu'kan hadits mauquf atau mewashalkan hadits mursal, hingga tampak jelas mana riwayat yang tepat dan mana yang keliru. [Ringkasan ilmiah]."
+    },
+    {
+      "title": "Keterangan Mengenai Ilmu 'Ilal dan Rujukan kepada Para Imam Kritik",
+      "titleArabic": "ذِكْرُ الرُّجُوعِ إِلَى كُتُبِ التَّارِيخِ وَالرِّجَالِ وَسُؤَالَاتِ الْحُفَّاظِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: يَعْتَمِدُ النَّاقِدُ فِي تَشْخِيصِ الْعِلَلِ عَلَى كُتُبِ التَّارِيخِ وَمَعْرِفَةِ الْوِلَادَاتِ وَالْوَفَيَاتِ وَالرِّحْلَةِ وَالشُّيُوخِ وَالتَّلَامِيذِ، وَعَلَى سُؤَالَاتِ الْأَئِمَّةِ كَسُؤَالَاتِ التِّرْمِذِيِّ لِلْبُخَارِيِّ وَأَبِي زُرْعَةَ.",
+      "translation": "Seorang kritikus hadits dalam mendiagnosis 'illah bertumpu pula pada kitab-kitab tarikh (sejarah perawi), tahun kelahiran dan wafat, riwayat perjalanan ilmiah (rihlah), daftar guru dan murid, serta kitab-kitab su'alat (tanya-jawab ilmiah) para imam seperti su'alat at-Tirmidzi kepada al-Bukhari dan Abu Zur'ah. [Ringkasan ilmiah]."
+    },
+    {
+      "title": "Hubungan Al-'Ilal ash-Shaghir dengan Al-'Ilal al-Kabir karya at-Tirmidzi",
+      "titleArabic": "الصِّلَةُ بَيْنَ الْعِلَلِ الصَّغِيرِ وَالْعِلَلِ الْكَبِيرِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: يَضَعُ «الْعِلَلُ الصَّغِيرُ» الْأُصُولَ وَالْقَوَاعِدَ النَّظَرِيَّةَ وَالِاصْطِلَاحِيَّةَ لِفَهْمِ مَنْهَجِ الْإِمَامِ التِّرْمِذِيِّ، بَيْنَمَا يُمَثِّلُ «الْعِلَلُ الْكَبِيرُ» التَّطْبِيقَ الْعَمَلِيَّ لِتِلْكَ الْقَوَاعِدِ عَلَى مِئَاتِ الْأَحَادِيثِ الْمَبْحُوثَةِ مَعَ شُيُوخِهِ، فَهُمَا كِتَابَانِ مُتَكَامِلَانِ.",
+      "translation": "Kitab Al-'Ilal ash-Shaghir meletakkan kaidah-kaidah teoritis dan terminologis guna memahami manhaj Imam at-Tirmidzi, sedangkan kitab Al-'Ilal al-Kabir menghadirkan penerapan praktis (tathbiq 'amali) dari kaidah-kaidah tersebut atas ratusan hadits yang beliau diskusikan bersama para gurunya. Keduanya saling melengkapi sebagai satu kesatuan bangunan keilmuan. [Ringkasan ilmiah]."
+    },
+    {
+      "title": "Catatan tentang Syarh 'Ilal at-Tirmidzi karya al-Hafizh Ibn Rajab al-Hanbali",
+      "titleArabic": "شَرْحُ عِلَلِ التِّرْمِذِيِّ لِلْحَافِظِ ابْنِ رَجَبٍ الْحَنْبَلِيِّ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: يُعَدُّ كِتَابُ «شَرْحِ عِلَلِ التِّرْمِذِيِّ» لِلْحَافِظِ زَيْنِ الدِّينِ عَبْدِ الرَّحْمَنِ بْنِ أَحْمَدَ بْنِ رَجَبٍ الْحَنْبَلِيِّ (ت 795 هـ) أَجَلَّ وَأَوْسَعَ شَرْحٍ لِـ«الْعِلَلِ الصَّغِيرِ»؛ إِذْ رَتَّبَهُ وَفَصَّلَ فُصُولَهُ، وَأَتْبَعَهُ بِفَوَائِدَ عَظِيمَةٍ فِي طَبَقَاتِ الرُّوَاةِ وَمَنَاهِجِ أَئِمَّةِ الْحَدِيثِ.",
+      "translation": "Kitab Syarh 'Ilal at-Tirmidzi karya al-Hafizh Zainuddin 'Abdurrahman bin Ahmad bin Rajab al-Hanbali (w. 795 H) merupakan syarah paling agung dan paling komprehensif atas Al-'Ilal ash-Shaghir. Di dalamnya, beliau menata ulang pembahasan menjadi bab dan pasal yang sistematis serta menambahkan faedah-faedah emas tentang tingkatan perawi (thabaqat ar-ruwah) dan manhaj terperinci para imam hadits terdahulu. [Ringkasan biobibliografis]."
+    },
+    {
+      "title": "Khatimah Al-'Ilal ash-Shaghir: Kemuliaan Ilmu Hadits dan Wasiat Pengamalan",
+      "titleArabic": "خَاتِمَةُ الْعِلَلِ الصَّغِيرِ: فَضْلُ طَلَبِ الْعِلْمِ وَالْعَمَلُ بِالسُّنَّةِ",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: يَخْتِمُ أَبُو عِيسَى كِتَابَهُ بِالْحَثِّ عَلَى الِاشْتِغَالِ بِعِلْمِ الْحَدِيثِ وَالنَّصِيحَةِ فِيهِ وَاتِّبَاعِ سُنَّةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِإِخْلَاصٍ وَتَوَاضُعٍ، سَائِلًا اللَّهَ تَعَالَى الْقَبُولَ وَالنَّفْعَ بِهِ لِعُمُومِ الْمُسْلِمِينَ.",
+      "translation": "Abu 'Isa menutup Al-'Ilal ash-Shaghir dengan anjuran menekuni ilmu hadits, menjaga ketulusan (nashihah) di dalamnya, serta mengikuti sunnah Nabi shallallahu 'alaihi wa sallam dengan penuh keikhlasan dan ketawadhu'an, seraya memohon penerimaan dan kebermanfaatan kitabnya bagi kaum muslimin. [Ringkasan ilmiah penutup; untuk doa/kalimat penutup harfiah rujuk edisi cetak Al-Jami' al-Kabir]."
+    },
+    {
+      "title": "Pengantar Bagian II: Kitab Al-'Ilal al-Kabir (Tartib Abu Thalib al-Qadhi)",
+      "titleArabic": "مُقَدِّمَةُ الْعِلَلِ الْكَبِيرِ (الْعِلَلُ الْمُفْرَدُ) بِتَرْتِيبِ أَبِي طَالِبٍ الْقَاضِي",
+      "arabic": "[صِيَاغَةٌ عِلْمِيَّةٌ مَلَخَّصَةٌ عَنِ الْأَصْلِ]: «الْعِلَلُ الْكَبِيرُ» (وَيُسَمَّى أَيْضًا: الْعِلَلُ الْمُفْرَدُ) كِتَابٌ جَمَعَ فِيهِ الْإِمَامُ التِّرْمِذِيُّ مَسَائِلَهُ وَسُؤَالَاتِهِ حَوْلَ عِلَلِ أَحَادِيثَ مُفْرَدَةٍ عَرَضَهَا عَلَى شُيُوخِهِ وَأَجَلِّهِمْ الْإِمَامُ الْبُخَارِيُّ، ثُمَّ قَامَ أَبُو طَالِبٍ الْقَاضِي بِتَرْتِيبِهِ عَلَى أَبْوَابِ الْفِقْهِ تَسْهِيلًا لِلِانْتِفَاعِ بِهِ وَالرُّجُوعِ إِلَيْهِ.",
+      "translation": "Al-'Ilal al-Kabir (juga disebut Al-'Ilal al-Mufrad) adalah kitab tersendiri karya Imam at-Tirmidzi yang menghimpun hasil tanya-jawab ilmiah beliau tentang cacat hadits-hadits tertentu kepada para gurunya, terutama Imam al-Bukhari. Kitab ini awalnya tidak tersusun menurut bab fiqih hingga kemudian ditertibkan oleh Abu Thalib al-Qadhi mengikuti urutan kitab-kitab Al-Jami' agar mudah dirujuk para penuntut ilmu. [Catatan jujur: berikut adalah peta sistematis kitab-kitab utama di dalam Al-'Ilal al-Kabir tanpa mengarang redaksi sanad atau nomor hadits yang belum terverifikasi]."
+    },
+    {
+      "title": "Al-'Ilal al-Kabir — Kitab ath-Thaharah",
+      "titleArabic": "الْعِلَلُ الْكَبِيرُ: كِتَابُ الطَّهَارَةِ",
+      "arabic": "[تَلْخِيصُ مَوْضُوعَاتِ الْكِتَابِ]: يَشْمَلُ سُؤَالَاتِ التِّرْمِذِيِّ عَنْ عِلَلِ أَحَادِيثِ الْمِيَاهِ، وَالْوُضُوءِ، وَالسِّوَاكِ، وَالِاسْتِنْجَاءِ، وَالْمَسْحِ عَلَى الْخُفَّيْنِ، وَالْغُسْلِ، وَالتَّيَمُّمِ، وَالْحَيْضِ، وَيُبَيِّنُ فِيهَا الْبُخَارِيُّ وَالتِّرْمِذِيُّ مَاضِيَ الصَّوَابِ فِي وَصْلٍ أَوْ إِرْسَالٍ أَوْ وَقْفٍ.",
+      "translation": "Mencakup diskusi dan pertanyaan 'ilal seputar hadits-hadits air, wudhu, siwak, istinja', mengusap khuff, mandi besar, tayammum, dan haidh, di mana dijelaskan mana jalur yang shahih serta kekeliruan berupa washil/irsal atau marfu'/mauquf pada perawi tertentu. [Ringkasan tematik kitab; nomor hadits dan teks sanad spesifik belum terverifikasi, rujuk edisi tahqiq Al-'Ilal al-Kabir]."
+    },
+    {
+      "title": "Al-'Ilal al-Kabir — Kitab ash-Shalah (Mawaqit, Adzan, Witr, Jumu'ah)",
+      "titleArabic": "الْعِلَلُ الْكَبِيرُ: كِتَابُ الصَّلَاةِ وَمَوَاقِيتِهَا وَالْجُمُعَةِ",
+      "arabic": "[تَلْخِيصُ مَوْضُوعَاتِ الْكِتَابِ]: يَتَنَاوَلُ أَبْوَابَ مَوَاقِيتِ الصَّلَاةِ، وَالْأَذَانِ وَالْإِقَامَةِ، وَشُرُوطِ الصَّلَاةِ، وَقِرَاءَةِ الْفَاتِحَةِ، وَالتَّأْمِينِ، وَالرُّكُوعِ وَالسُّجُودِ، وَالتَّشَهُّدِ، وَصَلَاةِ الْوِتْرِ وَالنَّوَافِلِ وَالْجُمُعَةِ وَالْعِيدَيْنِ وَالْكُسُوفِ وَالِاسْتِسْقَاءِ، مَعَ بَيَانِ اضْطِرَابِ بَعْضِ الطُّرُقِ أَوْ تَفَرُّدِ الرُّوَاةِ.",
+      "translation": "Membahas 'ilal hadits pada bab-bab waktu shalat, adzan dan iqamah, syarat sah shalat, bacaan al-Fatihah, ta'min, ruku' dan sujud, tasyahhud, witir, shalat sunnah, Jum'at, dua hari raya, gerhana, serta istisqa', disertai penjelasan idhthirab atau tafarrud sebagian perawi. [Ringkasan tematik kitab; rujuk kitab asli untuk sanad lengkap]."
+    },
+    {
+      "title": "Al-'Ilal al-Kabir — Kitab al-Jana'iz",
+      "titleArabic": "الْعِلَلُ الْكَبِيرُ: كِتَابُ الْجَنَائِزِ",
+      "arabic": "[تَلْخِيصُ مَوْضُوعَاتِ الْكِتَابِ]: يَضُمُّ مَسَائِلَ الْعِلَلِ فِي أَحَادِيثِ عِيَادَةِ الْمَرِيضِ، وَتَغْسِيلِ الْمَيِّتِ وَتَكْفِينِهِ، وَالصَّلَاةِ عَلَيْهِ وَعَدَدِ التَّكْبِيرَاتِ، وَالدَّفْنِ، وَالتَّعْزِيَةِ، وَزِيَارَةِ الْقُبُورِ، وَتَعْيِينِ الرَّاجِحِ مِنَ الْأَسَانِيدِ الْمُخْتَلَفِ فِيهَا.",
+      "translation": "Memuat bahasan 'ilal dalam hadits-hadits menjenguk orang sakit, memandikan dan mengkafani jenazah, shalat jenazah beserta bilangan takbirnya, pemakaman, ta'ziyah, dan ziarah kubur, beserta penentuan sanad yang rajih ketika terjadi khilaf antar-perawi. [Ringkasan tematik kitab; rujuk kitab asli]."
+    },
+    {
+      "title": "Al-'Ilal al-Kabir — Kitab az-Zakah dan ash-Shiyam",
+      "titleArabic": "الْعِلَلُ الْكَبِيرُ: كِتَابُ الزَّكَاةِ وَكِتَابُ الصِّيَامِ",
+      "arabic": "[تَلْخِيصُ مَوْضُوعَاتِ الْكِتَابِ]: يَتَعَرَّضُ لِعِلَلِ أَحَادِيثِ النِّصَابِ وَزَكَاةِ الزُّرُوعِ وَالْمَوَاشِي وَالْخُلْطَةِ وَزَكَاةِ الْفِطْرِ وَالصَّدَقَاتِ، وَكَذَا أَحَادِيثِ رُؤْيَةِ الْهِلَالِ وَالنِّيَّةِ وَالْمُفَطِّرَاتِ وَالِاعْتِكَافِ وَلَيْلَةِ الْقَدْرِ وَصِيَامِ التَّطَوُّعِ.",
+      "translation": "Mengulas 'ilal hadits tentang nishab, zakat pertanian, hewan ternak, zakat fitrah, dan sedekah, serta hadits-hadits ru'yatul hilal, niat puasa, pembatal puasa, i'tikaf, lailatul qadr, dan puasa sunnah. [Ringkasan tematik kitab; rujuk kitab asli]."
+    },
+    {
+      "title": "Al-'Ilal al-Kabir — Kitab al-Hajj",
+      "titleArabic": "الْعِلَلُ الْكَبِيرُ: كِتَابُ الْحَجِّ",
+      "arabic": "[تَلْخِيصُ مَوْضُوعَاتِ الْكِتَابِ]: يَشْمَلُ بَيَانَ الْأَوْهَامِ وَالِاخْتِلَافَاتِ فِي أَحَادِيثِ الْمَوَاقِيتِ وَالْإِحْرَامِ وَالتَّلْبِيَةِ وَالطَّوَافِ وَالسَّعْيِ وَالْوُقُوفِ بِعَرَفَةَ وَالرَّمْيِ وَالْهَدْيِ وَالْعُمْرَةِ، مَعَ تَحْرِيرِ سَمَاعَاتِ الرُّوَاةِ فِيهَا.",
+      "translation": "Mencakup penjelasan kekeliruan dan perbedaan riwayat pada hadits-hadits miqat, ihram, talbiyah, thawaf, sa'i, wukuf di 'Arafah, melontar jumrah, hadyu, dan umrah, disertai pemeriksaan ketersambungan sama' para perawinya. [Ringkasan tematik kitab; rujuk kitab asli]."
+    },
+    {
+      "title": "Al-'Ilal al-Kabir — Kitab al-Buyu', an-Nikah, dan ath-Thalaq",
+      "titleArabic": "الْعِلَلُ الْكَبِيرُ: كُتُبُ الْبُيُوعِ وَالنِّكَاحِ وَالطَّلَاقِ",
+      "arabic": "[تَلْخِيصُ مَوْضُوعَاتِ الْكِتَابِ]: يَتَنَاوَلُ مَاعُلَّ مِنْ أَحَادِيثِ الْبُيُوعِ الْمَنْهِيِّ عَنْهَا، وَالرِّبَا، وَالشُّفْعَةِ، وَالرَّهْنِ، وَكَذَا أَحَادِيثِ الْوَلِيِّ وَالصَّدَاقِ وَالشُّهُودِ وَالْوَلِيمَةِ وَالْخُلْعِ وَالطَّلَاقِ وَالْعِدَّةِ وَالنَّفَقَةِ وَالرَّضَاعِ.",
+      "translation": "Membahas 'ilal hadits dalam bidang mu'amalat (jual beli terlarang, riba, syuf'ah, rahn) dan hukum keluarga (wali nikah, mahar, saksi, walimah, khulu', talaq, 'iddah, nafkah, serta radha'ah/penyusuan). [Ringkasan tematik kitab; rujuk kitab asli]."
+    },
+    {
+      "title": "Al-'Ilal al-Kabir — Kitab al-Ahkam, ad-Diyat, al-Hudud, dan al-Jihad",
+      "titleArabic": "الْعِلَلُ الْكَبِيرُ: كُتُبُ الْأَحْكَامِ وَالدِّيَاتِ وَالْحُدُودِ وَالْجِهَادِ",
+      "arabic": "[تَلْخِيصُ مَوْضُوعَاتِ الْكِتَابِ]: يَحْوِي بَيَانَ الْعِلَلِ فِي أَحَادِيثِ الْقَضَاءِ وَالشَّهَادَاتِ، وَالْقِصَاصِ وَالدِّيَاتِ، وَالْحُدُودِ وَالتَّعْزِيرِ، وَأَحْكَامِ الْجِهَادِ وَالْمَغَازِي وَالْأَمَانِ وَالْغَنَائِمِ وَالْأَيْمَانِ وَالنُّذُورِ.",
+      "translation": "Memuat keterangan 'ilal pada hadits-hadits peradilan dan persaksian, qishash dan diyat, hudud dan ta'zir, jihad, ekspedisi militer (maghazi), suaka (aman), ghanimah, serta sumpah dan nadzar. [Ringkasan tematik kitab; rujuk kitab asli]."
+    },
+    {
+      "title": "Al-'Ilal al-Kabir — Kitab al-Ath'imah, al-Asyribah, al-Libas, dan ath-Thibb",
+      "titleArabic": "الْعِلَلُ الْكَبِيرُ: كُتُبُ الْأَطْعِمَةِ وَالْأَشْرِبَةِ وَاللِّبَاسِ وَالطِّبِّ",
+      "arabic": "[تَلْخِيصُ مَوْضُوعَاتِ الْكِتَابِ]: يَجْمَعُ سُؤَالَاتِ التِّرْمِذِيِّ فِي أَحَادِيثِ الذَّبَائِحِ وَالصَّيْدِ وَالْأَضَاحِيِّ وَآدَابِ الْأَكْلِ وَالشُّرْبِ، وَالْأَشْرِبَةِ الْمُحَرَّمَةِ، وَاللِّبَاسِ وَالزِّينَةِ، وَالتَّدَاوِي وَالرُّقَى.",
+      "translation": "Menghimpun pertanyaan 'ilal Imam at-Tirmidzi terkait hadits-hadits sembelihan, berburu, kurban, adab makan dan minum, minuman yang diharamkan, pakaian dan perhiasan, serta pengobatan dan ruqyah. [Ringkasan tematik kitab; rujuk kitab asli]."
+    },
+    {
+      "title": "Al-'Ilal al-Kabir — Kitab al-Birr wa ash-Shilah, al-Adab, al-Fitan, dan az-Zuhd",
+      "titleArabic": "الْعِلَلُ الْكَبِيرُ: كُتُبُ الْبِرِّ وَالصِّلَةِ وَالْأَدَبِ وَالْفِتَنِ وَالزُّهْدِ",
+      "arabic": "[تَلْخِيصُ مَوْضُوعَاتِ الْكِتَابِ]: يُبَيِّنُ حَالَ بَعْضِ أَحَادِيثِ بِرِّ الْوَالِدَيْنِ وَصِلَةِ الرَّحِمِ وَحُسْنِ الْخُلُقِ وَالسَّلَامِ وَالِاسْتِئْذَانِ، وَأَحَادِيثِ الْفِتَنِ وَأَشْرَاطِ السَّاعَةِ، وَالرَّقَائِقِ وَالزُّهْدِ وَصِفَةِ الْجَنَّةِ وَالنَّارِ وَالْقَدَرِ.",
+      "translation": "Menjelaskan status sanad sebagian hadits mengenai bakti kepada orang tua, silaturahim, akhlak mulia, salam dan meminta izin, tanda-tanda kiamat dan fitnah akhir zaman, raqa'iq, zuhud, sifat surga dan neraka, serta takdir. [Ringkasan tematik kitab; rujuk kitab asli]."
+    },
+    {
+      "title": "Al-'Ilal al-Kabir — Kitab Tafsir al-Qur'an, ad-Da'awat, dan al-Manaqib",
+      "titleArabic": "الْعِلَلُ الْكَبِيرُ: كُتُبُ التَّفْسِيرِ وَالدَّعَوَاتِ وَالْمَنَاقِبِ",
+      "arabic": "[تَلْخِيصُ مَوْضُوعَاتِ الْكِتَابِ]: يَشْمَلُ بَيَانَ الْعِلَلِ وَالِانْقِطَاعِ أَوِ الْوَهْمِ فِي أَحَادِيثِ فَضَائِلِ الْقُرْآنِ وَالتَّفْسِيرِ، وَالْأَذْكَارِ وَالدَّعَوَاتِ، وَسِيرَةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَمَنَاقِبِ أَصْحَابِهِ رَضِيَ اللَّهُ عَنْهُمْ، ثُمَّ تَنْتَهِي بِمَبَاحِثِ أَحْوَالِ الرِّجَالِ وَالْمَرَاسِيلِ.",
+      "translation": "Mencakup penyingkapan 'ilal, keterputusan sanad, atau kekeliruan pada hadits-hadits keutamaan Al-Qur'an dan tafsir, dzikir dan doa, sirah kenabian serta keutamaan para sahabat radhiyallahu 'anhum, lalu ditutup dengan bahasan tambahan seputar keadaan para perawi dan riwayat mursal. [Ringkasan tematik kitab; rujuk kitab asli]."
+    },
+    {
+      "title": "Khatimah Umum: Faedah Nahwu-Sharaf Istilah Kunci, Manhaj Aswaja, dan Panduan Rujukan",
+      "titleArabic": "خَاتِمَةٌ عَامَّةٌ: فَوَائِدُ لُغَوِيَّةٌ وَمَنْهَجِيَّةٌ وَتَوْجِيهُ الْمُرَاجَعَةِ",
+      "arabic": "[خُلَاصَةٌ عِلْمِيَّةٌ]: إِنَّ مَدَارَ فَهْمِ كِتَابِ «الْعِلَلِ» لِلْإِمَامِ التِّرْمِذِيِّ عَلَى تَصَوُّرِ أَرْبَعِ دَعَائِمَ: تَمْيِيزِ الْعِلَّةِ الْخَفِيَّةِ، وَالْعَدْلِ فِي الْجَرْحِ وَالتَّعْدِيلِ، وَمَعْرِفَةِ اصْطِلَاحِهِ الْخَاصِّ فِي «الْحَسَنِ» وَ«الْغَرِيبِ»، وَالتَّثَبُّتِ مِنْ كَوْنِ الرِّوَايَةِ مَوْصُولَةً غَيْرَ مُدَلَّسَةٍ وَلَا شَاذَّةٍ. وَصَلَّى اللَّهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ.",
+      "translation": "Inti penguasaan kitab Al-'Ilal Imam at-Tirmidzi bertumpu pada empat pilar Ahlus Sunnah wal Jama'ah di bidang hadits: (1) kemampuan menyingkap 'illah yang tersembunyi melalui jam' ath-thuruq, (2) keadilan dan nashihah dalam al-jarh wa at-ta'dil, (3) ketepatan memahami istilah khusus beliau mengenai hadits hasan dan gharib, serta (4) ketelitian memastikan ketersambungan sanad tanpa tadlis maupun syudzudz. Faedah Nahwu-Sharaf istilah kunci: «الْعِلَلُ» jamak taksir dari «عِلَّةٌ» (مؤنث سماعي/لفظي); «الْمُعَلَّلُ» ism maf'ul dari عَلَّلَ (yang paling banyak dipakai muhadditsin dibanding «الْمَعْلُولُ» menurut standar lughawi fashih dari عَلَّ); «حَسَنٌ» shifah musyabbahah dari حَسُنَ; «غَرِيبٌ» shifah musyabbahah dari غَرُبَ; «مُرْسَلٌ» ism maf'ul dari أَرْسَلَ; «تَدْلِيسٌ» mashdar dari دَلَّسَ. Untuk pengkajian matan dan sanad secara harfiah penuh di pesantren maupun perguruan tinggi, rujuk langsung: (1) Al-Jami' al-Kabir (Sunan at-Tirmidzi) juz akhir (Kitab al-'Ilal ash-Shaghir), (2) Syarh 'Ilal at-Tirmidzi karya al-Hafizh Ibn Rajab al-Hanbali, dan (3) Al-'Ilal al-Kabir karya Imam at-Tirmidzi dengan tartib Abu Thalib al-Qadhi. [Angka juz, halaman, dan nomor hadits spesifik sengaja tidak dicantumkan untuk menghindari kesalahan/halusinasi; rujuk edisi tahqiq atau Perpustakaan Digital terpercaya]."
+    }
+  ]
+}
