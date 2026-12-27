@@ -1,0 +1,153 @@
+{
+  "arabic": "فَتَحَ / فَتْحٌ",
+  "arabicHarokat": "فَتَحَ - يَفْتَحُ - فَتْحًا",
+  "latin": "fataha - yaftahu - fat-han",
+  "wordType": "fiil",
+  "wordTypeIndo": "Fi'il Tsulatsi Mujarrad Bab III (فَعَلَ - يَفْعَلُ); tanpa harakat (فتح) juga bisa dibaca sebagai Isim Mashdar (فَتْحٌ)",
+  "root": "ف - ت - ح",
+  "wazan": "فَعَلَ - يَفْعَلُ",
+  "page": "[angka/halaman spesifik belum terverifikasi, rujuk kitab asli/Perpus Digital pada bab huruf Fa']",
+  "referenceBook": "Kamus Al-Munawwir Arab-Indonesia Terlengkap (Krapyak)",
+  "referenceUrl": "https://archive.org/details/kamus-al-munawwir-arab-indonesia",
+  "tashrifBrief": {
+    "madhi": "فَتَحَ",
+    "mudhari": "يَفْتَحُ",
+    "mashdar": "فَتْحًا",
+    "fail": "فَاتِحٌ",
+    "maful": "مَفْتُوْحٌ",
+    "amr": "اِفْتَحْ",
+    "nahyi": "لَا تَفْتَحْ"
+  },
+  "singular": "فَتْحٌ (bentuk tunggal isim mashdarnya; kata kerja tidak memiliki bentuk mufrod-jamak isim)",
+  "plural": "فُتُوْحٌ / فُتُوْحَاتٌ (bentuk jamak dari isim mashdar فَتْحٌ)",
+  "gender": "mudzakkar",
+  "transitivity": "mutaaddi",
+  "meanings": [
+    "Membuka, melepaskan penutup atau ikatan (lawan kata dari menutup/أَغْلَقَ)",
+    "Memulai atau mengawali suatu pekerjaan, pembicaraan, atau majelis",
+    "Menaklukkan, membebaskan negeri, atau memberikan kemenangan",
+    "Memutuskan perkara atau mengadili secara adil (dalam konteks syar'i dan Al-Qur'an)",
+    "Menyingkap, menjelaskan, atau menganugerahkan pemahaman/ilmu (dalam tradisi pesantren dan tasawuf dikenal sebagai futuh)",
+    "Memberikan harakat fathah pada huruf Arab (istilah Nahwu dan Tajwid)",
+    "Sebagai isim mashdar (فَتْحٌ): pembukaan, permulaan, penaklukan, kemenangan, dan anugerah ketersingkapan batin/ilmu"
+  ],
+  "contextualMeanings": [
+    {
+      "preposition": "فَتَحَ عَلَى",
+      "arabicPhrase": "فَتَحَ اللهُ عَلَيْهِ بِالْعِلْمِ",
+      "meaning": "Membukakan, menganugerahkan (ilmu/rezeki/hidayah/futuh) kepada seseorang; dalam konteks lain bisa berarti menimpakan suatu perkara atau memulai serangan terhadapnya"
+    },
+    {
+      "preposition": "فَتَحَ بَيْنَ",
+      "arabicPhrase": "فَتَحَ اللهُ بَيْنَهُمْ بِالْحَقِّ",
+      "meaning": "Memutuskan perkara, mengadili, atau menyelesaikan perselisihan di antara dua pihak"
+    },
+    {
+      "preposition": "فَتَحَ لِـ",
+      "arabicPhrase": "فَتَحَ لَهُ بَابَ الْخَيْرِ",
+      "meaning": "Membukakan jalan, peluang, atau akses kebaikan bagi seseorang"
+    },
+    {
+      "preposition": "فَتَحَ بِـ",
+      "arabicPhrase": "فَتَحَ كَلَامَهُ بِالْبَسْمَلَةِ",
+      "meaning": "Memulai atau mengawali sesuatu dengan sarana/bacaan tertentu"
+    }
+  ],
+  "examples": [
+    {
+      "arabic": "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُبِينًا",
+      "latin": "Innaa fatahnaa laka fat-han mubiinaa",
+      "translation": "Sungguh, Kami telah memberikan kepadamu kemenangan yang nyata.",
+      "context": "QS. Al-Fath: 1 (makna kemenangan/pembukaan/penaklukan)"
+    },
+    {
+      "arabic": "رَبَّنَا افْتَحْ بَيْنَنَا وَبَيْنَ قَوْمِنَا بِالْحَقِّ وَأَنْتَ خَيْرُ الْفَاتِحِينَ",
+      "latin": "Rabbanaftah bainanaa wa baina qawminaa bil-haqqi wa anta khairul faatihiin",
+      "translation": "Ya Tuhan kami, berilah keputusan antara kami dan kaum kami dengan hak (adil). Engkaulah pemberi keputusan terbaik.",
+      "context": "QS. Al-A'raf: 89 (makna memutuskan perkara dengan adil)"
+    },
+    {
+      "arabic": "نَصْرٌ مِنَ اللَّهِ وَفَتْحٌ قَرِيبٌ",
+      "latin": "Nashrun minallaahi wa fat-hun qariib",
+      "translation": "Pertolongan dari Allah dan kemenangan yang dekat (waktunya).",
+      "context": "QS. Ash-Shaff: 13 (penggunaan bentuk isim mashdar فَتْحٌ)"
+    },
+    {
+      "arabic": "فَتَحَ الطَّالِبُ الْكِتَابَ ثُمَّ بَدَأَ يَقْرَأُ الدَّرْسَ",
+      "latin": "Fatahat-thaalibul kitaaba tsumma bada-a yaqra-ud darsa",
+      "translation": "Santri/pelajar itu membuka kitab kemudian mulai membaca pelajaran.",
+      "context": "Contoh kalimat bahasa Arab sehari-hari / lingkungan pesantren"
+    }
+  ],
+  "synonyms": [
+    "كَشَفَ",
+    "بَدَأَ",
+    "نَصَرَ",
+    "حَكَمَ",
+    "شَرَعَ"
+  ],
+  "antonyms": [
+    "أَغْلَقَ",
+    "أَقْفَلَ",
+    "سَدَّ",
+    "خَتَمَ"
+  ],
+  "derivedWords": [
+    {
+      "arabic": "فَاتِحٌ",
+      "meaning": "Pembuka, penakluk, pemberi keputusan (hakim)",
+      "type": "Isim Fa'il"
+    },
+    {
+      "arabic": "فَاتِحَةٌ",
+      "meaning": "Pembukaan, permulaan (seperti nama Surah Al-Fatihah)",
+      "type": "Isim Fa'il Muannats"
+    },
+    {
+      "arabic": "الْفَتَّاحُ",
+      "meaning": "Maha Pembuka rahmat dan Maha Pemberi keputusan (salah satu Asmaul Husna)",
+      "type": "Shighah Mubalaghah"
+    },
+    {
+      "arabic": "مَفْتُوْحٌ",
+      "meaning": "Yang dibuka, terbuka, atau huruf yang berharakat fathah",
+      "type": "Isim Maf'ul"
+    },
+    {
+      "arabic": "مِفْتَاحٌ (ج: مَفَاتِيْحُ / مَفَاتِحُ)",
+      "meaning": "Kunci; pembuka segala sesuatu",
+      "type": "Isim Alat"
+    },
+    {
+      "arabic": "فَتْحَةٌ",
+      "meaning": "Harokat fathah; sekali membuka",
+      "type": "Isim Marrah / Istilah Nahwu"
+    },
+    {
+      "arabic": "فُتُوْحٌ / فُتُوْحَاتٌ",
+      "meaning": "Berbagai penaklukan atau anugerah ketersingkapan ilmu/ma'rifat dari Allah (dalam istilah tasawuf & pesantren)",
+      "type": "Jamak dari Mashdar"
+    },
+    {
+      "arabic": "اِفْتَتَحَ - يَفْتَتِحُ - اِفْتِتَاحًا",
+      "meaning": "Membuka secara resmi, meresmikan, mengawali",
+      "type": "Fi'il Tsulatsi Mazid (Bab Ifti'al)"
+    },
+    {
+      "arabic": "اِسْتَفْتَحَ - يَسْتَفْتِحُ - اِسْتِفْتَاحًا",
+      "meaning": "Meminta kemenangan/keputusan, memulai (seperti doa iftitah/istiftah dalam shalat)",
+      "type": "Fi'il Tsulatsi Mazid (Bab Istif'al)"
+    },
+    {
+      "arabic": "اِنْفَتَحَ - يَنْفَتِحُ - اِنْفِتَاحًا",
+      "meaning": "Menjadi terbuka, bersifat terbuka (keterbukaan)",
+      "type": "Fi'il Tsulatsi Mazid (Bab Infi'al)"
+    },
+    {
+      "arabic": "تَفَتَّحَ - يَتَفَتَّحُ - تَفَتُّحًا",
+      "meaning": "Terbuka lebar, mekar (seperti bunga)",
+      "type": "Fi'il Tsulatsi Mazid (Bab Tafa''ul)"
+    }
+  ],
+  "notes": "Menurut kaidah Shorof, kata فَتَحَ - يَفْتَحُ termasuk Fi'il Tsulatsi Mujarrad Bab III (فَعَلَ - يَفْعَلُ) yang 'ain fi'il dan lam fi'ilnya berharakat fathah pada madhi maupun mudhari', karena lam fi'ilnya berupa huruf halaq (تenggorokan), yakni huruf ح (ha'). Di kalangan pesantren, kata jamak فُتُوْحٌ (futuh) sangat populer dan maknanya sering digunakan dalam doa para ulama (seperti فُتُوْحَ الْعَارِفِيْنَ) untuk memohon terbukanya pemahaman ilmu yang bermanfaat langsung dari Allah Swt. Adapun penulisan 'فتح' tanpa harakat secara teknis dapat juga dibaca فُتِحَ (fi'il majhul: dibuka) atau فَتَّحَ (bab taf'il: membuka banyak/berkali-kali)."
+}
