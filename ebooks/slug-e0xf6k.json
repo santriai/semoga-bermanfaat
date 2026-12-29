@@ -1,0 +1,38 @@
+{
+  "profile": {
+    "name": "البحث الصريح في أيما هو الدين الصحيح",
+    "originalTitle": "البَحْثُ الصَّرِيحُ فِي أَيُّمَا هُوَ الدِّينُ الصَّحِيحُ",
+    "author": "زيادة الراسي [nama lengkap, gelar, dan biografi rinci belum terverifikasi 100%, rujuk kitab asli/Perpus Digital]",
+    "field": "Perbandingan Agama & Apologetika / Muqaranatul Adyan [klasifikasi pasti dan afiliasi penulis perlu diverifikasi pada edisi cetak/manuskrip asli]",
+    "about": "Berdasarkan judulnya, kitab ini tampak mengkaji persoalan pokok perbandingan agama dan apologetika, yakni penelusuran argumentatif untuk menentukan agama yang benar. Namun, demi menjaga amanah ilmiah dan standar tahqiq pesantren, teks matan lengkap, daftar bab asli, serta rincian biografi penulis yang diatribusikan sebagai Ziyadah ar-Rasi tidak dapat direkonstruksi atau dikarang dari ingatan karena belum terverifikasi secara pasti. Mengarang teks Arab yang mengatasnamakan muallif asli maupun menebak jumlah bab dan tanggal wafat bertentangan dengan kaidah kejujuran akademik turath. Oleh sebab itu, entri JSON ini tidak menyajikan matan fiktif, melainkan memuat klarifikasi status verifikasi naskah, analisis kebahasaan judul secara nahwu-shorof, serta kerangka metodologis Ahlussunnah wal Jama'ah dalam menelaah literatur perbandingan agama. Apabila naskah atau edisi digital resmi kitab ini tersedia dan dibagikan oleh pengguna, proses pemberian harakat, penerjemahan bernuansa turath, dan analisis per bab dapat dilakukan secara akurat dan bertanggung jawab.",
+    "authorBorn": "[belum terverifikasi, rujuk kitab asli/Perpus Digital]",
+    "authorDied": "[belum terverifikasi, rujuk kitab asli/Perpus Digital]",
+    "authorCentury": "[belum terverifikasi, rujuk kitab asli/Perpus Digital]"
+  },
+  "chapters": [
+    {
+      "title": "Catatan Tahqiq dan Klarifikasi Kejujuran Ilmiah (Bukan Matan Asli)",
+      "titleArabic": "تَنْبِيهٌ فِي التَّحْقِيقِ وَالأَمَانَةِ العِلْمِيَّةِ",
+      "arabic": "لَيْسَ هٰذَا النَّصُّ مِنْ مَتْنِ الكِتَابِ الأَصْلِيِّ؛ بَلْ هُوَ بَيَانٌ لِعَدَمِ ثُبُوتِ النَّسْخَةِ المُحَقَّقَةِ وَعَدَمِ إِمْكَانِ سَرْدِ فُصُولِ الكِتَابِ أَوْ نَصِّهِ الكَامِلِ دُونَ الرُّجُوعِ إِلَى الأَصْلِ المَوْثُوقِ. وَفِي مَنْهَجِ العُلَمَاءِ وَأَهْلِ التَّحْقِيقِ، لَا يَجُوزُ نِسْبَةُ أَقْوَالٍ أَوْ نُصُوصٍ إِلَى مُؤَلِّفٍ بِغَيْرِ تَثَبُّتٍ.",
+      "translation": "Catatan: Teks ini BUKAN matan kitab asli, melainkan penjelasan bahwa salinan tahqiq yang terverifikasi tidak tersedia dalam memori referensi yang dapat dipastikan 100%, sehingga daftar bab lengkap maupun matan verbatim kitab ini tidak dapat direproduksi tanpa merujuk naskah asli yang tepercaya. Dalam tradisi ilmiah ulama dan ahli tahqiq, tidak dibenarkan menisbatkan suatu redaksi atau pendapat kepada seorang pengarang tanpa pembuktian (tatsabbut) terhadap sumber aslinya."
+    },
+    {
+      "title": "Analisis Kebahasaan (Nahwu-Shorof) Judul Kitab (Catatan Penelaah, Bukan Matan Asli)",
+      "titleArabic": "تَحْلِيلٌ لُغَوِيٌّ وَنَحْوِيٌّ لِعُنْوَانِ الكِتَابِ",
+      "arabic": "«البَحْثُ الصَّرِيحُ فِي أَيُّمَا هُوَ الدِّينُ الصَّحِيحُ»: البَحْثُ مُبْتَدَأٌ مَرْفُوعٌ (أَوْ خَبَرٌ لِمُبْتَدَأٍ مَحْذُوفٍ تَقْدِيرُهُ هٰذَا)، وَالصَّرِيحُ نَعْتٌ لَهُ مَرْفُوعٌ، وَ«فِي» حَرْفُ جَرٍّ، وَجُمْلَةُ «أَيُّمَا هُوَ الدِّينُ الصَّحِيحُ» مَحْكِيَّةٌ فِي مَحَلِّ جَرٍّ، وَ«أَيُّ» اسْمُ اسْتِفْهَامٍ مُعْرَبٌ مُبْتَدَأٌ، وَ«مَا» زَائِدَةٌ لِلتَّوْكِيدِ وَالإِبْهَامِ، وَ«هُوَ» ضَمِيرُ فَصْلٍ (أَوْ مُبْتَدَأٌ ثَانٍ)، وَ«الدِّينُ» خَبَرٌ، وَ«الصَّحِيحُ» نَعْتٌ لَهُ.",
+      "translation": "Catatan analisis (bukan matan asli): Pada judul 'Al-Bahtsu ash-Sharihu fi Ayyuma Huwa ad-Dinu ash-Shahihu', lafaz 'al-bahtsu' berkedudukan sebagai mubtada' yang marfu' (atau khabar dari mubtada' yang disembunyikan, yakni 'hadza'), dan 'ash-sharihu' sebagai na'at (sifat) yang mengikuti i'rab marfu'. Huruf 'fi' adalah huruf jarr, sedangkan kalimat tanya 'ayyuma huwa ad-dinu ash-shahihu' berada pada posisi jarr secara hikayah (kutipan kalimat). Adapun 'ayyu' adalah isim istifham yang mu'rab sebagai mubtada', 'ma' adalah ma za'idah untuk penegasan dan pengumuman makna, 'huwa' dapat dibaca sebagai dhamir fashl (atau mubtada' kedua), 'ad-dinu' sebagai khabar, dan 'ash-shahihu' sebagai na'at bagi 'ad-dinu'. Secara makna, judul ini menunjukkan pembahasan terbuka dan tegas mengenai mana agama yang benar."
+    },
+    {
+      "title": "Panduan Manhaj Ahlussunnah wal Jama'ah dalam Menelaah Kitab Perbandingan Agama (Bukan Matan Asli)",
+      "titleArabic": "ضَوَابِطُ مَنْهَجِ أَهْلِ السُّنَّةِ فِي النَّظَرِ فِي كُتُبِ المُقَارَنَةِ وَالجَدَلِ",
+      "arabic": "إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ (آل عمران: 19). وَقَالَ تَعَالَى: وَمَن يَبْتَغِ غَيْرَ الْإِسْلَامِ دِينًا فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِي الْآخِرَةِ مِنَ الْخَاسِرِينَ (آل عمران: 85). وَفِي آدَابِ الحِوَارِ وَالجَدَلِ قَالَ تَعَالَى: ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ وَجَادِلْهُم بِالَّتِي هِيَ أَحْسَنُ (النحل: 125). فَيَنْبَغِي لِطَالِبِ العِلْمِ عِنْدَ مُطَالَعَةِ أَيِّ كِتَابٍ فِي مُقَارَنَةِ الأَدْيَانِ أَنْ يَسْتَصْحِبَ الأَدِلَّةَ العَقْلِيَّةَ وَالنَّقْلِيَّةَ المُحَرَّرَةَ، وَأَنْ يَتَثَبَّتَ مِنْ صِحَّةِ النَّقْلِ وَنِسْبَتِهِ إِلَى قَائِلِهِ.",
+      "translation": "Catatan metodologis (bukan matan asli): Dalam prinsip akidah Ahlussunnah wal Jama'ah, kebenaran agama telah ditegaskan secara qath'i dalam Al-Qur'an: 'Sesungguhnya agama di sisi Allah ialah Islam' (QS. Ali 'Imran: 19), serta firman-Nya: 'Barang siapa mencari agama selain Islam, sekali-kali tidak akan diterima darinya, dan di akhirat ia termasuk orang-orang yang rugi' (QS. Ali 'Imran: 85). Dalam berdialog dan membantah argumentasi, Allah memerintahkan adab ilmiah yang luhur: 'Serulah kepada jalan Tuhanmu dengan hikmah dan pelajaran yang baik, dan debatlah mereka dengan cara yang lebih baik' (QS. An-Nahl: 125). Karena itu, seorang penuntut ilmu yang menelaah kitab perbandingan agama hendaknya membekali diri dengan dalil naqli dan aqli yang terverifikasi serta selalu memastikan keabsahan kutipan (tatsabbut) dan kebenaran nisbat teks kepada pengarangnya."
+    },
+    {
+      "title": "Langkah Lanjutan untuk Pengolahan Naskah Asli (Panduan Pengguna)",
+      "titleArabic": "إِرْشَادٌ لِمُعَالَجَةِ النَّصِّ الأَصْلِيِّ عِنْدَ تَوَفُّرِهِ",
+      "arabic": "إِذَا قَامَ السَّائِلُ بِتَزْوِيدِ نَصِّ الفِهْرِسِ أَوْ نُصُوصِ الأَبْوَابِ مِنَ النُّسْخَةِ الأَصْلِيَّةِ المَوْثُوقَةِ، فَيُمْكِنُ ضَبْطُهَا بِالشَّكْلِ الكَامِلِ، وَتَرْجَمَتُهَا تَرْجَمَةً دَقِيقَةً مُحَافِظَةً عَلَى مَصْطَلَحَاتِ التُّرَاثِ، وَتَحْلِيلُهَا نَحْوًا وَصَرْفًا وَمَنْهَجًا بِأَمَانَةٍ عِلْمِيَّةٍ كَامِلَةٍ.",
+      "translation": "Catatan panduan: Apabila pengguna memiliki akses ke naskah cetak atau PDF kitab 'Al-Bahts al-Sharih fi Ayyima Huwa ad-Din ash-Shahih' dari perpustakaan digital tepercaya dan melampirkan daftar isi maupun teks Arab per bab ke dalam percakapan, maka teks tersebut dapat diproses secara lengkap dan terverifikasi—meliputi pemberian harakat/syakal, penerjemahan bahasa Indonesia bernuansa turath, penjelasan istilah, serta analisis i'rab dan tanggapan ilmiah sesuai manhaj Aswaja tanpa adanya karangan atau halusinasi."
+    }
+  ]
+}
